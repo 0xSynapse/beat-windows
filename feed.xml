@@ -5,8 +5,48 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 13:10:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:59:40 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>FreeBSD 15.2-RC1 Brings Last Minute Fixes</title>
+      <link>https://www.phoronix.com/news/FreeBSD-15.2-RC1</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/FreeBSD-15.2-RC1</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sat, 28 Nov 2026 20:14:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>Nouveau Driver Seeing Video Acceleration Fixes For Old NVIDIA GPUs</title>
+      <link>https://www.phoronix.com/news/Nouveau-Fixes-For-Old-Video</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Nouveau-Fixes-For-Old-Video</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sat, 28 Nov 2026 19:11:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>Armbian Now Offering &quot;Agentic Desktop&quot; Version With Hyprland</title>
+      <link>https://www.phoronix.com/news/Armbian-Agentic-Desktop</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Armbian-Agentic-Desktop</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sat, 28 Nov 2026 15:44:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>Googlebook OS is getting keyboard shortcuts for play/pause and previous/next in media</title>
+      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxOY19ONy05UnRXb3I2eEl4UHNwc1pabFNKeHFsZm5yOHBmZ2Z5aG84cnFYQTdxTzBfVDFmZTJJTEhiMTJER3NFSlBRZmlaUWJsQVVvdmtVUzBJMXI0Tmt0LUNMNkFaOU1QREFpaEVqLXFyelFURktzVk9wZGd4Q1NwNkNFcWdlN2x5OEFEZHRLRDhRUnB1QUI2X0lZMUt0UDM5Y3d3X0xIYTNzckpzU2V0aXBR?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMisgFBVV95cUxOY19ONy05UnRXb3I2eEl4UHNwc1pabFNKeHFsZm5yOHBmZ2Z5aG84cnFYQTdxTzBfVDFmZTJJTEhiMTJER3NFSlBRZmlaUWJsQVVvdmtVUzBJMXI0Tmt0LUNMNkFaOU1QREFpaEVqLXFyelFURktzVk9wZGd4Q1NwNkNFcWdlN2x5OEFEZHRLRDhRUnB1QUI2X0lZMUt0UDM5Y3d3X0xIYTNzckpzU2V0aXBR?oc=5</guid>
+      <category>android</category>
+      <source url="https://news.google.com/">Chrome Unboxed</source>
+      <pubDate>Sat, 28 Nov 2026 14:33:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wine-Staging 11.23 Released With Fix For Steam</title>
+      <link>https://www.phoronix.com/news/Wine-Staging-11.23</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Wine-Staging-11.23</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sat, 28 Nov 2026 13:20:58 GMT</pubDate>
+    </item>
     <item>
       <title>Landscapes in cameo 1</title>
       <link>https://eclecticlight.co/2026/11/28/landscapes-in-cameo-1/</link>
@@ -54,6 +94,14 @@
       <category>macos</category>
       <source url="https://eclecticlight.co/">Eclectic Light</source>
       <pubDate>Sat, 28 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Reminder: Black Friday Deal &amp; The Unfortunate Ad Network Situation This Year</title>
+      <link>https://www.phoronix.com/news/Black-Friday-Week-2026</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Black-Friday-Week-2026</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sat, 28 Nov 2026 02:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Wine 11.23 Released With Support For ARM64 macOS, AVX In 32-bit Emulation On ARM64</title>
@@ -184,14 +232,6 @@
       <pubDate>Fri, 27 Nov 2026 10:52:29 GMT</pubDate>
     </item>
     <item>
-      <title>Reminder: Black Friday Deal &amp; The Unfortunate Ad Network Situation This Year</title>
-      <link>https://www.phoronix.com/news/Black-Friday-Week-2026</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Black-Friday-Week-2026</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 27 Nov 2026 10:44:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Tiny Hat: a new Linux distro dedicated to retro gamedev</title>
       <link>https://roboticoverlords.org/tinyhat</link>
       <guid isPermaLink="true">https://roboticoverlords.org/tinyhat</guid>
@@ -206,38 +246,6 @@
       <category>macos</category>
       <source url="https://eclecticlight.co/">Eclectic Light</source>
       <pubDate>Fri, 27 Nov 2026 07:30:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Initial AMD RDNA5 Support To Appear In Linux 7.5</title>
-      <link>https://www.phoronix.com/news/AMD-RDNA5-Linux-7.5-Initial</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/AMD-RDNA5-Linux-7.5-Initial</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 27 Nov 2026 01:55:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>Omarchy 4.6-RC1 Released With More Local AI Integration, Its Own File Manager</title>
-      <link>https://www.phoronix.com/news/Omarchy-4.6-Released</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Omarchy-4.6-Released</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 27 Nov 2026 01:33:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>It Looks Like AI Agent Skills Will Be Submitted For Linux 7.5</title>
-      <link>https://www.phoronix.com/news/Linux-AI-Agent-Skills-Ready</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-AI-Agent-Skills-Ready</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Thu, 26 Nov 2026 20:55:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amid All The AI Generated Patches &amp; Bug Reports, Linux Gains Another Network Maintainer</title>
-      <link>https://www.phoronix.com/news/Linux-Another-Net-Maintainer</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-Another-Net-Maintainer</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Thu, 26 Nov 2026 20:31:14 GMT</pubDate>
     </item>
     <item>
       <title>★ Obvious Affordances Are Due for a Comeback</title>
@@ -398,14 +406,6 @@
       <category>android</category>
       <source url="https://news.google.com/">Chrome Unboxed</source>
       <pubDate>Tue, 24 Nov 2026 18:26:57 GMT</pubDate>
-    </item>
-    <item>
-      <title>Beyond Linux: A Journey Through the Open Source Ecosystem</title>
-      <link>https://it-notes.dragas.net/2026/11/17/beyond-linux-a-journey-through-the-open-source-ecosystem/</link>
-      <guid isPermaLink="true">https://it-notes.dragas.net/2026/11/17/beyond-linux-a-journey-through-the-open-source-ecosystem/</guid>
-      <category>bsd</category>
-      <source url="https://lobste.rs/t/openbsd">Lobsters · openbsd</source>
-      <pubDate>Tue, 24 Nov 2026 17:45:29 GMT</pubDate>
     </item>
   </channel>
 </rss>

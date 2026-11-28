@@ -1,6 +1,46 @@
 {
-  "generated": "2026-11-28T13:10:54.843Z",
+  "generated": "2026-11-28T20:59:40.156Z",
   "items": [
+    {
+      "title": "FreeBSD 15.2-RC1 Brings Last Minute Fixes",
+      "url": "https://www.phoronix.com/news/FreeBSD-15.2-RC1",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-28T20:14:04.000Z"
+    },
+    {
+      "title": "Nouveau Driver Seeing Video Acceleration Fixes For Old NVIDIA GPUs",
+      "url": "https://www.phoronix.com/news/Nouveau-Fixes-For-Old-Video",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-28T19:11:01.000Z"
+    },
+    {
+      "title": "Armbian Now Offering \"Agentic Desktop\" Version With Hyprland",
+      "url": "https://www.phoronix.com/news/Armbian-Agentic-Desktop",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-28T15:44:06.000Z"
+    },
+    {
+      "title": "Googlebook OS is getting keyboard shortcuts for play/pause and previous/next in media",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY19ONy05UnRXb3I2eEl4UHNwc1pabFNKeHFsZm5yOHBmZ2Z5aG84cnFYQTdxTzBfVDFmZTJJTEhiMTJER3NFSlBRZmlaUWJsQVVvdmtVUzBJMXI0Tmt0LUNMNkFaOU1QREFpaEVqLXFyelFURktzVk9wZGd4Q1NwNkNFcWdlN2x5OEFEZHRLRDhRUnB1QUI2X0lZMUt0UDM5Y3d3X0xIYTNzckpzU2V0aXBR?oc=5",
+      "source": "Chrome Unboxed",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-11-28T14:33:44.000Z"
+    },
+    {
+      "title": "Wine-Staging 11.23 Released With Fix For Steam",
+      "url": "https://www.phoronix.com/news/Wine-Staging-11.23",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-28T13:20:58.000Z"
+    },
     {
       "title": "Landscapes in cameo 1",
       "url": "https://eclecticlight.co/2026/11/28/landscapes-in-cameo-1/",
@@ -48,6 +88,14 @@
       "tag": "macos",
       "site": "https://eclecticlight.co/",
       "date": "2026-11-28T08:00:00.000Z"
+    },
+    {
+      "title": "Reminder: Black Friday Deal & The Unfortunate Ad Network Situation This Year",
+      "url": "https://www.phoronix.com/news/Black-Friday-Week-2026",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-28T02:00:00.000Z"
     },
     {
       "title": "Wine 11.23 Released With Support For ARM64 macOS, AVX In 32-bit Emulation On ARM64",
@@ -178,14 +226,6 @@
       "date": "2026-11-27T10:52:29.000Z"
     },
     {
-      "title": "Reminder: Black Friday Deal & The Unfortunate Ad Network Situation This Year",
-      "url": "https://www.phoronix.com/news/Black-Friday-Week-2026",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-27T10:44:00.000Z"
-    },
-    {
       "title": "Tiny Hat: a new Linux distro dedicated to retro gamedev",
       "url": "https://roboticoverlords.org/tinyhat",
       "source": "Lobsters · linux",
@@ -200,38 +240,6 @@
       "tag": "macos",
       "site": "https://eclecticlight.co/",
       "date": "2026-11-27T07:30:00.000Z"
-    },
-    {
-      "title": "Initial AMD RDNA5 Support To Appear In Linux 7.5",
-      "url": "https://www.phoronix.com/news/AMD-RDNA5-Linux-7.5-Initial",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-27T01:55:30.000Z"
-    },
-    {
-      "title": "Omarchy 4.6-RC1 Released With More Local AI Integration, Its Own File Manager",
-      "url": "https://www.phoronix.com/news/Omarchy-4.6-Released",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-27T01:33:14.000Z"
-    },
-    {
-      "title": "It Looks Like AI Agent Skills Will Be Submitted For Linux 7.5",
-      "url": "https://www.phoronix.com/news/Linux-AI-Agent-Skills-Ready",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-26T20:55:02.000Z"
-    },
-    {
-      "title": "Amid All The AI Generated Patches & Bug Reports, Linux Gains Another Network Maintainer",
-      "url": "https://www.phoronix.com/news/Linux-Another-Net-Maintainer",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-26T20:31:14.000Z"
     },
     {
       "title": "★ Obvious Affordances Are Due for a Comeback",
@@ -480,14 +488,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-11-20T14:33:55.000Z"
-    },
-    {
-      "title": "One UI 9.5 beta reveals Samsung will distribute own firmware updates to Googlebook laptops",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaFRGdEYtUS0xa09aT3hYTFJ5MzlIcldrYjNNRU9OX3NqMmFLY1I4QmU4dldZb3NpRlFyTFdOWGxlSnZrRWNZUzloZVVvdkxzVGJzTXNlVlBieEpxb2FyWjFaVzI4SnFVT3huc1A4VUh4TlRQbVViNnBOZ0tLMk1Gbm4yRnZCQlhldjJXcVBxSHdFeXNqSnBSYnE2RFpCWUJrRDZwOFRkazFtZw?oc=5",
-      "source": "SamMobile",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-20T13:35:00.000Z"
     },
     {
       "title": "FreeBSD GUS",
