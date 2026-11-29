@@ -1,6 +1,78 @@
 {
-  "generated": "2026-11-29T10:35:35.537Z",
+  "generated": "2026-11-29T19:22:56.534Z",
   "items": [
+    {
+      "title": "Ladybird Is Now in Alpha",
+      "url": "https://ladybird.org/posts/alpha/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-11-29T18:00:05.000Z"
+    },
+    {
+      "title": "AI Generated, Reverse Engineered NVDRIVER v0.1 Released With Lofty Goals",
+      "url": "https://www.phoronix.com/news/NVDRIVER-0.1",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-29T17:58:10.000Z"
+    },
+    {
+      "title": "Don't buy a Googlebook.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtYzA0eVFzOWwzQU9SUXlNRDg3a05RbllnbERwREZRRnRmNG00RlptdURVSmtabVppVTA2TG9Ub3NnaE1EWnJjbTdhUFU1d0U5UWVlWGRLMWNwWWR6a2tPRHJSeFZFLTVKUGpN?oc=5",
+      "source": "Android Police",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-11-29T17:38:10.000Z"
+    },
+    {
+      "title": "Linux 7.4's I/O Performance Gains Shown On The System76 Thelio Prime",
+      "url": "https://www.phoronix.com/news/Linux-7.4-System76-Thelio-Prime",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-29T16:30:00.000Z"
+    },
+    {
+      "title": "AMD Releases GAIA 0.27 With gaiacpp Lightweight Alternative To Python Code",
+      "url": "https://www.phoronix.com/news/AMD-GAIA-0.27",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-29T14:51:22.000Z"
+    },
+    {
+      "title": "Landscapes in cameo 2",
+      "url": "https://eclecticlight.co/2026/11/29/landscapes-in-cameo-2/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-11-29T12:30:00.000Z"
+    },
+    {
+      "title": "AI Fueled Fork Of Haiku OS Working On Vulkan Support",
+      "url": "https://www.phoronix.com/news/RenkuOS-AI-Haiku-Vulkan",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-29T11:31:19.000Z"
+    },
+    {
+      "title": "Snapdragon X2 Elite USB4 Router Firmware Upstreamed To linux-firmware.git",
+      "url": "https://www.phoronix.com/news/Snapdragon-X2E-USB4-Firmware",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-29T11:18:30.000Z"
+    },
+    {
+      "title": "digiKam 9.2 Released With Natural Language Search",
+      "url": "https://www.phoronix.com/news/digiKam-9.2-Released",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-29T11:08:58.000Z"
+    },
     {
       "title": "Last Week on My Mac: Can purgeable space help?",
       "url": "https://eclecticlight.co/2026/11/29/last-week-on-my-mac-can-purgeable-space-help/",
@@ -16,6 +88,14 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-11-29T05:06:55.000Z"
+    },
+    {
+      "title": "Reminder: Black Friday Deal & The Unfortunate Ad Network Situation This Year",
+      "url": "https://www.phoronix.com/news/Black-Friday-Week-2026",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-29T02:00:00.000Z"
     },
     {
       "title": "SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances",
@@ -114,14 +194,6 @@
       "date": "2026-11-28T08:00:00.000Z"
     },
     {
-      "title": "Reminder: Black Friday Deal & The Unfortunate Ad Network Situation This Year",
-      "url": "https://www.phoronix.com/news/Black-Friday-Week-2026",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-28T02:00:00.000Z"
-    },
-    {
       "title": "Wine 11.23 Released With Support For ARM64 macOS, AVX In 32-bit Emulation On ARM64",
       "url": "https://www.phoronix.com/news/Wine-11.23-Released",
       "source": "Phoronix",
@@ -194,60 +266,12 @@
       "date": "2026-11-27T15:50:44.000Z"
     },
     {
-      "title": "Linux Mint 27 Beta Released With New Apps, Full Wayland Support",
-      "url": "https://www.phoronix.com/news/Linux-Mint-27-Beta",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-27T15:37:29.000Z"
-    },
-    {
-      "title": "Security updates for Friday",
-      "url": "https://lwn.net/Articles/1110189/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-11-27T14:22:47.000Z"
-    },
-    {
       "title": "Claude Monet: River Thames",
       "url": "https://eclecticlight.co/2026/11/27/claude-monet-river-thames/",
       "source": "Eclectic Light",
       "tag": "macos",
       "site": "https://eclecticlight.co/",
       "date": "2026-11-27T12:30:00.000Z"
-    },
-    {
-      "title": "systemd 263-rc1 Ships Initial Rust Code, Experimental Pseudo TTY Broker & Manifest",
-      "url": "https://www.phoronix.com/news/systemd-263-rc1",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-27T11:42:12.000Z"
-    },
-    {
-      "title": "Intel's Vulkan Linux Driver Now Enables Efficient 64-bit Mode \"e64\" By Default",
-      "url": "https://www.phoronix.com/news/Intel-Efficient-64-bit-e64-ANV",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-27T11:26:10.000Z"
-    },
-    {
-      "title": "ZenSMU Provides A Rust CLI/TUI & GUI For AMD Ryzen Monitoring/Tweaking",
-      "url": "https://www.phoronix.com/news/ZenSMU-Linux-TUI-GUI",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-27T11:05:00.000Z"
-    },
-    {
-      "title": "Intel Compute Runtime 26.44.40734.8 Had OpenCL 3.1 But Reverted, More Performance",
-      "url": "https://www.phoronix.com/news/Intel-Compute-26.44.40734.8",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-27T10:52:29.000Z"
     },
     {
       "title": "How to keep your Apple silicon Mac secure",
@@ -370,22 +394,6 @@
       "date": "2026-11-25T04:16:27.000Z"
     },
     {
-      "title": "Engadget Scoop Claims iPhone 18e Will Have a Camera Plateau",
-      "url": "https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-11-24T23:41:23.000Z"
-    },
-    {
-      "title": "Trump Made Up to $15M on Nvidia Stock After Huang’s Return",
-      "url": "https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-11-24T23:07:02.000Z"
-    },
-    {
       "title": "Googlebook: Better Now? No. ⭐",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGxJUUZ4anp6OXBJNk15d3lqbEEtd2Q3d0ktTWd6ZDNseS1aRFQxSU9zX2dtV0NUV0IwazhWTlllRDUzZkFxWnY1MjRiU01WTjFnN1c0YlNWU084MzAxblQwZGRyVFZjLWd0dFFvdU1jRjJkLWhNZ1ZHTFU1dXNjcVczdG1TUEJWbHh2Wg?oc=5",
       "source": "Thurrott.com",
@@ -480,14 +488,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-11-20T16:49:38.000Z"
-    },
-    {
-      "title": "I tested PocketBar to run my favorite Android apps straight from my Mac's menu bar",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uRVlNTjl5enVPbkx3SWhGMWs0Umd5aHlETmxsVklEMm9JMTFZWTZiOTZ6VU8tVllfY1ZTV2VKRUN4ZklFVWgtRjQtUmliUjlvMUprUGJ6RFJzcFJ5ZVQ1bmIzVWVFYnE5NVhCRA?oc=5",
-      "source": "Android Police",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-20T16:00:10.000Z"
     },
     {
       "title": "FreeBSD GUS",

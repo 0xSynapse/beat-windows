@@ -5,8 +5,80 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:35:35 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:22:56 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ladybird Is Now in Alpha</title>
+      <link>https://ladybird.org/posts/alpha/</link>
+      <guid isPermaLink="true">https://ladybird.org/posts/alpha/</guid>
+      <category>macos</category>
+      <source url="https://daringfireball.net/">Daring Fireball</source>
+      <pubDate>Sun, 29 Nov 2026 18:00:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>AI Generated, Reverse Engineered NVDRIVER v0.1 Released With Lofty Goals</title>
+      <link>https://www.phoronix.com/news/NVDRIVER-0.1</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/NVDRIVER-0.1</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 29 Nov 2026 17:58:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>Don't buy a Googlebook.</title>
+      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTFBtYzA0eVFzOWwzQU9SUXlNRDg3a05RbllnbERwREZRRnRmNG00RlptdURVSmtabVppVTA2TG9Ub3NnaE1EWnJjbTdhUFU1d0U5UWVlWGRLMWNwWWR6a2tPRHJSeFZFLTVKUGpN?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMia0FVX3lxTFBtYzA0eVFzOWwzQU9SUXlNRDg3a05RbllnbERwREZRRnRmNG00RlptdURVSmtabVppVTA2TG9Ub3NnaE1EWnJjbTdhUFU1d0U5UWVlWGRLMWNwWWR6a2tPRHJSeFZFLTVKUGpN?oc=5</guid>
+      <category>android</category>
+      <source url="https://news.google.com/">Android Police</source>
+      <pubDate>Sun, 29 Nov 2026 17:38:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>Linux 7.4's I/O Performance Gains Shown On The System76 Thelio Prime</title>
+      <link>https://www.phoronix.com/news/Linux-7.4-System76-Thelio-Prime</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-7.4-System76-Thelio-Prime</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 29 Nov 2026 16:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>AMD Releases GAIA 0.27 With gaiacpp Lightweight Alternative To Python Code</title>
+      <link>https://www.phoronix.com/news/AMD-GAIA-0.27</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/AMD-GAIA-0.27</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 29 Nov 2026 14:51:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>Landscapes in cameo 2</title>
+      <link>https://eclecticlight.co/2026/11/29/landscapes-in-cameo-2/</link>
+      <guid isPermaLink="true">https://eclecticlight.co/2026/11/29/landscapes-in-cameo-2/</guid>
+      <category>macos</category>
+      <source url="https://eclecticlight.co/">Eclectic Light</source>
+      <pubDate>Sun, 29 Nov 2026 12:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>AI Fueled Fork Of Haiku OS Working On Vulkan Support</title>
+      <link>https://www.phoronix.com/news/RenkuOS-AI-Haiku-Vulkan</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/RenkuOS-AI-Haiku-Vulkan</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 29 Nov 2026 11:31:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>Snapdragon X2 Elite USB4 Router Firmware Upstreamed To linux-firmware.git</title>
+      <link>https://www.phoronix.com/news/Snapdragon-X2E-USB4-Firmware</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Snapdragon-X2E-USB4-Firmware</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 29 Nov 2026 11:18:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>digiKam 9.2 Released With Natural Language Search</title>
+      <link>https://www.phoronix.com/news/digiKam-9.2-Released</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/digiKam-9.2-Released</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 29 Nov 2026 11:08:58 GMT</pubDate>
+    </item>
     <item>
       <title>Last Week on My Mac: Can purgeable space help?</title>
       <link>https://eclecticlight.co/2026/11/29/last-week-on-my-mac-can-purgeable-space-help/</link>
@@ -22,6 +94,14 @@
       <category>android</category>
       <source url="https://news.google.com/">gbookhub.io</source>
       <pubDate>Sun, 29 Nov 2026 05:06:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>Reminder: Black Friday Deal &amp; The Unfortunate Ad Network Situation This Year</title>
+      <link>https://www.phoronix.com/news/Black-Friday-Week-2026</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Black-Friday-Week-2026</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 29 Nov 2026 02:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances</title>
@@ -120,14 +200,6 @@
       <pubDate>Sat, 28 Nov 2026 08:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Reminder: Black Friday Deal &amp; The Unfortunate Ad Network Situation This Year</title>
-      <link>https://www.phoronix.com/news/Black-Friday-Week-2026</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Black-Friday-Week-2026</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Sat, 28 Nov 2026 02:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Wine 11.23 Released With Support For ARM64 macOS, AVX In 32-bit Emulation On ARM64</title>
       <link>https://www.phoronix.com/news/Wine-11.23-Released</link>
       <guid isPermaLink="true">https://www.phoronix.com/news/Wine-11.23-Released</guid>
@@ -200,60 +272,12 @@
       <pubDate>Fri, 27 Nov 2026 15:50:44 GMT</pubDate>
     </item>
     <item>
-      <title>Linux Mint 27 Beta Released With New Apps, Full Wayland Support</title>
-      <link>https://www.phoronix.com/news/Linux-Mint-27-Beta</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-Mint-27-Beta</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 27 Nov 2026 15:37:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>Security updates for Friday</title>
-      <link>https://lwn.net/Articles/1110189/</link>
-      <guid isPermaLink="true">https://lwn.net/Articles/1110189/</guid>
-      <category>linux</category>
-      <source url="https://lwn.net/">LWN</source>
-      <pubDate>Fri, 27 Nov 2026 14:22:47 GMT</pubDate>
-    </item>
-    <item>
       <title>Claude Monet: River Thames</title>
       <link>https://eclecticlight.co/2026/11/27/claude-monet-river-thames/</link>
       <guid isPermaLink="true">https://eclecticlight.co/2026/11/27/claude-monet-river-thames/</guid>
       <category>macos</category>
       <source url="https://eclecticlight.co/">Eclectic Light</source>
       <pubDate>Fri, 27 Nov 2026 12:30:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>systemd 263-rc1 Ships Initial Rust Code, Experimental Pseudo TTY Broker &amp; Manifest</title>
-      <link>https://www.phoronix.com/news/systemd-263-rc1</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/systemd-263-rc1</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 27 Nov 2026 11:42:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>Intel's Vulkan Linux Driver Now Enables Efficient 64-bit Mode &quot;e64&quot; By Default</title>
-      <link>https://www.phoronix.com/news/Intel-Efficient-64-bit-e64-ANV</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Intel-Efficient-64-bit-e64-ANV</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 27 Nov 2026 11:26:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>ZenSMU Provides A Rust CLI/TUI &amp; GUI For AMD Ryzen Monitoring/Tweaking</title>
-      <link>https://www.phoronix.com/news/ZenSMU-Linux-TUI-GUI</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/ZenSMU-Linux-TUI-GUI</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 27 Nov 2026 11:05:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Intel Compute Runtime 26.44.40734.8 Had OpenCL 3.1 But Reverted, More Performance</title>
-      <link>https://www.phoronix.com/news/Intel-Compute-26.44.40734.8</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Intel-Compute-26.44.40734.8</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 27 Nov 2026 10:52:29 GMT</pubDate>
     </item>
     <item>
       <title>How to keep your Apple silicon Mac secure</title>
@@ -376,36 +400,12 @@
       <pubDate>Wed, 25 Nov 2026 04:16:27 GMT</pubDate>
     </item>
     <item>
-      <title>Engadget Scoop Claims iPhone 18e Will Have a Camera Plateau</title>
-      <link>https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/</link>
-      <guid isPermaLink="true">https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/</guid>
-      <category>macos</category>
-      <source url="https://daringfireball.net/">Daring Fireball</source>
-      <pubDate>Tue, 24 Nov 2026 23:41:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>Trump Made Up to $15M on Nvidia Stock After Huang’s Return</title>
-      <link>https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market</link>
-      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market</guid>
-      <category>macos</category>
-      <source url="https://daringfireball.net/">Daring Fireball</source>
-      <pubDate>Tue, 24 Nov 2026 23:07:02 GMT</pubDate>
-    </item>
-    <item>
       <title>Googlebook: Better Now? No. ⭐</title>
       <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxObGxJUUZ4anp6OXBJNk15d3lqbEEtd2Q3d0ktTWd6ZDNseS1aRFQxSU9zX2dtV0NUV0IwazhWTlllRDUzZkFxWnY1MjRiU01WTjFnN1c0YlNWU084MzAxblQwZGRyVFZjLWd0dFFvdU1jRjJkLWhNZ1ZHTFU1dXNjcVczdG1TUEJWbHh2Wg?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijAFBVV95cUxObGxJUUZ4anp6OXBJNk15d3lqbEEtd2Q3d0ktTWd6ZDNseS1aRFQxSU9zX2dtV0NUV0IwazhWTlllRDUzZkFxWnY1MjRiU01WTjFnN1c0YlNWU084MzAxblQwZGRyVFZjLWd0dFFvdU1jRjJkLWhNZ1ZHTFU1dXNjcVczdG1TUEJWbHh2Wg?oc=5</guid>
       <category>android</category>
       <source url="https://news.google.com/">Thurrott.com</source>
       <pubDate>Tue, 24 Nov 2026 21:59:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>Lenovo Googlebook 15 Review: Gorgeous Screen, Tough Sell</title>
-      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxNMkhxT3cyNWhwOWhWMkhFdk9rMmZhcVhzUnpyTmVQM3JaY3QzMVpuYTRuUjh1Vi1kaVFUUVVCSlBKTEE0MWVUSE80ai1xYVlobm41Tl82dnBiTmN5RTlrLW51SnFkZGw0OTdwaEVwbnJyMnhMNENnS29JUHZWLXEzWDk1MlByX19Ka2RWclRHQWcwWEdv?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMilAFBVV95cUxNMkhxT3cyNWhwOWhWMkhFdk9rMmZhcVhzUnpyTmVQM3JaY3QzMVpuYTRuUjh1Vi1kaVFUUVVCSlBKTEE0MWVUSE80ai1xYVlobm41Tl82dnBiTmN5RTlrLW51SnFkZGw0OTdwaEVwbnJyMnhMNENnS29JUHZWLXEzWDk1MlByX19Ka2RWclRHQWcwWEdv?oc=5</guid>
-      <category>android</category>
-      <source url="https://news.google.com/">PCMag Australia</source>
-      <pubDate>Tue, 24 Nov 2026 20:49:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
