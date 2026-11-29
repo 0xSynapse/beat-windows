@@ -1,6 +1,22 @@
 {
-  "generated": "2026-11-29T02:12:34.425Z",
+  "generated": "2026-11-29T10:35:35.537Z",
   "items": [
+    {
+      "title": "Last Week on My Mac: Can purgeable space help?",
+      "url": "https://eclecticlight.co/2026/11/29/last-week-on-my-mac-can-purgeable-space-help/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-11-29T08:00:00.000Z"
+    },
+    {
+      "title": "Googlebook Weekly News Recap: November 23 – 29, 2026",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mLS1SZ25BdXZyMWJHU1RkeUNwMERiLXVJdzJjZjlzWVBmVnFqMG5iZnlMRWpuVWJBNXJmdmJlcEFFdFM3bFlYM3BiUFJ4eWRkcGt4YlBXOThock4zcThJdEUzRlZOdnlrdG5PQnBxYTdEMllwdEFj?oc=5",
+      "source": "gbookhub.io",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-11-29T05:06:55.000Z"
+    },
     {
       "title": "SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances",
       "url": "https://www.phoronix.com/news/SquashFS-AI-Patches",
@@ -370,14 +386,6 @@
       "date": "2026-11-24T23:07:02.000Z"
     },
     {
-      "title": "Nvidia and Trump’s State Capitalism",
-      "url": "https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-11-24T22:15:54.000Z"
-    },
-    {
       "title": "Googlebook: Better Now? No. ⭐",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGxJUUZ4anp6OXBJNk15d3lqbEEtd2Q3d0ktTWd6ZDNseS1aRFQxSU9zX2dtV0NUV0IwazhWTlllRDUzZkFxWnY1MjRiU01WTjFnN1c0YlNWU084MzAxblQwZGRyVFZjLWd0dFFvdU1jRjJkLWhNZ1ZHTFU1dXNjcVczdG1TUEJWbHh2Wg?oc=5",
       "source": "Thurrott.com",
@@ -480,14 +488,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-11-20T16:00:10.000Z"
-    },
-    {
-      "title": "Dell XPS Googlebook 13 (2026) Review",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TOW9lUk5OY3JWMGNjdTQ0eFJ1X1BGakliZXp1RlVmU2xOVXAyYXYzejlxMzVGWks3cDBVbWNlNndJX3lMZWhuMzJrZi1pbk1acENMUTNQY1Q3YTBOaXJMazlId25pZHgzWG1JUG5uLUJKUDA?oc=5",
-      "source": "RTINGS.com",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-20T14:33:55.000Z"
     },
     {
       "title": "FreeBSD GUS",

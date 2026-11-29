@@ -5,8 +5,24 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:12:34 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:35:35 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Last Week on My Mac: Can purgeable space help?</title>
+      <link>https://eclecticlight.co/2026/11/29/last-week-on-my-mac-can-purgeable-space-help/</link>
+      <guid isPermaLink="true">https://eclecticlight.co/2026/11/29/last-week-on-my-mac-can-purgeable-space-help/</guid>
+      <category>macos</category>
+      <source url="https://eclecticlight.co/">Eclectic Light</source>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Googlebook Weekly News Recap: November 23 – 29, 2026</title>
+      <link>https://news.google.com/rss/articles/CBMid0FVX3lxTE1mLS1SZ25BdXZyMWJHU1RkeUNwMERiLXVJdzJjZjlzWVBmVnFqMG5iZnlMRWpuVWJBNXJmdmJlcEFFdFM3bFlYM3BiUFJ4eWRkcGt4YlBXOThock4zcThJdEUzRlZOdnlrdG5PQnBxYTdEMllwdEFj?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMid0FVX3lxTE1mLS1SZ25BdXZyMWJHU1RkeUNwMERiLXVJdzJjZjlzWVBmVnFqMG5iZnlMRWpuVWJBNXJmdmJlcEFFdFM3bFlYM3BiUFJ4eWRkcGt4YlBXOThock4zcThJdEUzRlZOdnlrdG5PQnBxYTdEMllwdEFj?oc=5</guid>
+      <category>android</category>
+      <source url="https://news.google.com/">gbookhub.io</source>
+      <pubDate>Sun, 29 Nov 2026 05:06:55 GMT</pubDate>
+    </item>
     <item>
       <title>SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances</title>
       <link>https://www.phoronix.com/news/SquashFS-AI-Patches</link>
@@ -376,14 +392,6 @@
       <pubDate>Tue, 24 Nov 2026 23:07:02 GMT</pubDate>
     </item>
     <item>
-      <title>Nvidia and Trump’s State Capitalism</title>
-      <link>https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c</link>
-      <guid isPermaLink="true">https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c</guid>
-      <category>macos</category>
-      <source url="https://daringfireball.net/">Daring Fireball</source>
-      <pubDate>Tue, 24 Nov 2026 22:15:54 GMT</pubDate>
-    </item>
-    <item>
       <title>Googlebook: Better Now? No. ⭐</title>
       <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxObGxJUUZ4anp6OXBJNk15d3lqbEEtd2Q3d0ktTWd6ZDNseS1aRFQxSU9zX2dtV0NUV0IwazhWTlllRDUzZkFxWnY1MjRiU01WTjFnN1c0YlNWU084MzAxblQwZGRyVFZjLWd0dFFvdU1jRjJkLWhNZ1ZHTFU1dXNjcVczdG1TUEJWbHh2Wg?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijAFBVV95cUxObGxJUUZ4anp6OXBJNk15d3lqbEEtd2Q3d0ktTWd6ZDNseS1aRFQxSU9zX2dtV0NUV0IwazhWTlllRDUzZkFxWnY1MjRiU01WTjFnN1c0YlNWU084MzAxblQwZGRyVFZjLWd0dFFvdU1jRjJkLWhNZ1ZHTFU1dXNjcVczdG1TUEJWbHh2Wg?oc=5</guid>
@@ -398,14 +406,6 @@
       <category>android</category>
       <source url="https://news.google.com/">PCMag Australia</source>
       <pubDate>Tue, 24 Nov 2026 20:49:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>When I need to get technical work done, I still reach for a Chromebook over a Googlebook</title>
-      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQU3BQWTUybkViRmNJT2hCX3ViRkN2MnN4QnFSXzl1dmJ1YzYwaXMzNkZOUXkyWFVtaFdUc2FMNUNNb1pXSzNBVGhWd0JiNWNxdmszTkNFbldkd1R3NTJHRlE3eTc2YjJXN0tnOHVYTW5jVHdVVFZfdnRBc25udFRyUTliUnV0VERNa2tiV00xR3liWXMyYXJIcTZrajBFbjB4OHJfY2FTMGZ4dWRfWkJFajlueU8?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMitAFBVV95cUxQU3BQWTUybkViRmNJT2hCX3ViRkN2MnN4QnFSXzl1dmJ1YzYwaXMzNkZOUXkyWFVtaFdUc2FMNUNNb1pXSzNBVGhWd0JiNWNxdmszTkNFbldkd1R3NTJHRlE3eTc2YjJXN0tnOHVYTW5jVHdVVFZfdnRBc25udFRyUTliUnV0VERNa2tiV00xR3liWXMyYXJIcTZrajBFbjB4OHJfY2FTMGZ4dWRfWkJFajlueU8?oc=5</guid>
-      <category>android</category>
-      <source url="https://news.google.com/">Chrome Unboxed</source>
-      <pubDate>Tue, 24 Nov 2026 18:26:57 GMT</pubDate>
     </item>
   </channel>
 </rss>
