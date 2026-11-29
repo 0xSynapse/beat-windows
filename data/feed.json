@@ -1,6 +1,14 @@
 {
-  "generated": "2026-11-28T20:59:40.156Z",
+  "generated": "2026-11-29T02:12:34.425Z",
   "items": [
+    {
+      "title": "SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances",
+      "url": "https://www.phoronix.com/news/SquashFS-AI-Patches",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-28T21:35:02.000Z"
+    },
     {
       "title": "FreeBSD 15.2-RC1 Brings Last Minute Fixes",
       "url": "https://www.phoronix.com/news/FreeBSD-15.2-RC1",
@@ -224,14 +232,6 @@
       "tag": "linux",
       "site": "https://www.phoronix.com/",
       "date": "2026-11-27T10:52:29.000Z"
-    },
-    {
-      "title": "Tiny Hat: a new Linux distro dedicated to retro gamedev",
-      "url": "https://roboticoverlords.org/tinyhat",
-      "source": "Lobsters · linux",
-      "tag": "linux",
-      "site": "https://lobste.rs/t/linux",
-      "date": "2026-11-27T09:11:13.000Z"
     },
     {
       "title": "How to keep your Apple silicon Mac secure",

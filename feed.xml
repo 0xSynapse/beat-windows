@@ -5,8 +5,16 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:59:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:12:34 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances</title>
+      <link>https://www.phoronix.com/news/SquashFS-AI-Patches</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/SquashFS-AI-Patches</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sat, 28 Nov 2026 21:35:02 GMT</pubDate>
+    </item>
     <item>
       <title>FreeBSD 15.2-RC1 Brings Last Minute Fixes</title>
       <link>https://www.phoronix.com/news/FreeBSD-15.2-RC1</link>
@@ -230,14 +238,6 @@
       <category>linux</category>
       <source url="https://www.phoronix.com/">Phoronix</source>
       <pubDate>Fri, 27 Nov 2026 10:52:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tiny Hat: a new Linux distro dedicated to retro gamedev</title>
-      <link>https://roboticoverlords.org/tinyhat</link>
-      <guid isPermaLink="true">https://roboticoverlords.org/tinyhat</guid>
-      <category>linux</category>
-      <source url="https://lobste.rs/t/linux">Lobsters · linux</source>
-      <pubDate>Fri, 27 Nov 2026 09:11:13 GMT</pubDate>
     </item>
     <item>
       <title>How to keep your Apple silicon Mac secure</title>
