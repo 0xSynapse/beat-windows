@@ -1,6 +1,38 @@
 {
-  "generated": "2026-11-29T19:22:56.534Z",
+  "generated": "2026-11-30T01:58:45.421Z",
   "items": [
+    {
+      "title": "Kernel prepatch 7.4-rc5",
+      "url": "https://lwn.net/Articles/1110302/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-11-29T23:44:31.000Z"
+    },
+    {
+      "title": "Linux 7.4-rc5 Released: \"Another Huge RC\" With All The AI Activity",
+      "url": "https://www.phoronix.com/news/Linux-7.4-rc5-Released",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-29T22:38:25.000Z"
+    },
+    {
+      "title": "Finalist",
+      "url": "https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-11-29T22:07:57.000Z"
+    },
+    {
+      "title": "Linux Overhauls Documentation For Reporting Kernel Security Bugs",
+      "url": "https://www.phoronix.com/news/Linux-7.4-Security-Bugs-Doc",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-29T21:02:56.000Z"
+    },
     {
       "title": "Ladybird Is Now in Alpha",
       "url": "https://ladybird.org/posts/alpha/",
@@ -234,36 +266,12 @@
       "date": "2026-11-27T21:33:54.000Z"
     },
     {
-      "title": "New \"Earthqaic\" Gallium3D Driver Merged For Mesa 27.0",
-      "url": "https://www.phoronix.com/news/Earthqaic-Gallium3D-Mesa-27.0",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-27T20:21:00.000Z"
-    },
-    {
       "title": "KDE Connect made my PC and MacBook feel like a Googlebook with my Android phone",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2ZExDWE5ZR1hPVjZfNFI0aDhneDY5aGNwTFJQTWhnU0ZLZVNRUXBIV0R5NEVReEUzLXVCcUc3NTlIWGVzc01DaDR4VEhUcWo3bWdxSGlObVdHLTRhQ2ZuWGk3blZfM0tYUDlLQVZVRDg0UQ?oc=5",
       "source": "Android Police",
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-11-27T20:00:10.000Z"
-    },
-    {
-      "title": "Pop!_OS 26.04 LTS Has Landed",
-      "url": "https://system76.com/blog/post/pop_os-26-04-lts-has-landed",
-      "source": "Lobsters · linux",
-      "tag": "linux",
-      "site": "https://lobste.rs/t/linux",
-      "date": "2026-11-27T16:42:50.000Z"
-    },
-    {
-      "title": "Linux Dropping Last Of The 1980's VersaModular Eurocard \"VME\" vme_user Code Over AI/LLM Noise",
-      "url": "https://www.phoronix.com/news/Linux-Drops-VME-Bus-User",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-27T15:50:44.000Z"
     },
     {
       "title": "Claude Monet: River Thames",
@@ -376,14 +384,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-11-25T11:20:19.000Z"
-    },
-    {
-      "title": "What space is purgeable, and how to purge it?",
-      "url": "https://eclecticlight.co/2026/11/25/what-space-is-purgeable-and-how-to-purge-it/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-11-25T07:30:00.000Z"
     },
     {
       "title": "Lenovo Googlebook 15 Review: Gorgeous Screen, Tough Sell",

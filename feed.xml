@@ -5,8 +5,40 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:22:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:58:45 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kernel prepatch 7.4-rc5</title>
+      <link>https://lwn.net/Articles/1110302/</link>
+      <guid isPermaLink="true">https://lwn.net/Articles/1110302/</guid>
+      <category>linux</category>
+      <source url="https://lwn.net/">LWN</source>
+      <pubDate>Sun, 29 Nov 2026 23:44:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Linux 7.4-rc5 Released: &quot;Another Huge RC&quot; With All The AI Activity</title>
+      <link>https://www.phoronix.com/news/Linux-7.4-rc5-Released</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-7.4-rc5-Released</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 29 Nov 2026 22:38:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>Finalist</title>
+      <link>https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026</link>
+      <guid isPermaLink="true">https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026</guid>
+      <category>macos</category>
+      <source url="https://daringfireball.net/">Daring Fireball</source>
+      <pubDate>Sun, 29 Nov 2026 22:07:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>Linux Overhauls Documentation For Reporting Kernel Security Bugs</title>
+      <link>https://www.phoronix.com/news/Linux-7.4-Security-Bugs-Doc</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-7.4-Security-Bugs-Doc</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 29 Nov 2026 21:02:56 GMT</pubDate>
+    </item>
     <item>
       <title>Ladybird Is Now in Alpha</title>
       <link>https://ladybird.org/posts/alpha/</link>
@@ -240,36 +272,12 @@
       <pubDate>Fri, 27 Nov 2026 21:33:54 GMT</pubDate>
     </item>
     <item>
-      <title>New &quot;Earthqaic&quot; Gallium3D Driver Merged For Mesa 27.0</title>
-      <link>https://www.phoronix.com/news/Earthqaic-Gallium3D-Mesa-27.0</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Earthqaic-Gallium3D-Mesa-27.0</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 27 Nov 2026 20:21:00 GMT</pubDate>
-    </item>
-    <item>
       <title>KDE Connect made my PC and MacBook feel like a Googlebook with my Android phone</title>
       <link>https://news.google.com/rss/articles/CBMickFVX3lxTFB2ZExDWE5ZR1hPVjZfNFI0aDhneDY5aGNwTFJQTWhnU0ZLZVNRUXBIV0R5NEVReEUzLXVCcUc3NTlIWGVzc01DaDR4VEhUcWo3bWdxSGlObVdHLTRhQ2ZuWGk3blZfM0tYUDlLQVZVRDg0UQ?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMickFVX3lxTFB2ZExDWE5ZR1hPVjZfNFI0aDhneDY5aGNwTFJQTWhnU0ZLZVNRUXBIV0R5NEVReEUzLXVCcUc3NTlIWGVzc01DaDR4VEhUcWo3bWdxSGlObVdHLTRhQ2ZuWGk3blZfM0tYUDlLQVZVRDg0UQ?oc=5</guid>
       <category>android</category>
       <source url="https://news.google.com/">Android Police</source>
       <pubDate>Fri, 27 Nov 2026 20:00:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Pop!_OS 26.04 LTS Has Landed</title>
-      <link>https://system76.com/blog/post/pop_os-26-04-lts-has-landed</link>
-      <guid isPermaLink="true">https://system76.com/blog/post/pop_os-26-04-lts-has-landed</guid>
-      <category>linux</category>
-      <source url="https://lobste.rs/t/linux">Lobsters · linux</source>
-      <pubDate>Fri, 27 Nov 2026 16:42:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>Linux Dropping Last Of The 1980's VersaModular Eurocard &quot;VME&quot; vme_user Code Over AI/LLM Noise</title>
-      <link>https://www.phoronix.com/news/Linux-Drops-VME-Bus-User</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-Drops-VME-Bus-User</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 27 Nov 2026 15:50:44 GMT</pubDate>
     </item>
     <item>
       <title>Claude Monet: River Thames</title>
@@ -382,14 +390,6 @@
       <category>android</category>
       <source url="https://news.google.com/">gbookhub.io</source>
       <pubDate>Wed, 25 Nov 2026 11:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>What space is purgeable, and how to purge it?</title>
-      <link>https://eclecticlight.co/2026/11/25/what-space-is-purgeable-and-how-to-purge-it/</link>
-      <guid isPermaLink="true">https://eclecticlight.co/2026/11/25/what-space-is-purgeable-and-how-to-purge-it/</guid>
-      <category>macos</category>
-      <source url="https://eclecticlight.co/">Eclectic Light</source>
-      <pubDate>Wed, 25 Nov 2026 07:30:00 GMT</pubDate>
     </item>
     <item>
       <title>Lenovo Googlebook 15 Review: Gorgeous Screen, Tough Sell</title>
