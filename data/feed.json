@@ -1,6 +1,62 @@
 {
-  "generated": "2026-11-30T01:58:45.421Z",
+  "generated": "2026-11-30T11:46:56.086Z",
   "items": [
+    {
+      "title": "Linux 7.5 To Introduce \"slab_tiny\" Boot Option For Systems With Extremely Limited RAM",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Slab-Tiny",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-30T11:23:42.000Z"
+    },
+    {
+      "title": "CapivaOS brings a Googlebook-style Android desktop to PCs you already own",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0lKNC0tWnhQUWwtRmhKcjNMczNwNU1uWmVfcEhWU0NaUlVxUERNeVNsN291OHR1Z190QW9NSXV1enVpNUp6NTN4djZkWWpWNFB3UlZDcnVsVHFBTzlUOEkwbWZnRzBLX0RpN2ZlM1lPOGYxa3dCQmpaZGJ2MjdKUmNtS0hiQnB0bG0zTGE4U1htYmZSMlNCdXFlaE0zSUgxcGd2cHR6Vlg5bDJwMUQ2ZVNzaE0?oc=5",
+      "source": "Digital Trends",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-11-30T11:22:37.000Z"
+    },
+    {
+      "title": "Linux Patches Bring Up The Razer Edge Handheld Gaming Console",
+      "url": "https://www.phoronix.com/news/Razer-Edge-Linux-Patches",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-30T11:09:10.000Z"
+    },
+    {
+      "title": "LLVM/Clang Lands Missed Optimization For Old AMD Bulldozer CPUs",
+      "url": "https://www.phoronix.com/news/LLVM-Clang-Missed-Bulldozer-Opt",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-11-30T10:54:03.000Z"
+    },
+    {
+      "title": "You can use Touch ID for sudo",
+      "url": "https://modulovalue.com/blog/touch-id-for-sudo/",
+      "source": "Lobsters · mac",
+      "tag": "macos",
+      "site": "https://lobste.rs/t/mac",
+      "date": "2026-11-30T09:30:27.000Z"
+    },
+    {
+      "title": "Solutions to Saturday Mac riddles 388",
+      "url": "https://eclecticlight.co/2026/11/30/solutions-to-saturday-mac-riddles-388/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-11-30T09:00:00.000Z"
+    },
+    {
+      "title": "Can an external SSD save money?",
+      "url": "https://eclecticlight.co/2026/11/30/can-an-external-ssd-save-money/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-11-30T07:30:00.000Z"
+    },
     {
       "title": "Kernel prepatch 7.4-rc5",
       "url": "https://lwn.net/Articles/1110302/",
@@ -202,14 +258,6 @@
       "date": "2026-11-28T11:20:34.000Z"
     },
     {
-      "title": "KDE Plasma 6.9 Lands More Improvements Ahead Of The Holidays",
-      "url": "https://www.phoronix.com/news/KDE-Plasma-6.9-End-November",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-28T10:54:07.000Z"
-    },
-    {
       "title": "Saturday Mac riddles 388",
       "url": "https://eclecticlight.co/2026/11/28/saturday-mac-riddles-388/",
       "source": "Eclectic Light",
@@ -224,14 +272,6 @@
       "tag": "macos",
       "site": "https://eclecticlight.co/",
       "date": "2026-11-28T08:00:00.000Z"
-    },
-    {
-      "title": "Wine 11.23 Released With Support For ARM64 macOS, AVX In 32-bit Emulation On ARM64",
-      "url": "https://www.phoronix.com/news/Wine-11.23-Released",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-28T01:31:43.000Z"
     },
     {
       "title": "Googlebooks Vs. Samsung Galaxy Tablets: Which Device Should You Buy?",
@@ -256,14 +296,6 @@
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-11-27T23:41:26.000Z"
-    },
-    {
-      "title": "GMKtec EVO-X2 AMD Ryzen AI Max+ Strix Halo Mini PC",
-      "url": "https://www.phoronix.com/review/gmktec-evo-x2",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-27T21:33:54.000Z"
     },
     {
       "title": "KDE Connect made my PC and MacBook feel like a Googlebook with my Android phone",
@@ -352,30 +384,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-11-25T18:24:48.000Z"
-    },
-    {
-      "title": "‘The Life of a Composer’",
-      "url": "https://composer.pablostanley.com/#1",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-11-25T17:04:06.000Z"
-    },
-    {
-      "title": "20 Percent He Has Other Problems, Which This Margin Is Too Narrow to Contain",
-      "url": "https://www.wsj.com/politics/policy/trump-says-he-protects-brilliant-ceos-like-elon-musk-and-jensen-huang-b977cfda?st=7ctVgP",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-11-25T16:22:27.000Z"
-    },
-    {
-      "title": "Painting a good story: Popularity",
-      "url": "https://eclecticlight.co/2026/11/25/painting-a-good-story-popularity/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-11-25T12:30:00.000Z"
     },
     {
       "title": "Googlebook Play/Pause Keyboard Shortcuts in the Works, With a Workaround",
@@ -480,14 +488,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-11-20T20:11:16.000Z"
-    },
-    {
-      "title": "Samsung is skipping Googlebook OS to build its own One UI-powered Android laptops",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUE1kdVd1M3lIeWY5RktsNjllUUVGOVU4Y2EyUUljeTFLWlRnSUl4YktmdmRNb3hva0R2ZTZGN21COEV5ajNYaFIzSlpQZ2hybkh1TUc4VElseWlPRlF3ZHI4eUpXV1p0ZUxUZDJEQzQ2MDhReE9FeHFKNTBXSGhIRDRQSXpFWjk0S2RCY2dHOHZEZzIzR0NUdGNydE1EcXpMZGNSZ3VYMk1udGN1?oc=5",
-      "source": "Chrome Unboxed",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-20T16:49:38.000Z"
     },
     {
       "title": "FreeBSD GUS",

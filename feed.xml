@@ -5,8 +5,64 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 01:58:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:46:56 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Linux 7.5 To Introduce &quot;slab_tiny&quot; Boot Option For Systems With Extremely Limited RAM</title>
+      <link>https://www.phoronix.com/news/Linux-7.5-Slab-Tiny</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-7.5-Slab-Tiny</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Mon, 30 Nov 2026 11:23:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>CapivaOS brings a Googlebook-style Android desktop to PCs you already own</title>
+      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0lKNC0tWnhQUWwtRmhKcjNMczNwNU1uWmVfcEhWU0NaUlVxUERNeVNsN291OHR1Z190QW9NSXV1enVpNUp6NTN4djZkWWpWNFB3UlZDcnVsVHFBTzlUOEkwbWZnRzBLX0RpN2ZlM1lPOGYxa3dCQmpaZGJ2MjdKUmNtS0hiQnB0bG0zTGE4U1htYmZSMlNCdXFlaE0zSUgxcGd2cHR6Vlg5bDJwMUQ2ZVNzaE0?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0lKNC0tWnhQUWwtRmhKcjNMczNwNU1uWmVfcEhWU0NaUlVxUERNeVNsN291OHR1Z190QW9NSXV1enVpNUp6NTN4djZkWWpWNFB3UlZDcnVsVHFBTzlUOEkwbWZnRzBLX0RpN2ZlM1lPOGYxa3dCQmpaZGJ2MjdKUmNtS0hiQnB0bG0zTGE4U1htYmZSMlNCdXFlaE0zSUgxcGd2cHR6Vlg5bDJwMUQ2ZVNzaE0?oc=5</guid>
+      <category>android</category>
+      <source url="https://news.google.com/">Digital Trends</source>
+      <pubDate>Mon, 30 Nov 2026 11:22:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>Linux Patches Bring Up The Razer Edge Handheld Gaming Console</title>
+      <link>https://www.phoronix.com/news/Razer-Edge-Linux-Patches</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Razer-Edge-Linux-Patches</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Mon, 30 Nov 2026 11:09:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>LLVM/Clang Lands Missed Optimization For Old AMD Bulldozer CPUs</title>
+      <link>https://www.phoronix.com/news/LLVM-Clang-Missed-Bulldozer-Opt</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/LLVM-Clang-Missed-Bulldozer-Opt</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Mon, 30 Nov 2026 10:54:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>You can use Touch ID for sudo</title>
+      <link>https://modulovalue.com/blog/touch-id-for-sudo/</link>
+      <guid isPermaLink="true">https://modulovalue.com/blog/touch-id-for-sudo/</guid>
+      <category>macos</category>
+      <source url="https://lobste.rs/t/mac">Lobsters · mac</source>
+      <pubDate>Mon, 30 Nov 2026 09:30:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>Solutions to Saturday Mac riddles 388</title>
+      <link>https://eclecticlight.co/2026/11/30/solutions-to-saturday-mac-riddles-388/</link>
+      <guid isPermaLink="true">https://eclecticlight.co/2026/11/30/solutions-to-saturday-mac-riddles-388/</guid>
+      <category>macos</category>
+      <source url="https://eclecticlight.co/">Eclectic Light</source>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Can an external SSD save money?</title>
+      <link>https://eclecticlight.co/2026/11/30/can-an-external-ssd-save-money/</link>
+      <guid isPermaLink="true">https://eclecticlight.co/2026/11/30/can-an-external-ssd-save-money/</guid>
+      <category>macos</category>
+      <source url="https://eclecticlight.co/">Eclectic Light</source>
+      <pubDate>Mon, 30 Nov 2026 07:30:00 GMT</pubDate>
+    </item>
     <item>
       <title>Kernel prepatch 7.4-rc5</title>
       <link>https://lwn.net/Articles/1110302/</link>
@@ -208,14 +264,6 @@
       <pubDate>Sat, 28 Nov 2026 11:20:34 GMT</pubDate>
     </item>
     <item>
-      <title>KDE Plasma 6.9 Lands More Improvements Ahead Of The Holidays</title>
-      <link>https://www.phoronix.com/news/KDE-Plasma-6.9-End-November</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/KDE-Plasma-6.9-End-November</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Sat, 28 Nov 2026 10:54:07 GMT</pubDate>
-    </item>
-    <item>
       <title>Saturday Mac riddles 388</title>
       <link>https://eclecticlight.co/2026/11/28/saturday-mac-riddles-388/</link>
       <guid isPermaLink="true">https://eclecticlight.co/2026/11/28/saturday-mac-riddles-388/</guid>
@@ -230,14 +278,6 @@
       <category>macos</category>
       <source url="https://eclecticlight.co/">Eclectic Light</source>
       <pubDate>Sat, 28 Nov 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Wine 11.23 Released With Support For ARM64 macOS, AVX In 32-bit Emulation On ARM64</title>
-      <link>https://www.phoronix.com/news/Wine-11.23-Released</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Wine-11.23-Released</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Sat, 28 Nov 2026 01:31:43 GMT</pubDate>
     </item>
     <item>
       <title>Googlebooks Vs. Samsung Galaxy Tablets: Which Device Should You Buy?</title>
@@ -262,14 +302,6 @@
       <category>macos</category>
       <source url="https://daringfireball.net/">Daring Fireball</source>
       <pubDate>Fri, 27 Nov 2026 23:41:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>GMKtec EVO-X2 AMD Ryzen AI Max+ Strix Halo Mini PC</title>
-      <link>https://www.phoronix.com/review/gmktec-evo-x2</link>
-      <guid isPermaLink="true">https://www.phoronix.com/review/gmktec-evo-x2</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 27 Nov 2026 21:33:54 GMT</pubDate>
     </item>
     <item>
       <title>KDE Connect made my PC and MacBook feel like a Googlebook with my Android phone</title>
@@ -360,30 +392,6 @@
       <pubDate>Wed, 25 Nov 2026 18:24:48 GMT</pubDate>
     </item>
     <item>
-      <title>‘The Life of a Composer’</title>
-      <link>https://composer.pablostanley.com/#1</link>
-      <guid isPermaLink="true">https://composer.pablostanley.com/#1</guid>
-      <category>macos</category>
-      <source url="https://daringfireball.net/">Daring Fireball</source>
-      <pubDate>Wed, 25 Nov 2026 17:04:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>20 Percent He Has Other Problems, Which This Margin Is Too Narrow to Contain</title>
-      <link>https://www.wsj.com/politics/policy/trump-says-he-protects-brilliant-ceos-like-elon-musk-and-jensen-huang-b977cfda?st=7ctVgP</link>
-      <guid isPermaLink="true">https://www.wsj.com/politics/policy/trump-says-he-protects-brilliant-ceos-like-elon-musk-and-jensen-huang-b977cfda?st=7ctVgP</guid>
-      <category>macos</category>
-      <source url="https://daringfireball.net/">Daring Fireball</source>
-      <pubDate>Wed, 25 Nov 2026 16:22:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>Painting a good story: Popularity</title>
-      <link>https://eclecticlight.co/2026/11/25/painting-a-good-story-popularity/</link>
-      <guid isPermaLink="true">https://eclecticlight.co/2026/11/25/painting-a-good-story-popularity/</guid>
-      <category>macos</category>
-      <source url="https://eclecticlight.co/">Eclectic Light</source>
-      <pubDate>Wed, 25 Nov 2026 12:30:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Googlebook Play/Pause Keyboard Shortcuts in the Works, With a Workaround</title>
       <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxQYW9IV1Q0NWxURzdGMkw0S0dMTUdsblQ4VlFfOEZXWnN5d1dDQXE0ejNHMEt0d0VseEVmVVRYSjRVd0U2a3AwMGszc3dMakM0dDBrUXRRU0RiTklJel9nUEJkZVFUZWZqeEpZV05YdDBxaFNxNHlneHc5dDN1dzVjSEVtdk5XZFMycWc?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiigFBVV95cUxQYW9IV1Q0NWxURzdGMkw0S0dMTUdsblQ4VlFfOEZXWnN5d1dDQXE0ejNHMEt0d0VseEVmVVRYSjRVd0U2a3AwMGszc3dMakM0dDBrUXRRU0RiTklJel9nUEJkZVFUZWZqeEpZV05YdDBxaFNxNHlneHc5dDN1dzVjSEVtdk5XZFMycWc?oc=5</guid>
@@ -398,14 +406,6 @@
       <category>android</category>
       <source url="https://news.google.com/">PCMag Middle East</source>
       <pubDate>Wed, 25 Nov 2026 04:16:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>Googlebook: Better Now? No. ⭐</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxObGxJUUZ4anp6OXBJNk15d3lqbEEtd2Q3d0ktTWd6ZDNseS1aRFQxSU9zX2dtV0NUV0IwazhWTlllRDUzZkFxWnY1MjRiU01WTjFnN1c0YlNWU084MzAxblQwZGRyVFZjLWd0dFFvdU1jRjJkLWhNZ1ZHTFU1dXNjcVczdG1TUEJWbHh2Wg?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijAFBVV95cUxObGxJUUZ4anp6OXBJNk15d3lqbEEtd2Q3d0ktTWd6ZDNseS1aRFQxSU9zX2dtV0NUV0IwazhWTlllRDUzZkFxWnY1MjRiU01WTjFnN1c0YlNWU084MzAxblQwZGRyVFZjLWd0dFFvdU1jRjJkLWhNZ1ZHTFU1dXNjcVczdG1TUEJWbHh2Wg?oc=5</guid>
-      <category>android</category>
-      <source url="https://news.google.com/">Thurrott.com</source>
-      <pubDate>Tue, 24 Nov 2026 21:59:48 GMT</pubDate>
     </item>
   </channel>
 </rss>
