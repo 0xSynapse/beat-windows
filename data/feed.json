@@ -1,6 +1,206 @@
 {
-  "generated": "2026-12-01T02:26:30.758Z",
+  "generated": "2026-12-01T21:23:48.495Z",
   "items": [
+    {
+      "title": "Crooked FIFA May Scrap the Absurd Peace Prize It Gave to Crooked Trump",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html?unlocked_article_code=1.UlE.j7uV.aiwHvpLuHlgo",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-01T20:44:46.000Z"
+    },
+    {
+      "title": "Tecolot - Native terminal for macOS",
+      "url": "https://tecolot.com/",
+      "source": "Lobsters · mac",
+      "tag": "macos",
+      "site": "https://lobste.rs/t/mac",
+      "date": "2026-12-01T20:14:09.000Z"
+    },
+    {
+      "title": "KDE Linux Improves Its /etc Handling",
+      "url": "https://www.phoronix.com/news/KDE-Linux-Improves-etc",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-01T19:21:02.000Z"
+    },
+    {
+      "title": "December Android Drop brings tap-to-share to more phones, hands-free Gmail on Android Auto, and 3D emoji",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSk80aEc4ZkhkLVFnbXM3UGR0b3Z4d18xbUU0Q0QtdzVyUFA0TnNIWWtNOHpzNmFEcnlqbXpJR3JyWVF5SzFxR1puRVVOdEJTSy1qMjUtRmdLcV9fcEpIbWc2YVZkTXFHWDBLUWtlbVJGVmFRc01FZElPdHJXeXFEbDlLcFB3X1FqR0ZEZGwwUjBNeE5ibmNNYzQ0VjZvdHZNSU0yOHkxczZfNnRhYUM3cEhVVlI3RllMbHg3UUJvRllYaGRjOFZ0Nw?oc=5",
+      "source": "Chrome Unboxed",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-01T19:00:00.000Z"
+    },
+    {
+      "title": "Android 17’s December update arrives with custom color sliders, better foldable multitasking and more",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMDZKX1QzMDE5LXA3cWRQQi0zdlFJUTZ5bVJJNnNLclM2TGc4VUphcDFldDlMZS1pNUNTb2lzeVZTT3cwc05TRklZeElseDhtT0xSQi12dWJQLXpNUnQtSVRQdlJYV3AtdnpPSVE2c3FlNWRkQTlZRVlXQU0yRHJuLVpBOC13bFVoaDdsSjRYWk5lYUJEYmlHRFRnc1czWWVhNVk5OWtJRXZVc3ZOdFpLYzBIMlotekQ1TFFVcHJiMER0XzU3?oc=5",
+      "source": "Chrome Unboxed",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-01T19:00:00.000Z"
+    },
+    {
+      "title": "COSMIC Epoch 1.12 Released With Theme Bundles, Other Improvements",
+      "url": "https://www.phoronix.com/news/COSMIC-Epoch-1.12",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-01T17:49:10.000Z"
+    },
+    {
+      "title": "Chrome 158 for Googlebook brings 15 new features & improvements",
+      "url": "https://9to5google.com/2026/12/01/chrome-158-googlebook/",
+      "source": "9to5Google · Googlebook",
+      "tag": "android",
+      "site": "https://9to5google.com/guides/googlebook/",
+      "date": "2026-12-01T17:26:52.000Z"
+    },
+    {
+      "title": "Can Apple TV 4K + 4 HomePods Replace a Real Soundbar?",
+      "url": "https://www.youtube.com/watch?v=2TFjTjwoOdc",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-01T16:41:38.000Z"
+    },
+    {
+      "title": "Dell XPS 14 Performance With Omarchy vs. Ubuntu Linux",
+      "url": "https://www.phoronix.com/review/dell-xps-14-omarchy",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-01T16:27:41.000Z"
+    },
+    {
+      "title": "Linux 7.5 To Introduce An In-Kernel QUIC Implementation",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Networking-QUIC",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-01T14:16:40.000Z"
+    },
+    {
+      "title": "[$] Asymmetric cryptography is feeling the squeeze",
+      "url": "https://lwn.net/Articles/1110270/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-01T14:03:14.000Z"
+    },
+    {
+      "title": "Ubuntu Concept ISOs Released For NVIDIA RTX Spark Systems",
+      "url": "https://www.phoronix.com/news/Ubuntu-Concept-RTX-Spark",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-01T14:01:17.000Z"
+    },
+    {
+      "title": "Security updates for Tuesday",
+      "url": "https://lwn.net/Articles/1110805/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-01T13:29:04.000Z"
+    },
+    {
+      "title": "Final 5.x stable kernels",
+      "url": "https://lwn.net/Articles/1110634/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-01T13:25:49.000Z"
+    },
+    {
+      "title": "NVIDIA's CUDA-Oxide 0.5 Brings Support For Provably Safe GPU Kernels",
+      "url": "https://www.phoronix.com/news/NVIDIA-CUDA-Oxide-0.5",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-01T13:09:18.000Z"
+    },
+    {
+      "title": "Portraits of trees: Alexandre Calame and Ferdinand Hodler",
+      "url": "https://eclecticlight.co/2026/12/01/portraits-of-trees-alexandre-calame-and-ferdinand-hodler/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-01T12:30:00.000Z"
+    },
+    {
+      "title": "Linux 5.10 LTS & 5.15 LTS Kernels Reach End Of Life",
+      "url": "https://www.phoronix.com/news/Linux-5.10-5.15-LTS-EOL",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-01T11:30:36.000Z"
+    },
+    {
+      "title": "New AVX2 Optimizations For SHA-512 Heading To Linux 7.5",
+      "url": "https://www.phoronix.com/news/Linux-7.5-SHA-512-More-AVX2",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-01T11:23:02.000Z"
+    },
+    {
+      "title": "Linux PCIe Initialization ~20% Faster At Boot With Pending Patch",
+      "url": "https://www.phoronix.com/news/Linux-PCI-Init-Use-MMCONFIG",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-01T11:13:01.000Z"
+    },
+    {
+      "title": "KDE Plasma 6.8.4 Released With More Wayland Fixes, Few Crash Fixes",
+      "url": "https://www.phoronix.com/news/KDE-Plasma-6.8.4-Released",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-01T10:58:22.000Z"
+    },
+    {
+      "title": "Reminder: Black Friday Deal & The Unfortunate Ad Network Situation This Year",
+      "url": "https://www.phoronix.com/news/Black-Friday-Week-2026",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-01T10:42:00.000Z"
+    },
+    {
+      "title": "Advent of CVE - 24 daily security puzzles on a 100% static site",
+      "url": "https://adventofcve.com/",
+      "source": "Lobsters · linux",
+      "tag": "linux",
+      "site": "https://lobste.rs/t/linux",
+      "date": "2026-12-01T09:14:30.000Z"
+    },
+    {
+      "title": "When should you run Disk Utility’s First Aid?",
+      "url": "https://eclecticlight.co/2026/12/01/when-should-you-run-disk-utilitys-first-aid/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-01T07:30:00.000Z"
+    },
+    {
+      "title": "ASUS Googlebook 14 Drops $300 to $999 for Cyber Monday; Tested Battery Misses 18-Hour Claim",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUWV3eVMxbW4tQnpRX01zeEItWlBhV0VERW0xZHpES3JUcTNmTzB1dGFoSkhzNUxUdUhqR21DN0F1TFZEU1E2UFVYX3kxS0RMVmtrNzl6TE9KY0o2djdmS0RjMV9VQUo0OHBtQkQzeHRSekhSRnJLeG5BREZDWU45anhoRTkzQ2tIVjZXdU9UdUhpZXlBTHNMbjFGM01uN3g2NkttUWNRRExmXzZ5eDBBVnhQeHhZeU9MMU1fRGtXOU52YUxteUF3N0NSSV8zUzQ4TkE?oc=5",
+      "source": "Tech Times",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-01T05:46:22.000Z"
+    },
+    {
+      "title": "The Talk Show: ‘Lick Fewer Things’",
+      "url": "https://daringfireball.net/thetalkshow/2026/11/30/ep-458",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-01T03:30:38.000Z"
+    },
     {
       "title": "AMD EPYC 9006 Dominated November Along With Linux 7.4 Kernel Happenings",
       "url": "https://www.phoronix.com/news/November-2026-Highlights",
@@ -74,94 +274,6 @@
       "date": "2026-11-30T17:39:27.000Z"
     },
     {
-      "title": "[$] DNF4 and modularity slated to go away in Fedora 46",
-      "url": "https://lwn.net/Articles/1108358/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-11-30T16:25:11.000Z"
-    },
-    {
-      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-      "source": "Lobsters · linux",
-      "tag": "linux",
-      "site": "https://lobste.rs/t/linux",
-      "date": "2026-11-30T15:52:24.000Z"
-    },
-    {
-      "title": "A new approach to Raspberry Pi OS releases",
-      "url": "https://lwn.net/Articles/1110588/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-11-30T15:50:36.000Z"
-    },
-    {
-      "title": "code.opensuse.org shutting down",
-      "url": "https://lwn.net/Articles/1110585/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-11-30T14:53:14.000Z"
-    },
-    {
-      "title": "AMD Server Performance Up 200x Geo Mean & 13,402x Peak In Under 20 Years: Opteron vs. 6th Gen EPYC Benchmarks",
-      "url": "https://www.phoronix.com/review/amd-opteron-epyc-zen6",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-30T14:40:00.000Z"
-    },
-    {
-      "title": "Raspberry Pi OS Turns To Daily ISO Releases Due To All The AI-Generated Security Issues",
-      "url": "https://www.phoronix.com/news/Raspberry-Pi-OS-Daily-ISOs",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-30T14:25:01.000Z"
-    },
-    {
-      "title": "Three stable kernels for Monday",
-      "url": "https://lwn.net/Articles/1109665/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-11-30T13:59:27.000Z"
-    },
-    {
-      "title": "Linux 7.5 On Track For Landing Initial Tenstorrent Atlantis Platform Support",
-      "url": "https://www.phoronix.com/news/Tenstorrent-Atlantis-Linux-DT",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-30T13:46:30.000Z"
-    },
-    {
-      "title": "Security updates for Monday",
-      "url": "https://lwn.net/Articles/1110572/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-11-30T13:45:03.000Z"
-    },
-    {
-      "title": "openSUSE 2026 board election results",
-      "url": "https://lwn.net/Articles/1110329/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-11-30T13:30:24.000Z"
-    },
-    {
-      "title": "FreeRDP 3.34 Adds Experimental AV2 & HEVC Codec Support",
-      "url": "https://www.phoronix.com/news/FreeRDP-3.34-Released",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-30T12:57:46.000Z"
-    },
-    {
       "title": "Hero or hooligan: Aeneas as founder and god",
       "url": "https://eclecticlight.co/2026/11/30/hero-or-hooligan-aeneas-as-founder-and-god/",
       "source": "Eclectic Light",
@@ -170,36 +282,12 @@
       "date": "2026-11-30T12:30:00.000Z"
     },
     {
-      "title": "Linux 7.5 To Introduce \"slab_tiny\" Boot Option For Systems With Extremely Limited RAM",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Slab-Tiny",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-30T11:23:42.000Z"
-    },
-    {
       "title": "CapivaOS brings a Googlebook-style Android desktop to PCs you already own",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0lKNC0tWnhQUWwtRmhKcjNMczNwNU1uWmVfcEhWU0NaUlVxUERNeVNsN291OHR1Z190QW9NSXV1enVpNUp6NTN4djZkWWpWNFB3UlZDcnVsVHFBTzlUOEkwbWZnRzBLX0RpN2ZlM1lPOGYxa3dCQmpaZGJ2MjdKUmNtS0hiQnB0bG0zTGE4U1htYmZSMlNCdXFlaE0zSUgxcGd2cHR6Vlg5bDJwMUQ2ZVNzaE0?oc=5",
       "source": "Digital Trends",
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-11-30T11:22:37.000Z"
-    },
-    {
-      "title": "Linux Patches Bring Up The Razer Edge Handheld Gaming Console",
-      "url": "https://www.phoronix.com/news/Razer-Edge-Linux-Patches",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-30T11:09:10.000Z"
-    },
-    {
-      "title": "LLVM/Clang Lands Missed Optimization For Old AMD Bulldozer CPUs",
-      "url": "https://www.phoronix.com/news/LLVM-Clang-Missed-Bulldozer-Opt",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-30T10:54:03.000Z"
     },
     {
       "title": "You can use Touch ID for sudo",
@@ -224,14 +312,6 @@
       "tag": "macos",
       "site": "https://eclecticlight.co/",
       "date": "2026-11-30T07:30:00.000Z"
-    },
-    {
-      "title": "Kernel prepatch 7.4-rc5",
-      "url": "https://lwn.net/Articles/1110302/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-11-29T23:44:31.000Z"
     },
     {
       "title": "Finalist",
@@ -330,14 +410,6 @@
       "date": "2026-11-27T23:50:13.000Z"
     },
     {
-      "title": "Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&leadSource=article-gifting",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-11-27T23:41:26.000Z"
-    },
-    {
       "title": "KDE Connect made my PC and MacBook feel like a Googlebook with my Android phone",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2ZExDWE5ZR1hPVjZfNFI0aDhneDY5aGNwTFJQTWhnU0ZLZVNRUXBIV0R5NEVReEUzLXVCcUc3NTlIWGVzc01DaDR4VEhUcWo3bWdxSGlObVdHLTRhQ2ZuWGk3blZfM0tYUDlLQVZVRDg0UQ?oc=5",
       "source": "Android Police",
@@ -346,52 +418,12 @@
       "date": "2026-11-27T20:00:10.000Z"
     },
     {
-      "title": "Claude Monet: River Thames",
-      "url": "https://eclecticlight.co/2026/11/27/claude-monet-river-thames/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-11-27T12:30:00.000Z"
-    },
-    {
-      "title": "How to keep your Apple silicon Mac secure",
-      "url": "https://eclecticlight.co/2026/11/27/how-to-keep-your-apple-silicon-mac-secure/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-11-27T07:30:00.000Z"
-    },
-    {
-      "title": "★ Obvious Affordances Are Due for a Comeback",
-      "url": "https://daringfireball.net/2026/11/obvious_affordances_are_due_for_a_comeback",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-11-26T15:11:46.000Z"
-    },
-    {
       "title": "Samsung's Android laptop could beat the Googlebook at its own game",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1VNRnQzbWRUcU5RM0RhNDVZSlRRdjJfSE9oc3ZhNDFGVlVCWWtGWVpGT2NqeW5DMnZOZ0tMM0ZzNGFKLUlLNlZzdjNJWWg5QlBGYWRYeXFtUUpOMzRFaGR3anhuN2ZPSVRWTl9ITTFpZGQ5dnRzM2hpczc4MTA5MzRRMmtvWl9uNGUzZVE3a1ZxazFMc2ZFTUZ6dWU?oc=5",
       "source": "Android Police",
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-11-26T14:19:10.000Z"
-    },
-    {
-      "title": "Painting with impaired vision: Henri Harpignies",
-      "url": "https://eclecticlight.co/2026/11/26/painting-with-impaired-vision-henri-harpignies/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-11-26T12:30:00.000Z"
-    },
-    {
-      "title": "Spotlight has problems with case in text search",
-      "url": "https://eclecticlight.co/2026/11/26/spotlight-has-problems-with-case-in-text-search/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-11-26T07:30:00.000Z"
     },
     {
       "title": "Flagships, tablets, or budget laptops: why the Googlebook launch was always going to be a gamble",
@@ -458,36 +490,12 @@
       "date": "2026-11-24T05:55:31.000Z"
     },
     {
-      "title": "Googlebook’s Chrome browser is still missing desktop basics like ‘Cast Tab’",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlZUYVYzcWtnaHVLazNvTVctLWRnbUZMaXdtVm1MWkprMXNsbjJ5MG1xcGZ0am1jNTc4ZFpzeWthaE5ySjhxVThOX3k1bFB2YlJsYmFxbklEd00tS1VLbjh4UzVxQWJmdk5oaVNiSzhDVzAxNk9nR2JTdWNXVFZBWXBxQ2pYSHpDeV9sREtLREZJeVplOF9nQmpvRFNLZkd2?oc=5",
-      "source": "Chrome Unboxed",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-23T17:34:02.000Z"
-    },
-    {
-      "title": "Lenovo Googlebook 15 Review: Excellent Hardware Searching for an Operating System",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOXJ1XzlWUWd4VDBHV3BsRE1mbktsbl9hSmJVMXluTk1ZTVp6clBoWFFSYWxWR2dXdGs5WXFfRzBtRnY4QWt6VlFfVnNNaDhoZWlXWEtmOUFKOHpNNy1HZ1FreGVuYlAzek1uOTgwN3RLd1poZFZScUFSMzBFYlBDOGVUSmN5SVlsVkVGYXdiQWFXODR2a3gtUkdtcnZNb0t5ZU5EQ05sWUdxV2pXZ2Fr?oc=5",
-      "source": "Dawan Africa",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-23T15:35:39.000Z"
-    },
-    {
-      "title": "Googlebook Weekly News Recap: November 16 – 22, 2026",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94N201RFhzQXZHQkQyQzFOVjM1RlE4a3l1TU00RFFacklvV3RNUU1FZmMxWHJlUVRzNVFpOWtERXJwVDZkUVFIaGlFc3A1am5rRTZSZ25MR29CQk9ad29LNmRlNnlUc0wxOXQ1SGNqTkNzaFBrNkJ3?oc=5",
-      "source": "gbookhub.io",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-22T06:01:20.000Z"
-    },
-    {
-      "title": "Gboard is testing a paste shortcut that could fix a huge Googlebook annoyance",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYlJOQ1BGUEVwMExmYmdidDJ6WTdsX2VYY3NtbWVmOEQxbnJfRXpLRF9rMkJUYTUwYXdLM2J0YV8zT3A5X3doNE51RlhMMHRSalducDNGQWJtUkJkT3lCcGlOZlVzUWVmbWgxUzVjWnlSVEkyMW56NG5pVmNQOGhGU0pSUHFtbzFfd2FsTlVYeFZyN2p5b1hESGx2bEJWeklHYmtWUmdDOA?oc=5",
-      "source": "Chrome Unboxed",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-21T20:11:18.000Z"
+      "title": "sysdeck: Raycast for Linux & BSD",
+      "url": "https://xn--gckvb8fzb.com/sysdeck-raycast-for-linux-bsd/",
+      "source": "Lobsters · openbsd",
+      "tag": "bsd",
+      "site": "https://lobste.rs/t/openbsd",
+      "date": "2026-11-18T23:26:59.000Z"
     },
     {
       "title": "FreeBSD GUS",
@@ -536,14 +544,6 @@
       "tag": "bsd",
       "site": "https://lobste.rs/t/freebsd",
       "date": "2026-11-08T16:58:03.000Z"
-    },
-    {
-      "title": "Work on GEFS (the Good Enough File System) for OpenBSD progresses",
-      "url": "https://www.undeadly.org/cgi?action=article;sid=20261101115637",
-      "source": "Lobsters · openbsd",
-      "tag": "bsd",
-      "site": "https://lobste.rs/t/openbsd",
-      "date": "2026-11-01T20:13:29.000Z"
     }
   ]
 }
