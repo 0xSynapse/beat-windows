@@ -1,6 +1,142 @@
 {
-  "generated": "2026-12-01T21:23:48.495Z",
+  "generated": "2026-12-02T17:32:07.840Z",
   "items": [
+    {
+      "title": "Christopher Nolan on Michael Caine",
+      "url": "https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-02T16:36:06.000Z"
+    },
+    {
+      "title": "Sashiko 0.9.6 Now Provides First-Class AI Code Review For LLVM/Clang & Binutils-GDB",
+      "url": "https://www.phoronix.com/news/Sashiko-0.9.6",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-02T16:13:17.000Z"
+    },
+    {
+      "title": "[$] Hardening system-call dispatch",
+      "url": "https://lwn.net/Articles/1110591/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-02T15:45:19.000Z"
+    },
+    {
+      "title": "Epic Games Brings Fortnite To Linux In Beta Form With EAC v2",
+      "url": "https://www.phoronix.com/news/Epic-Fortnite-Linux-Beta",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-02T15:22:20.000Z"
+    },
+    {
+      "title": "Wayland's Weston 17 Alpha Released With Vulkan Improvements, LLM Usage Guidelines",
+      "url": "https://www.phoronix.com/news/Weston-17.0-Alpha",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-02T14:25:54.000Z"
+    },
+    {
+      "title": "Security updates for Wednesday",
+      "url": "https://lwn.net/Articles/1111100/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-02T14:05:07.000Z"
+    },
+    {
+      "title": "Rustls 0.23.47 Released With Another Security Fix",
+      "url": "https://www.phoronix.com/news/Rustls-0.23.47",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-02T13:12:38.000Z"
+    },
+    {
+      "title": "Painting a good story: All the rage",
+      "url": "https://eclecticlight.co/2026/12/02/painting-a-good-story-all-the-rage/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-02T12:30:00.000Z"
+    },
+    {
+      "title": "Radeon Software For Linux 26.17 Includes HDMI 2.1 Support",
+      "url": "https://www.phoronix.com/news/Radeon-Software-Linux-26.17",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-02T11:20:39.000Z"
+    },
+    {
+      "title": "AI-Developed NVDRIVER v0.2 Brings Improved Installer, Hardware Fixes",
+      "url": "https://www.phoronix.com/news/NVDRIVER-0.2",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-02T11:07:54.000Z"
+    },
+    {
+      "title": "Linux Multikernel Effort Now Works On RISC-V, AMD IOMMU Integration",
+      "url": "https://www.phoronix.com/news/Linux-Multikernel-RISC-V",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-02T10:51:20.000Z"
+    },
+    {
+      "title": "A primer on bundles, packages and frameworks",
+      "url": "https://eclecticlight.co/2026/12/02/a-primer-on-bundles-packages-and-frameworks/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-02T07:30:00.000Z"
+    },
+    {
+      "title": "Steam On Linux Use Back Above 4% During November 2026",
+      "url": "https://www.phoronix.com/news/Steam-Survey-November-2026",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-02T01:21:57.000Z"
+    },
+    {
+      "title": "NVIDIA 620.85.02 Linux Driver Brings More \"Minor Bug Fixes & Improvements\"",
+      "url": "https://www.phoronix.com/news/NVIDIA-620.85.02-Linux",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-02T01:15:30.000Z"
+    },
+    {
+      "title": "Michael Caine Dies at 93",
+      "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1.UlE.m8Ww.5zzFQOu4zsMl",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-01T23:59:38.000Z"
+    },
+    {
+      "title": "Warren Buffett Dies at 96",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-01T23:29:50.000Z"
+    },
+    {
+      "title": "Debian Expands Its AI Inference Portal",
+      "url": "https://www.phoronix.com/news/Debian-Expands-Inference-Portal",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-01T21:43:04.000Z"
+    },
     {
       "title": "Crooked FIFA May Scrap the Absurd Peace Prize It Gave to Crooked Trump",
       "url": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html?unlocked_article_code=1.UlE.j7uV.aiwHvpLuHlgo",
@@ -26,16 +162,16 @@
       "date": "2026-12-01T19:21:02.000Z"
     },
     {
-      "title": "December Android Drop brings tap-to-share to more phones, hands-free Gmail on Android Auto, and 3D emoji",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSk80aEc4ZkhkLVFnbXM3UGR0b3Z4d18xbUU0Q0QtdzVyUFA0TnNIWWtNOHpzNmFEcnlqbXpJR3JyWVF5SzFxR1puRVVOdEJTSy1qMjUtRmdLcV9fcEpIbWc2YVZkTXFHWDBLUWtlbVJGVmFRc01FZElPdHJXeXFEbDlLcFB3X1FqR0ZEZGwwUjBNeE5ibmNNYzQ0VjZvdHZNSU0yOHkxczZfNnRhYUM3cEhVVlI3RllMbHg3UUJvRllYaGRjOFZ0Nw?oc=5",
+      "title": "Android 17’s December update arrives with custom color sliders, better foldable multitasking and more",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMDZKX1QzMDE5LXA3cWRQQi0zdlFJUTZ5bVJJNnNLclM2TGc4VUphcDFldDlMZS1pNUNTb2lzeVZTT3cwc05TRklZeElseDhtT0xSQi12dWJQLXpNUnQtSVRQdlJYV3AtdnpPSVE2c3FlNWRkQTlZRVlXQU0yRHJuLVpBOC13bFVoaDdsSjRYWk5lYUJEYmlHRFRnc1czWWVhNVk5OWtJRXZVc3ZOdFpLYzBIMlotekQ1TFFVcHJiMER0XzU3?oc=5",
       "source": "Chrome Unboxed",
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-01T19:00:00.000Z"
     },
     {
-      "title": "Android 17’s December update arrives with custom color sliders, better foldable multitasking and more",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMDZKX1QzMDE5LXA3cWRQQi0zdlFJUTZ5bVJJNnNLclM2TGc4VUphcDFldDlMZS1pNUNTb2lzeVZTT3cwc05TRklZeElseDhtT0xSQi12dWJQLXpNUnQtSVRQdlJYV3AtdnpPSVE2c3FlNWRkQTlZRVlXQU0yRHJuLVpBOC13bFVoaDdsSjRYWk5lYUJEYmlHRFRnc1czWWVhNVk5OWtJRXZVc3ZOdFpLYzBIMlotekQ1TFFVcHJiMER0XzU3?oc=5",
+      "title": "December Android Drop brings tap-to-share to more phones, hands-free Gmail on Android Auto, and 3D emoji",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSk80aEc4ZkhkLVFnbXM3UGR0b3Z4d18xbUU0Q0QtdzVyUFA0TnNIWWtNOHpzNmFEcnlqbXpJR3JyWVF5SzFxR1puRVVOdEJTSy1qMjUtRmdLcV9fcEpIbWc2YVZkTXFHWDBLUWtlbVJGVmFRc01FZElPdHJXeXFEbDlLcFB3X1FqR0ZEZGwwUjBNeE5ibmNNYzQ0VjZvdHZNSU0yOHkxczZfNnRhYUM3cEhVVlI3RllMbHg3UUJvRllYaGRjOFZ0Nw?oc=5",
       "source": "Chrome Unboxed",
       "tag": "android",
       "site": "https://news.google.com/",
@@ -114,68 +250,12 @@
       "date": "2026-12-01T13:25:49.000Z"
     },
     {
-      "title": "NVIDIA's CUDA-Oxide 0.5 Brings Support For Provably Safe GPU Kernels",
-      "url": "https://www.phoronix.com/news/NVIDIA-CUDA-Oxide-0.5",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-01T13:09:18.000Z"
-    },
-    {
       "title": "Portraits of trees: Alexandre Calame and Ferdinand Hodler",
       "url": "https://eclecticlight.co/2026/12/01/portraits-of-trees-alexandre-calame-and-ferdinand-hodler/",
       "source": "Eclectic Light",
       "tag": "macos",
       "site": "https://eclecticlight.co/",
       "date": "2026-12-01T12:30:00.000Z"
-    },
-    {
-      "title": "Linux 5.10 LTS & 5.15 LTS Kernels Reach End Of Life",
-      "url": "https://www.phoronix.com/news/Linux-5.10-5.15-LTS-EOL",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-01T11:30:36.000Z"
-    },
-    {
-      "title": "New AVX2 Optimizations For SHA-512 Heading To Linux 7.5",
-      "url": "https://www.phoronix.com/news/Linux-7.5-SHA-512-More-AVX2",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-01T11:23:02.000Z"
-    },
-    {
-      "title": "Linux PCIe Initialization ~20% Faster At Boot With Pending Patch",
-      "url": "https://www.phoronix.com/news/Linux-PCI-Init-Use-MMCONFIG",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-01T11:13:01.000Z"
-    },
-    {
-      "title": "KDE Plasma 6.8.4 Released With More Wayland Fixes, Few Crash Fixes",
-      "url": "https://www.phoronix.com/news/KDE-Plasma-6.8.4-Released",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-01T10:58:22.000Z"
-    },
-    {
-      "title": "Reminder: Black Friday Deal & The Unfortunate Ad Network Situation This Year",
-      "url": "https://www.phoronix.com/news/Black-Friday-Week-2026",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-01T10:42:00.000Z"
-    },
-    {
-      "title": "Advent of CVE - 24 daily security puzzles on a 100% static site",
-      "url": "https://adventofcve.com/",
-      "source": "Lobsters · linux",
-      "tag": "linux",
-      "site": "https://lobste.rs/t/linux",
-      "date": "2026-12-01T09:14:30.000Z"
     },
     {
       "title": "When should you run Disk Utility’s First Aid?",
@@ -202,28 +282,12 @@
       "date": "2026-12-01T03:30:38.000Z"
     },
     {
-      "title": "AMD EPYC 9006 Dominated November Along With Linux 7.4 Kernel Happenings",
-      "url": "https://www.phoronix.com/news/November-2026-Highlights",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-01T01:49:23.000Z"
-    },
-    {
       "title": "[Sponsor] WorkOS: Internal Apps, Protected From Day One",
       "url": "http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
       "source": "Daring Fireball",
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-12-01T01:46:56.000Z"
-    },
-    {
-      "title": "Omarchy 4.6-rc2 Now Encrypts All New Installs & Brings Gaming Optimizations",
-      "url": "https://www.phoronix.com/news/Omarchy-4.6-rc2",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-01T01:36:35.000Z"
     },
     {
       "title": "8 Useful Chrome 157 Features For Googlebook You Should Know About",
@@ -234,14 +298,6 @@
       "date": "2026-12-01T00:30:00.000Z"
     },
     {
-      "title": "Linux Patches Posted For Additional Snapdragon X2 HP EliteBook X G2q Laptops",
-      "url": "https://www.phoronix.com/news/Linux-HP-EliteBook-X-G2q",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-30T23:20:20.000Z"
-    },
-    {
       "title": "A Closer Look at Claude’s Mac ‘Apps’",
       "url": "https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/",
       "source": "Daring Fireball",
@@ -250,28 +306,12 @@
       "date": "2026-11-30T22:29:19.000Z"
     },
     {
-      "title": "Miracle-WM 0.12 Introduces Official Support For Rust-Based Wobbly Windows",
-      "url": "https://www.phoronix.com/news/Miracle-WM-0.12",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-30T21:49:00.000Z"
-    },
-    {
       "title": "Cyber Monday drops the featherweight ASUS Googlebook 14 by $300 down to $999",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObkQ4Wm0tZ2VtZU5USURTS3hBMEdsMEdSR21RY05DZm5iTVQxSlZsQzFCanVTUDVsXy1UcHkxbUN6U1NmdFp2Qm5NUUJRNGVnamJ0dUlqeTVaOFN4ZVU0WlZFeE1YeWpuOUQzVnpybS1NRlpCNGRPeEdtd29zUFkzNzEyM3NFWFpXYnkyZ3FTVG8tdUFFYzlWaC1UUjBuZGswUS1r?oc=5",
       "source": "Chrome Unboxed",
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-11-30T18:43:15.000Z"
-    },
-    {
-      "title": "Git 2.98-rc0 Released In Nearing The Long Anticipated Git 3.0",
-      "url": "https://www.phoronix.com/news/Git-2.98-rc0",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-11-30T17:39:27.000Z"
     },
     {
       "title": "Hero or hooligan: Aeneas as founder and god",
@@ -346,14 +386,6 @@
       "date": "2026-11-29T12:30:00.000Z"
     },
     {
-      "title": "Last Week on My Mac: Can purgeable space help?",
-      "url": "https://eclecticlight.co/2026/11/29/last-week-on-my-mac-can-purgeable-space-help/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-11-29T08:00:00.000Z"
-    },
-    {
       "title": "Googlebook Weekly News Recap: November 23 – 29, 2026",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mLS1SZ25BdXZyMWJHU1RkeUNwMERiLXVJdzJjZjlzWVBmVnFqMG5iZnlMRWpuVWJBNXJmdmJlcEFFdFM3bFlYM3BiUFJ4eWRkcGt4YlBXOThock4zcThJdEUzRlZOdnlrdG5PQnBxYTdEMllwdEFj?oc=5",
       "source": "gbookhub.io",
@@ -370,44 +402,12 @@
       "date": "2026-11-28T14:33:44.000Z"
     },
     {
-      "title": "Landscapes in cameo 1",
-      "url": "https://eclecticlight.co/2026/11/28/landscapes-in-cameo-1/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-11-28T12:30:00.000Z"
-    },
-    {
-      "title": "Saturday Mac riddles 388",
-      "url": "https://eclecticlight.co/2026/11/28/saturday-mac-riddles-388/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-11-28T09:00:00.000Z"
-    },
-    {
-      "title": "Disk Utility needs loving care and attention",
-      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-11-28T08:00:00.000Z"
-    },
-    {
       "title": "Googlebooks Vs. Samsung Galaxy Tablets: Which Device Should You Buy?",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY21WWGNYWUdXaWx5aElfc0xvS0k1NTlzWUl0VmFTd3ItajRKV0tUcHRZM3BFZG91bE5iNFdqVWV3QklrdDAxWUpqdlo2bkdUTHVBU3c1LWN3S0s0aTdfNUJCbjVFTXQxRHZhM1dzRGdTRUU0ekdTTkZBa0MtVktKczV6M0R1cUNyWVJkNUR5Rk02X3pV?oc=5",
       "source": "BGR",
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-11-28T00:47:00.000Z"
-    },
-    {
-      "title": "OpenAI Countersues Apple for Stealing Trade Secrets",
-      "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-11-27T23:50:13.000Z"
     },
     {
       "title": "KDE Connect made my PC and MacBook feel like a Googlebook with my Android phone",
@@ -450,14 +450,6 @@
       "date": "2026-11-25T04:16:27.000Z"
     },
     {
-      "title": "Googlebook: Better Now? No. ⭐",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGxJUUZ4anp6OXBJNk15d3lqbEEtd2Q3d0ktTWd6ZDNseS1aRFQxSU9zX2dtV0NUV0IwazhWTlllRDUzZkFxWnY1MjRiU01WTjFnN1c0YlNWU084MzAxblQwZGRyVFZjLWd0dFFvdU1jRjJkLWhNZ1ZHTFU1dXNjcVczdG1TUEJWbHh2Wg?oc=5",
-      "source": "Thurrott.com",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-24T21:59:48.000Z"
-    },
-    {
       "title": "Lenovo Googlebook 15 Review: Gorgeous Screen, Tough Sell",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMkhxT3cyNWhwOWhWMkhFdk9rMmZhcVhzUnpyTmVQM3JaY3QzMVpuYTRuUjh1Vi1kaVFUUVVCSlBKTEE0MWVUSE80ai1xYVlobm41Tl82dnBiTmN5RTlrLW51SnFkZGw0OTdwaEVwbnJyMnhMNENnS29JUHZWLXEzWDk1MlByX19Ka2RWclRHQWcwWEdv?oc=5",
       "source": "PCMag Australia",
@@ -480,6 +472,14 @@
       "tag": "bsd",
       "site": "https://lobste.rs/t/openbsd",
       "date": "2026-11-24T17:45:29.000Z"
+    },
+    {
+      "title": "Googlebook: Better Now? No. ⭐",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGxJUUZ4anp6OXBJNk15d3lqbEEtd2Q3d0ktTWd6ZDNseS1aRFQxSU9zX2dtV0NUV0IwazhWTlllRDUzZkFxWnY1MjRiU01WTjFnN1c0YlNWU084MzAxblQwZGRyVFZjLWd0dFFvdU1jRjJkLWhNZ1ZHTFU1dXNjcVczdG1TUEJWbHh2Wg?oc=5",
+      "source": "Thurrott.com",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-11-24T08:00:00.000Z"
     },
     {
       "title": "Samsung’s One UI code hints at laptops, not their OS",
