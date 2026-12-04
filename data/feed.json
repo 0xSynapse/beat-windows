@@ -1,6 +1,158 @@
 {
-  "generated": "2026-12-04T10:18:51.432Z",
+  "generated": "2026-12-04T19:45:50.754Z",
   "items": [
+    {
+      "title": "Googlebooks Receive a Hefty OS Update",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORWp0elJKeXhNYTFBRFVYcUoySkNrYmZRUy1jTjZHZVhKWHo5RmtReHBsaXo3WDJYUG1oc1pOcVhERTU4VjRpZFlTTjJYSUxBdFFUQURzQ3RfSzZGTlctNDFHUXlUOGU5c2oxczQ1c3Vra3FEcXk2cng4bU9hNkFuSQ?oc=5",
+      "source": "ExtremeTech",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-04T19:31:58.000Z"
+    },
+    {
+      "title": "TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads, ThinkStations, ThinkCenters",
+      "url": "https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-04T19:03:06.000Z"
+    },
+    {
+      "title": "The T480 Is Back: My FreeBSD 15.1 Laptop, From Boot to Browser",
+      "url": "https://hofstede.it/the-t480-is-back-my-freebsd-151-laptop-from-boot-to-browser/",
+      "source": "Lobsters · freebsd",
+      "tag": "bsd",
+      "site": "https://lobste.rs/t/freebsd",
+      "date": "2026-12-04T17:56:41.000Z"
+    },
+    {
+      "title": "Intel Linux Display Driver Maintainer Stepping Down After 12+ Years, Leaving The Company",
+      "url": "https://www.phoronix.com/news/Jani-Nikula-Leaving-Intel",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-04T16:55:40.000Z"
+    },
+    {
+      "title": "Bald: A New Linker With A New Claim To \"The World's Fastest Linker\"",
+      "url": "https://www.phoronix.com/news/Bald-Linker",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-04T16:09:00.000Z"
+    },
+    {
+      "title": "Googlebook’s December Update Adds Better File Tools and Gamepad Controls",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2JFOEhSQnk0OFAyYTdDN1UwSWlQdXAzRnRnMmpkSkNyMndnZkJaSEY3a0swcEQtenVncEpKVW1HbTlGQzg0VkN1d3lLMzJSUkliVkh2MVVHRm9DeHFad0N2WUpCMHlNOHRpRThYZDc3cGtNZjRpaEN3azNabi01Wm5DeWRXQVlPRGZtVw?oc=5",
+      "source": "AndroidGuys",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-04T16:02:05.000Z"
+    },
+    {
+      "title": "Googlebook Update Lets You Drag Windows Between Virtual Desktops",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUlISG95S0kzR1F3Q2dzRU1WcXZiUzM3V1VWWDE0b285SFA1LWtsV1Z6T3lmZkFQcDVKRmxWWWZwZkVtTTZiZHltcTBlVC1FaUlHWVVvZ1FJU3pSSnBKRkcyRVNqdWhDMi1QYzdMeWNkSHA4UTNhS1RTVkRZYndVdFRGN1VwbllrUkpFVlFOR0llOUNIOTBfUm1sTWpUY1hSb1kzNGJULW4?oc=5",
+      "source": "WinBuzzer",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-04T15:19:21.000Z"
+    },
+    {
+      "title": "VKD3D-Proton 3.2 Released With DXIL-SPIRV Overhaul So More Of The New Games \"Just Work\"",
+      "url": "https://www.phoronix.com/news/VKD3D-Proton-3.2",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-04T15:18:07.000Z"
+    },
+    {
+      "title": "[$] A step toward scatterlist removal",
+      "url": "https://lwn.net/Articles/1111121/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-04T14:51:46.000Z"
+    },
+    {
+      "title": "AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver",
+      "url": "https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-04T14:49:01.000Z"
+    },
+    {
+      "title": "Ubuntu Working To Unify Its Desktop & Server OS Documentation",
+      "url": "https://www.phoronix.com/news/Ubuntu-Unifying-Documentation",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-04T14:20:22.000Z"
+    },
+    {
+      "title": "Security updates for Friday",
+      "url": "https://lwn.net/Articles/1111598/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-04T14:15:12.000Z"
+    },
+    {
+      "title": "Intel Nova Lake P's Xe3P Graphics Enabled-By-Default For Linux 7.5",
+      "url": "https://www.phoronix.com/news/Nova-Lake-P-Xe3P-Stable-7.5",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-04T13:26:26.000Z"
+    },
+    {
+      "title": "Vulkan 1.4.370 Debuts With Some Useful New Extensions",
+      "url": "https://www.phoronix.com/news/Vulkan-1.4.370",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-04T13:07:11.000Z"
+    },
+    {
+      "title": "Thomas Seddon’s brief travels",
+      "url": "https://eclecticlight.co/2026/12/04/thomas-seddons-brief-travels/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-04T12:30:00.000Z"
+    },
+    {
+      "title": "WireGuard v2 In Development For Protecting Against AI Advances In Breaking Security",
+      "url": "https://www.phoronix.com/news/WireGuard-v2-Development",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-04T11:19:19.000Z"
+    },
+    {
+      "title": "Mir 2.32 Allows Customizing Server-Side Decorations",
+      "url": "https://www.phoronix.com/news/Mir-2.32-Released",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-04T11:11:22.000Z"
+    },
+    {
+      "title": "New Linux Patch Confirms AMD Zen 6 CPUs Not Affected By VMScape",
+      "url": "https://www.phoronix.com/news/AMD-Zen-6-No-VMScape",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-04T11:03:31.000Z"
+    },
+    {
+      "title": "The Ur Project Begins Taking Shape For Linux Distro Led By Former Intel Clear Linux Dev",
+      "url": "https://www.phoronix.com/news/The-Ur-Project-Takes-Shape",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-04T10:44:11.000Z"
+    },
     {
       "title": "iCloud Drive, File Provider and FPCK",
       "url": "https://eclecticlight.co/2026/12/04/icloud-drive-file-provider-and-fpck/",
@@ -122,14 +274,6 @@
       "date": "2026-12-03T18:34:07.000Z"
     },
     {
-      "title": "Revisiting AMD Ryzen AI Max+ Strix Halo For End Of 2026 With The HP ZBook Ultra G1a",
-      "url": "https://www.phoronix.com/review/hp-zbook-ultra-g1a-2026",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-03T18:02:22.000Z"
-    },
-    {
       "title": "Game of Trees 0.132 released",
       "url": "https://undeadly.org/cgi?action=article;sid=20261203173039",
       "source": "undeadly",
@@ -146,46 +290,6 @@
       "date": "2026-12-03T15:47:14.000Z"
     },
     {
-      "title": "Inkscape 1.5 Alpha Brings GTK4 UI, Tab Support For Multiple Documents",
-      "url": "https://www.phoronix.com/news/Inkscape-1.5-Alpha",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-03T15:30:29.000Z"
-    },
-    {
-      "title": "[$] Publii: a headless CMS for static web sites",
-      "url": "https://lwn.net/Articles/1109473/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-03T14:06:59.000Z"
-    },
-    {
-      "title": "Intel Engineers Working On Creating New Intel-Display Kernel Module",
-      "url": "https://www.phoronix.com/news/Intel-Display-Linux-Driver",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-03T14:05:42.000Z"
-    },
-    {
-      "title": "1.1.1.1 is a palindrome",
-      "url": "https://cachebag.sh/journal/palindrome/",
-      "source": "Lobsters · linux",
-      "tag": "linux",
-      "site": "https://lobste.rs/t/linux",
-      "date": "2026-12-03T13:56:27.000Z"
-    },
-    {
-      "title": "Security updates for Thursday",
-      "url": "https://lwn.net/Articles/1111407/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-03T13:52:30.000Z"
-    },
-    {
       "title": "Painting with impaired vision: Edvard Munch",
       "url": "https://eclecticlight.co/2026/12/03/painting-with-impaired-vision-edvard-munch/",
       "source": "Eclectic Light",
@@ -194,52 +298,12 @@
       "date": "2026-12-03T12:30:00.000Z"
     },
     {
-      "title": "XFce3: Now 100% Free Software! Linux Gazette #43 (July 1999)",
-      "url": "https://linuxgazette.net/issue43/jacobowitz.xfce.html",
-      "source": "Lobsters · linux",
-      "tag": "linux",
-      "site": "https://lobste.rs/t/linux",
-      "date": "2026-12-03T11:30:42.000Z"
-    },
-    {
-      "title": "Snapdragon X2 Plus Powered HP OmniBook X Laptop 14-kr1xxx Sees Linux Patches",
-      "url": "https://www.phoronix.com/news/HP-OmniBook-Linux-14-kr1xxx",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-03T11:30:31.000Z"
-    },
-    {
       "title": "CapivaOS brings a Googlebook-style Android desktop to PCs you already own",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXdIeWw4eHhHbVFMTThUdm00d2VMRHFYQTkyblhxd2xocWZSd3hhTGlFa2x2S29wSUg2UGNCeTVhNzhsdG1KRW5sdUl5bFBOOTliSUhnd1ZEQ0hJdlMzcUNOeG9pdHVUM0FFNDZSd3paSkg0UC1nZFBMdWVmOWwwcWZINXE1QmZHempOVmZUNmJTQlZ1Sm13aXI1ZHI4dw?oc=5",
       "source": "Yahoo Tech",
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-03T11:22:37.000Z"
-    },
-    {
-      "title": "Google Engineers Exploring \"Extmem\" For Linux NUMA-Aware Boot Memory Carving",
-      "url": "https://www.phoronix.com/news/Linux-Extmem",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-03T11:22:20.000Z"
-    },
-    {
-      "title": "Microsoft Now Using Mesa's ACO Compiler As Experimental Shader Compiler On Xbox",
-      "url": "https://www.phoronix.com/news/Mesa-ACO-Xbox",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-03T11:10:16.000Z"
-    },
-    {
-      "title": "x86-simd-sort 8.0 Ensures AVX2 Fallback, Compiler Fixes",
-      "url": "https://www.phoronix.com/news/x86-simd-sort-8.0",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-03T10:55:49.000Z"
     },
     {
       "title": "Check, repair and maintain your startup disk",
@@ -274,36 +338,12 @@
       "date": "2026-12-03T00:31:16.000Z"
     },
     {
-      "title": "[$] LWN.net Weekly Edition for December 3, 2026",
-      "url": "https://lwn.net/Articles/1108400/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-03T00:07:35.000Z"
-    },
-    {
       "title": "Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee",
       "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
       "source": "Daring Fireball",
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-12-02T23:05:41.000Z"
-    },
-    {
-      "title": "FreeBSD Receives 464k EUR To Work On UEFI Secure Boot, Improve Bhyve & More",
-      "url": "https://www.phoronix.com/news/FreeBSD-Funding-Secure-Boot",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-02T21:50:00.000Z"
-    },
-    {
-      "title": "Linux Patches Finish Enabling MaxLinear Lightning Mountain - The Former Intel SoCs",
-      "url": "https://www.phoronix.com/news/Lightning-Mountain-Linux-Finish",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-02T21:31:56.000Z"
     },
     {
       "title": "Googlebook OS is due for a big December update, and it could land any day now",
@@ -456,38 +496,6 @@
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-11-30T22:29:19.000Z"
-    },
-    {
-      "title": "Cyber Monday drops the featherweight ASUS Googlebook 14 by $300 down to $999",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObkQ4Wm0tZ2VtZU5USURTS3hBMEdsMEdSR21RY05DZm5iTVQxSlZsQzFCanVTUDVsXy1UcHkxbUN6U1NmdFp2Qm5NUUJRNGVnamJ0dUlqeTVaOFN4ZVU0WlZFeE1YeWpuOUQzVnpybS1NRlpCNGRPeEdtd29zUFkzNzEyM3NFWFpXYnkyZ3FTVG8tdUFFYzlWaC1UUjBuZGswUS1r?oc=5",
-      "source": "Chrome Unboxed",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-30T18:43:15.000Z"
-    },
-    {
-      "title": "Hero or hooligan: Aeneas as founder and god",
-      "url": "https://eclecticlight.co/2026/11/30/hero-or-hooligan-aeneas-as-founder-and-god/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-11-30T12:30:00.000Z"
-    },
-    {
-      "title": "CapivaOS brings a Googlebook-style Android desktop to PCs you already own",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0lKNC0tWnhQUWwtRmhKcjNMczNwNU1uWmVfcEhWU0NaUlVxUERNeVNsN291OHR1Z190QW9NSXV1enVpNUp6NTN4djZkWWpWNFB3UlZDcnVsVHFBTzlUOEkwbWZnRzBLX0RpN2ZlM1lPOGYxa3dCQmpaZGJ2MjdKUmNtS0hiQnB0bG0zTGE4U1htYmZSMlNCdXFlaE0zSUgxcGd2cHR6Vlg5bDJwMUQ2ZVNzaE0?oc=5",
-      "source": "Digital Trends",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-30T11:22:37.000Z"
-    },
-    {
-      "title": "Don't buy a Googlebook.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtYzA0eVFzOWwzQU9SUXlNRDg3a05RbllnbERwREZRRnRmNG00RlptdURVSmtabVppVTA2TG9Ub3NnaE1EWnJjbTdhUFU1d0U5UWVlWGRLMWNwWWR6a2tPRHJSeFZFLTVKUGpN?oc=5",
-      "source": "Android Police",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-29T17:38:10.000Z"
     },
     {
       "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
