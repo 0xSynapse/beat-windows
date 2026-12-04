@@ -1,6 +1,110 @@
 {
-  "generated": "2026-12-03T19:35:43.562Z",
+  "generated": "2026-12-04T10:18:51.432Z",
   "items": [
+    {
+      "title": "iCloud Drive, File Provider and FPCK",
+      "url": "https://eclecticlight.co/2026/12/04/icloud-drive-file-provider-and-fpck/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-04T07:30:00.000Z"
+    },
+    {
+      "title": "Your phone is a Kubernetes node",
+      "url": "https://fzakaria.com/2026/11/27/your-phone-is-a-kubernetes-node",
+      "source": "Lobsters · linux",
+      "tag": "linux",
+      "site": "https://lobste.rs/t/linux",
+      "date": "2026-12-04T06:30:39.000Z"
+    },
+    {
+      "title": "Asus Googlebook 14 Review: Light, premium, and pricey",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTOHZqYjVxUkd5UVFSSXMwbGhXR05BNTV3bnZoZDUzaTNfVkh2SFR6SWl2eURHd2JUbDhkRkdSMUhZNDFBVzlzTEdjYnctQTNpazFkeHZCVXBiQkhZeE50LTAyNF9fQm5DeDRUeElB?oc=5",
+      "source": "CyberShack",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-04T04:02:22.000Z"
+    },
+    {
+      "title": "Googlebook December 2026 Update Release Notes: 16 New Features, 31 Fixes",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aV3E0Q0lNcjJtSTYtV3VTekJ1dlRpS0hhejBIejZSWUVqcHlsRDNnc0FaOE04cFpmUUprbm5HSkdMNVU5MlNZZkFCTUl5dVk0RWw3S2hObzI1Z2kyR3QzRDZXeUVJMTFtTmdjVHJXT19MOWszZUV0dlM5elVGelU?oc=5",
+      "source": "gbookhub.io",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-04T02:12:51.000Z"
+    },
+    {
+      "title": "Amazon Looks To Expand Linux's Core Scheduling To Fend Off More Side Channel Attacks",
+      "url": "https://www.phoronix.com/news/AWS-Core-Scheduling-Beyond-SMT",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-04T01:29:14.000Z"
+    },
+    {
+      "title": "Google Begins Rolling Out the December Update for Googlebook",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkFVLTJTbjRuMWprZllBbUdKY1lGb3BDbmg4Z3BfNmN4d3R3S3M5NGlVaFpaUmUwaWIyRVlGbm9EZmhJbExYZG9TRFFCbkxUek9NYmFacXhvbThKcnIySV9Jazd4UDRYTFVZQm05VVl5LVpkUXZCTEF2UXY0YmZBNlE4TzFrV1VQaFA2VV84b1BlZDNaVlVXU21lbmhtZ2o1MU5lUVE1RV9weW9rNTY2Slk3MWVydWFSdzA0Ug?oc=5",
+      "source": "Thurrott.com",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-04T00:02:54.000Z"
+    },
+    {
+      "title": "NixOS 26.11 released",
+      "url": "https://lwn.net/Articles/1111447/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-03T23:50:04.000Z"
+    },
+    {
+      "title": "OpenZFS 2.4.5 Released With Support For Linux 7.3",
+      "url": "https://www.phoronix.com/news/OpenZFS-2.4.5-Released",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-03T22:04:03.000Z"
+    },
+    {
+      "title": "Alpine Linux 3.25 Released With Linux 7.3 Kernel, PostgreSQL 19 Default",
+      "url": "https://www.phoronix.com/news/Alpine-Linux-3.25",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-03T21:49:29.000Z"
+    },
+    {
+      "title": "Googlebook December update keeps your Glowbar Disco going all night",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YZnU1clFrWmo5Wkt3a0xWN1BxNXlDZmZhaC13Z0tQeUE0VkFmVDhPbW1KS1NtUVBBcjRBUTljMHYyTmhBX1dNcllDUDF2WDlXblRwU2ZTYUoyVXFodXJYUkhVRXhFNkNIbkk0Rkl0cDlmNGk1R0xj?oc=5",
+      "source": "Android Authority",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-03T20:37:00.000Z"
+    },
+    {
+      "title": "Google says it just fixed Googlebooks' biggest complaints in its December update",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdmN2RWxaVXRBOWVkczhRTkZuVlh5eXpfNHR2OTd4M28xeXV3TFFfYk1YTldWSDJpZVk3akRNM0RldXptQTNKendHZ1VDU21Qd0dnN2N4TXNZVEFmdzJibnFBOWJKOXJoSUJhbTAxSENsczBVeFluZlozSFRERUlNNzRjdHZ5QWdiOXotZlZ0bFNXMk9SakI0?oc=5",
+      "source": "MakeUseOf",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-03T20:36:12.000Z"
+    },
+    {
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR2F0Y3RQajlhMlM3M3dwWGhTMk1LRGxrb2pQcEJDRU5aOUQtTm5PaHczUEJmTm82OVB6ckpQc0EzNUpJcmVkaVI2cUcxMFQyN1l4XzdJRXc2SEhIbi1wMk5ZdGNfNTliSGpWVTlqZi1pWVBWYmwwU2NJbmltTU5ud0tKVEFvRjNITE5OY2wwYzA5ZFg3OFE2cG1EekJkWVRNd21NU29BNjBrTkp3NnNzTWNMLXhDdWRIUUdxRm9B?oc=5",
+      "source": "Ars Technica",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-03T20:01:42.000Z"
+    },
+    {
+      "title": "Memtest86+ 9.10 Released With NUMA Support For Multi-Socket Servers",
+      "url": "https://www.phoronix.com/news/memtest86-9.10",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-03T19:35:31.000Z"
+    },
     {
       "title": "Googlebook December update rolling out 48 new features & fixes: Better fingerprint unlock",
       "url": "https://9to5google.com/2026/12/03/googlebook-december-update/",
@@ -8,6 +112,14 @@
       "tag": "android",
       "site": "https://9to5google.com/guides/googlebook/",
       "date": "2026-12-03T19:04:46.000Z"
+    },
+    {
+      "title": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeVBiNEtmX3BCYmprcE1INE1fNFZWa04yZmtvUlJRMDVVQ0l6cmlOckJzaEFCU2hleE1WRDhJSF9helg5cmJQUHhXNGQzZ0tFTUR2NWtSNTlPSU5Xc3RiT19kb21GVHBNWlY0UE56V3RlYlpLUGRxZE8tVHpKNUQtS1ljMUh2d002ZC1r?oc=5",
+      "source": "blog.google",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-03T18:34:07.000Z"
     },
     {
       "title": "Revisiting AMD Ryzen AI Max+ Strix Halo For End Of 2026 With The HP ZBook Ultra G1a",
@@ -202,60 +314,12 @@
       "date": "2026-12-02T21:13:32.000Z"
     },
     {
-      "title": "Experimental HRX Loom Backend Lands In Lemonade 2026.49 For Faster AI",
-      "url": "https://www.phoronix.com/news/Lemonade-2026.49",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-02T19:11:35.000Z"
-    },
-    {
-      "title": "CachyOS vs. Pop!_OS vs. Ubuntu On The System76 Thelio Prime",
-      "url": "https://www.phoronix.com/review/pop-os-2604-cachyos",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-02T19:00:00.000Z"
-    },
-    {
-      "title": "Manually Creating a ZFS Pool From Mismatched Drives",
-      "url": "https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives/",
-      "source": "Lobsters · linux",
-      "tag": "linux",
-      "site": "https://lobste.rs/t/linux",
-      "date": "2026-12-02T18:19:34.000Z"
-    },
-    {
-      "title": "Mastodon 5.0 released",
-      "url": "https://lwn.net/Articles/1111126/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-02T17:57:49.000Z"
-    },
-    {
       "title": "Christopher Nolan on Michael Caine",
       "url": "https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/",
       "source": "Daring Fireball",
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-12-02T16:36:06.000Z"
-    },
-    {
-      "title": "Sashiko 0.9.6 Now Provides First-Class AI Code Review For LLVM/Clang & Binutils-GDB",
-      "url": "https://www.phoronix.com/news/Sashiko-0.9.6",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-02T16:13:17.000Z"
-    },
-    {
-      "title": "[$] Hardening system-call dispatch",
-      "url": "https://lwn.net/Articles/1110591/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-02T15:45:19.000Z"
     },
     {
       "title": "Painting a good story: All the rage",
@@ -418,76 +482,12 @@
       "date": "2026-11-30T11:22:37.000Z"
     },
     {
-      "title": "You can use Touch ID for sudo",
-      "url": "https://modulovalue.com/blog/touch-id-for-sudo/",
-      "source": "Lobsters · mac",
-      "tag": "macos",
-      "site": "https://lobste.rs/t/mac",
-      "date": "2026-11-30T09:30:27.000Z"
-    },
-    {
       "title": "Don't buy a Googlebook.",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtYzA0eVFzOWwzQU9SUXlNRDg3a05RbllnbERwREZRRnRmNG00RlptdURVSmtabVppVTA2TG9Ub3NnaE1EWnJjbTdhUFU1d0U5UWVlWGRLMWNwWWR6a2tPRHJSeFZFLTVKUGpN?oc=5",
       "source": "Android Police",
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-11-29T17:38:10.000Z"
-    },
-    {
-      "title": "Googlebook Weekly News Recap: November 23 – 29, 2026",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mLS1SZ25BdXZyMWJHU1RkeUNwMERiLXVJdzJjZjlzWVBmVnFqMG5iZnlMRWpuVWJBNXJmdmJlcEFFdFM3bFlYM3BiUFJ4eWRkcGt4YlBXOThock4zcThJdEUzRlZOdnlrdG5PQnBxYTdEMllwdEFj?oc=5",
-      "source": "gbookhub.io",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-29T05:06:55.000Z"
-    },
-    {
-      "title": "Googlebook OS is getting keyboard shortcuts for play/pause and previous/next in media",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY19ONy05UnRXb3I2eEl4UHNwc1pabFNKeHFsZm5yOHBmZ2Z5aG84cnFYQTdxTzBfVDFmZTJJTEhiMTJER3NFSlBRZmlaUWJsQVVvdmtVUzBJMXI0Tmt0LUNMNkFaOU1QREFpaEVqLXFyelFURktzVk9wZGd4Q1NwNkNFcWdlN2x5OEFEZHRLRDhRUnB1QUI2X0lZMUt0UDM5Y3d3X0xIYTNzckpzU2V0aXBR?oc=5",
-      "source": "Chrome Unboxed",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-28T14:33:44.000Z"
-    },
-    {
-      "title": "Googlebooks Vs. Samsung Galaxy Tablets: Which Device Should You Buy?",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY21WWGNYWUdXaWx5aElfc0xvS0k1NTlzWUl0VmFTd3ItajRKV0tUcHRZM3BFZG91bE5iNFdqVWV3QklrdDAxWUpqdlo2bkdUTHVBU3c1LWN3S0s0aTdfNUJCbjVFTXQxRHZhM1dzRGdTRUU0ekdTTkZBa0MtVktKczV6M0R1cUNyWVJkNUR5Rk02X3pV?oc=5",
-      "source": "BGR",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-28T00:47:00.000Z"
-    },
-    {
-      "title": "KDE Connect made my PC and MacBook feel like a Googlebook with my Android phone",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2ZExDWE5ZR1hPVjZfNFI0aDhneDY5aGNwTFJQTWhnU0ZLZVNRUXBIV0R5NEVReEUzLXVCcUc3NTlIWGVzc01DaDR4VEhUcWo3bWdxSGlObVdHLTRhQ2ZuWGk3blZfM0tYUDlLQVZVRDg0UQ?oc=5",
-      "source": "Android Police",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-27T20:00:10.000Z"
-    },
-    {
-      "title": "Samsung's Android laptop could beat the Googlebook at its own game",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1VNRnQzbWRUcU5RM0RhNDVZSlRRdjJfSE9oc3ZhNDFGVlVCWWtGWVpGT2NqeW5DMnZOZ0tMM0ZzNGFKLUlLNlZzdjNJWWg5QlBGYWRYeXFtUUpOMzRFaGR3anhuN2ZPSVRWTl9ITTFpZGQ5dnRzM2hpczc4MTA5MzRRMmtvWl9uNGUzZVE3a1ZxazFMc2ZFTUZ6dWU?oc=5",
-      "source": "Android Police",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-26T14:19:10.000Z"
-    },
-    {
-      "title": "Flagships, tablets, or budget laptops: why the Googlebook launch was always going to be a gamble",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd1Y2QlphRnZMZlNyQktMTjEwN243Vk5CdGI3YnAxekF0ZnN0QTZPMk1oUnVHYmtnb2Z3TElrZlNVeVVHVGVTcUc5OW5RbmJXbDBqMVZfR0NTTTFyWHBza080WlJNQXhIenFVY0JqbElnbzhXYjZZVFJjWlBqS1dYdkRqbFFXTGRnNGNpdmFlVEstRDR4N193MlVYTnVSejZTbjY5Nk1heDhrdElmZ0VTeXNpTXRfQzRFQ1pOZQ?oc=5",
-      "source": "Chrome Unboxed",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-25T18:24:48.000Z"
-    },
-    {
-      "title": "Googlebook Play/Pause Keyboard Shortcuts in the Works, With a Workaround",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYW9IV1Q0NWxURzdGMkw0S0dMTUdsblQ4VlFfOEZXWnN5d1dDQXE0ejNHMEt0d0VseEVmVVRYSjRVd0U2a3AwMGszc3dMakM0dDBrUXRRU0RiTklJel9nUEJkZVFUZWZqeEpZV05YdDBxaFNxNHlneHc5dDN1dzVjSEVtdk5XZFMycWc?oc=5",
-      "source": "gbookhub.io",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-11-25T11:20:19.000Z"
     },
     {
       "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
