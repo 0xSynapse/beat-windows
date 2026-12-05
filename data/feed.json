@@ -1,6 +1,70 @@
 {
-  "generated": "2026-12-05T12:09:45.210Z",
+  "generated": "2026-12-05T20:38:32.552Z",
   "items": [
+    {
+      "title": "Google Begins Rolling Out the December Update for Googlebook",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkFVLTJTbjRuMWprZllBbUdKY1lGb3BDbmg4Z3BfNmN4d3R3S3M5NGlVaFpaUmUwaWIyRVlGbm9EZmhJbExYZG9TRFFCbkxUek9NYmFacXhvbThKcnIySV9Jazd4UDRYTFVZQm05VVl5LVpkUXZCTEF2UXY0YmZBNlE4TzFrV1VQaFA2VV84b1BlZDNaVlVXU21lbmhtZ2o1MU5lUVE1RV9weW9rNTY2Slk3MWVydWFSdzA0Ug?oc=5",
+      "source": "Thurrott.com",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-05T19:48:52.000Z"
+    },
+    {
+      "title": "Opinion: Why So Many Open-Source Projects Burn Out",
+      "url": "https://www.phoronix.com/news/Open-Source-Burn-Out",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-05T19:10:00.000Z"
+    },
+    {
+      "title": "OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement",
+      "url": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-05T18:20:23.000Z"
+    },
+    {
+      "title": "Omarchy 4.6 Released WIth More AI Integration, New Apps & Gaming Optimizations",
+      "url": "https://www.phoronix.com/news/Omarchy-4.6",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-05T17:57:21.000Z"
+    },
+    {
+      "title": "Wine-Staging 12.0-RC1 Released With Fix For DualSense Controllers",
+      "url": "https://www.phoronix.com/news/Wine-Staging-12.0-RC1",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-05T15:45:21.000Z"
+    },
+    {
+      "title": "AMD Readies More GFX13/RDNA5 Enablement For Linux 7.5, Other Display Updates",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Last-AMDGPU",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-05T13:05:21.000Z"
+    },
+    {
+      "title": "In memoriam Claude Monet, the last French Impressionist 1",
+      "url": "https://eclecticlight.co/2026/12/05/in-memoriam-claude-monet-the-last-french-impressionist-1/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-05T12:30:00.000Z"
+    },
+    {
+      "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
+      "url": "https://undeadly.org/cgi?action=article;sid=20261205121940",
+      "source": "undeadly",
+      "tag": "bsd",
+      "site": "https://undeadly.org/",
+      "date": "2026-12-05T12:19:40.000Z"
+    },
     {
       "title": "Mozilla Releases Updated Llamafile After Three Month Hiatus",
       "url": "https://www.phoronix.com/news/Llamafile-0.10.7",
@@ -24,14 +88,6 @@
       "tag": "linux",
       "site": "https://www.phoronix.com/",
       "date": "2026-12-05T11:00:29.000Z"
-    },
-    {
-      "title": "Support for NTFS is being removed",
-      "url": "https://undeadly.org/cgi?action=article;sid=20261205104954",
-      "source": "undeadly",
-      "tag": "bsd",
-      "site": "https://undeadly.org/",
-      "date": "2026-12-05T10:49:54.000Z"
     },
     {
       "title": "Saturday Mac riddles 389",
@@ -234,38 +290,6 @@
       "date": "2026-12-04T12:30:00.000Z"
     },
     {
-      "title": "WireGuard v2 In Development For Protecting Against AI Advances In Breaking Security",
-      "url": "https://www.phoronix.com/news/WireGuard-v2-Development",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-04T11:19:19.000Z"
-    },
-    {
-      "title": "Mir 2.32 Allows Customizing Server-Side Decorations",
-      "url": "https://www.phoronix.com/news/Mir-2.32-Released",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-04T11:11:22.000Z"
-    },
-    {
-      "title": "New Linux Patch Confirms AMD Zen 6 CPUs Not Affected By VMScape",
-      "url": "https://www.phoronix.com/news/AMD-Zen-6-No-VMScape",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-04T11:03:31.000Z"
-    },
-    {
-      "title": "The Ur Project Begins Taking Shape For Linux Distro Led By Former Intel Clear Linux Dev",
-      "url": "https://www.phoronix.com/news/The-Ur-Project-Takes-Shape",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-04T10:44:11.000Z"
-    },
-    {
       "title": "iCloud Drive, File Provider and FPCK",
       "url": "https://eclecticlight.co/2026/12/04/icloud-drive-file-provider-and-fpck/",
       "source": "Eclectic Light",
@@ -288,14 +312,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-04T02:12:51.000Z"
-    },
-    {
-      "title": "Google Begins Rolling Out the December Update for Googlebook",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkFVLTJTbjRuMWprZllBbUdKY1lGb3BDbmg4Z3BfNmN4d3R3S3M5NGlVaFpaUmUwaWIyRVlGbm9EZmhJbExYZG9TRFFCbkxUek9NYmFacXhvbThKcnIySV9Jazd4UDRYTFVZQm05VVl5LVpkUXZCTEF2UXY0YmZBNlE4TzFrV1VQaFA2VV84b1BlZDNaVlVXU21lbmhtZ2o1MU5lUVE1RV9weW9rNTY2Slk3MWVydWFSdzA0Ug?oc=5",
-      "source": "Thurrott.com",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-12-04T00:02:54.000Z"
     },
     {
       "title": "Googlebook December update keeps your Glowbar Disco going all night",
@@ -480,22 +496,6 @@
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-12-01T16:41:38.000Z"
-    },
-    {
-      "title": "Portraits of trees: Alexandre Calame and Ferdinand Hodler",
-      "url": "https://eclecticlight.co/2026/12/01/portraits-of-trees-alexandre-calame-and-ferdinand-hodler/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-01T12:30:00.000Z"
-    },
-    {
-      "title": "When should you run Disk Utility’s First Aid?",
-      "url": "https://eclecticlight.co/2026/12/01/when-should-you-run-disk-utilitys-first-aid/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-01T07:30:00.000Z"
     },
     {
       "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
