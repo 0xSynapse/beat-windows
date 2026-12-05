@@ -5,8 +5,48 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:45:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:29:54 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NVIDIA 621.73.03 Linux Driver Released For Testing Latest Vulkan Capabilities</title>
+      <link>https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sat, 05 Dec 2026 01:38:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jensen Huang’s Week Before Congress Went Terribly</title>
+      <link>https://x.com/Acyn/status/2128521225047790006</link>
+      <guid isPermaLink="true">https://x.com/Acyn/status/2128521225047790006</guid>
+      <category>macos</category>
+      <source url="https://daringfireball.net/">Daring Fireball</source>
+      <pubDate>Sat, 05 Dec 2026 00:45:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Dell XPS Googlebook is an incredible compact laptop saddled with the worst desktop OS</title>
+      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UanlOOG05Vm1iQlVmcHhFRndzR0k0cThIX0Y0cGFnVHBHcnlEVkJRcENTeERXZnh0TXcyaTZKV0tOczE0UXFqbm1kUTIwTjVFZTVudkhIX0lpbU8zdjRlbkwtVQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UanlOOG05Vm1iQlVmcHhFRndzR0k0cThIX0Y0cGFnVHBHcnlEVkJRcENTeERXZnh0TXcyaTZKV0tOczE0UXFqbm1kUTIwTjVFZTVudkhIX0lpbU8zdjRlbkwtVQ?oc=5</guid>
+      <category>android</category>
+      <source url="https://news.google.com/">MakeUseOf</source>
+      <pubDate>Fri, 04 Dec 2026 23:00:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wine 12.0-rc1 Released Following Last Minute Changes</title>
+      <link>https://www.phoronix.com/news/Wine-12.0-rc1-Released</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Wine-12.0-rc1-Released</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Fri, 04 Dec 2026 21:43:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>systemd 263-rc2 Comes With A Useful Change For Thunderbolt/USB4 Peripherals</title>
+      <link>https://www.phoronix.com/news/systemd-263-rc2</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/systemd-263-rc2</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Fri, 04 Dec 2026 19:55:22 GMT</pubDate>
+    </item>
     <item>
       <title>Googlebooks Receive a Hefty OS Update</title>
       <link>https://news.google.com/rss/articles/CBMigAFBVV95cUxORWp0elJKeXhNYTFBRFVYcUoySkNrYmZRUy1jTjZHZVhKWHo5RmtReHBsaXo3WDJYUG1oc1pOcVhERTU4VjRpZFlTTjJYSUxBdFFUQURzQ3RfSzZGTlctNDFHUXlUOGU5c2oxczQ1c3Vra3FEcXk2cng4bU9hNkFuSQ?oc=5</link>
@@ -216,22 +256,6 @@
       <pubDate>Thu, 03 Dec 2026 23:50:04 GMT</pubDate>
     </item>
     <item>
-      <title>OpenZFS 2.4.5 Released With Support For Linux 7.3</title>
-      <link>https://www.phoronix.com/news/OpenZFS-2.4.5-Released</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/OpenZFS-2.4.5-Released</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Thu, 03 Dec 2026 22:04:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Alpine Linux 3.25 Released With Linux 7.3 Kernel, PostgreSQL 19 Default</title>
-      <link>https://www.phoronix.com/news/Alpine-Linux-3.25</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Alpine-Linux-3.25</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Thu, 03 Dec 2026 21:49:29 GMT</pubDate>
-    </item>
-    <item>
       <title>Googlebook December update keeps your Glowbar Disco going all night</title>
       <link>https://news.google.com/rss/articles/CBMid0FVX3lxTE1YZnU1clFrWmo5Wkt3a0xWN1BxNXlDZmZhaC13Z0tQeUE0VkFmVDhPbW1KS1NtUVBBcjRBUTljMHYyTmhBX1dNcllDUDF2WDlXblRwU2ZTYUoyVXFodXJYUkhVRXhFNkNIbkk0Rkl0cDlmNGk1R0xj?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMid0FVX3lxTE1YZnU1clFrWmo5Wkt3a0xWN1BxNXlDZmZhaC13Z0tQeUE0VkFmVDhPbW1KS1NtUVBBcjRBUTljMHYyTmhBX1dNcllDUDF2WDlXblRwU2ZTYUoyVXFodXJYUkhVRXhFNkNIbkk0Rkl0cDlmNGk1R0xj?oc=5</guid>
@@ -254,14 +278,6 @@
       <category>android</category>
       <source url="https://news.google.com/">Ars Technica</source>
       <pubDate>Thu, 03 Dec 2026 20:01:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>Memtest86+ 9.10 Released With NUMA Support For Multi-Socket Servers</title>
-      <link>https://www.phoronix.com/news/memtest86-9.10</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/memtest86-9.10</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Thu, 03 Dec 2026 19:35:31 GMT</pubDate>
     </item>
     <item>
       <title>Googlebook December update rolling out 48 new features &amp; fixes: Better fingerprint unlock</title>
@@ -328,6 +344,14 @@
       <pubDate>Thu, 03 Dec 2026 05:53:50 GMT</pubDate>
     </item>
     <item>
+      <title>Acer Googlebook 14 (2026): 79/100 media score</title>
+      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE5ocE83TXIxRl9CMzZrTHlxZEVZSEd4R2stWUFPUnduM3Y1ZUdkd0JQdm4wNExtOGVxcjRzNmREdElIQU9DTFF5b1BpTV83N0hSdkdrTUhtaVFNUkltT1ROdUtVRnZhSjZ3RHdtWQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMibEFVX3lxTE5ocE83TXIxRl9CMzZrTHlxZEVZSEd4R2stWUFPUnduM3Y1ZUdkd0JQdm4wNExtOGVxcjRzNmREdElIQU9DTFF5b1BpTV83N0hSdkdrTUhtaVFNUkltT1ROdUtVRnZhSjZ3RHdtWQ?oc=5</guid>
+      <category>android</category>
+      <source url="https://news.google.com/">theshortcut.com</source>
+      <pubDate>Thu, 03 Dec 2026 04:45:51 GMT</pubDate>
+    </item>
+    <item>
       <title>The Googlebook OS December update is rolling out now with Virtual Desks upgrades</title>
       <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUGhYdTRta2hpelZ5d2xlakRTZi1tbDUwU0d2Zi1ROE5IWHJ0VTZUUVJhOEg0RUp4NzI5VXJqSzhqNG8yV3dqSE5VcWV2eUVJcVU1cHk5OHczQzNQemRfd2praUZxWkhCNTBxZVlSNEx0dUVtdk45YS1TOHoxVHhFSUxTQzBiWjZYN3ZmR2dFLUJsX1NJWExoZDNpWDJxQXdWVjRkanp4T0R1cmM?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUGhYdTRta2hpelZ5d2xlakRTZi1tbDUwU0d2Zi1ROE5IWHJ0VTZUUVJhOEg0RUp4NzI5VXJqSzhqNG8yV3dqSE5VcWV2eUVJcVU1cHk5OHczQzNQemRfd2praUZxWkhCNTBxZVlSNEx0dUVtdk45YS1TOHoxVHhFSUxTQzBiWjZYN3ZmR2dFLUJsX1NJWExoZDNpWDJxQXdWVjRkanp4T0R1cmM?oc=5</guid>
@@ -382,30 +406,6 @@
       <category>macos</category>
       <source url="https://eclecticlight.co/">Eclectic Light</source>
       <pubDate>Wed, 02 Dec 2026 07:30:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Michael Caine Dies at 93</title>
-      <link>https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1.UlE.m8Ww.5zzFQOu4zsMl</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1.UlE.m8Ww.5zzFQOu4zsMl</guid>
-      <category>macos</category>
-      <source url="https://daringfireball.net/">Daring Fireball</source>
-      <pubDate>Tue, 01 Dec 2026 23:59:38 GMT</pubDate>
-    </item>
-    <item>
-      <title>Warren Buffett Dies at 96</title>
-      <link>https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166</link>
-      <guid isPermaLink="true">https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166</guid>
-      <category>macos</category>
-      <source url="https://daringfireball.net/">Daring Fireball</source>
-      <pubDate>Tue, 01 Dec 2026 23:29:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>Crooked FIFA May Scrap the Absurd Peace Prize It Gave to Crooked Trump</title>
-      <link>https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html?unlocked_article_code=1.UlE.j7uV.aiwHvpLuHlgo</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html?unlocked_article_code=1.UlE.j7uV.aiwHvpLuHlgo</guid>
-      <category>macos</category>
-      <source url="https://daringfireball.net/">Daring Fireball</source>
-      <pubDate>Tue, 01 Dec 2026 20:44:46 GMT</pubDate>
     </item>
   </channel>
 </rss>
