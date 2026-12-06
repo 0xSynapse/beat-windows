@@ -5,8 +5,56 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:24:27 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:06:47 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Intel Xe3 vs Apple M2 bfloat16 gap</title>
+      <link>https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/</link>
+      <guid isPermaLink="true">https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/</guid>
+      <category>linux</category>
+      <source url="https://lobste.rs/t/linux">Lobsters · linux</source>
+      <pubDate>Sun, 06 Dec 2026 11:46:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>Android NDK Finally Supporting ARM64 Linux Hosts</title>
+      <link>https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 06 Dec 2026 11:44:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>Linux 7.4-rc6 Bringing Workaround For Micron 2100 and UMIS AM6B0 SSDs</title>
+      <link>https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 06 Dec 2026 11:28:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>GNOME-Focused Moose Local AI App Reaches v1.0</title>
+      <link>https://www.phoronix.com/news/GNOME-Moose-1.0</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/GNOME-Moose-1.0</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 06 Dec 2026 11:05:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>Last Week on My Mac: Help help!</title>
+      <link>https://eclecticlight.co/2026/12/06/last-week-on-my-mac-help-help/</link>
+      <guid isPermaLink="true">https://eclecticlight.co/2026/12/06/last-week-on-my-mac-help-help/</guid>
+      <category>macos</category>
+      <source url="https://eclecticlight.co/">Eclectic Light</source>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Googlebook Weekly News Recap: November 30 – December 6, 2026</title>
+      <link>https://news.google.com/rss/articles/CBMid0FVX3lxTE9RLVNkMHRVSkNRMXlCNC1IMlZYZVc5OGlvdC1yeDd5aW5RN2JEQlJ2RXNrQWdrOWNTRHkyU2lwOGo5MnhyZ25vMmJsbVoyWXRicWFrR2tSaXBRMEY0LTRIQjlvMERiOXpEM2kzb19MZnhhQkxJbGtv?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMid0FVX3lxTE9RLVNkMHRVSkNRMXlCNC1IMlZYZVc5OGlvdC1yeDd5aW5RN2JEQlJ2RXNrQWdrOWNTRHkyU2lwOGo5MnhyZ25vMmJsbVoyWXRicWFrR2tSaXBRMEY0LTRIQjlvMERiOXpEM2kzb19MZnhhQkxJbGtv?oc=5</guid>
+      <category>android</category>
+      <source url="https://news.google.com/">gbookhub.io</source>
+      <pubDate>Sun, 06 Dec 2026 03:42:11 GMT</pubDate>
+    </item>
     <item>
       <title>FreeBSD 15.2 Release Delayed Due To AI-Driven Security Advisories &amp; Other Fixes</title>
       <link>https://www.phoronix.com/news/FreeBSD-15.2-RC2</link>
@@ -256,38 +304,6 @@
       <pubDate>Fri, 04 Dec 2026 15:19:21 GMT</pubDate>
     </item>
     <item>
-      <title>VKD3D-Proton 3.2 Released With DXIL-SPIRV Overhaul So More Of The New Games &quot;Just Work&quot;</title>
-      <link>https://www.phoronix.com/news/VKD3D-Proton-3.2</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/VKD3D-Proton-3.2</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 04 Dec 2026 15:18:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>[$] A step toward scatterlist removal</title>
-      <link>https://lwn.net/Articles/1111121/</link>
-      <guid isPermaLink="true">https://lwn.net/Articles/1111121/</guid>
-      <category>linux</category>
-      <source url="https://lwn.net/">LWN</source>
-      <pubDate>Fri, 04 Dec 2026 14:51:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver</title>
-      <link>https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 04 Dec 2026 14:49:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ubuntu Working To Unify Its Desktop &amp; Server OS Documentation</title>
-      <link>https://www.phoronix.com/news/Ubuntu-Unifying-Documentation</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Ubuntu-Unifying-Documentation</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 04 Dec 2026 14:20:22 GMT</pubDate>
-    </item>
-    <item>
       <title>Thomas Seddon’s brief travels</title>
       <link>https://eclecticlight.co/2026/12/04/thomas-seddons-brief-travels/</link>
       <guid isPermaLink="true">https://eclecticlight.co/2026/12/04/thomas-seddons-brief-travels/</guid>
@@ -390,22 +406,6 @@
       <category>android</category>
       <source url="https://news.google.com/">Yahoo Tech</source>
       <pubDate>Thu, 03 Dec 2026 11:22:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>Check, repair and maintain your startup disk</title>
-      <link>https://eclecticlight.co/2026/12/03/check-repair-and-maintain-your-startup-disk/</link>
-      <guid isPermaLink="true">https://eclecticlight.co/2026/12/03/check-repair-and-maintain-your-startup-disk/</guid>
-      <category>macos</category>
-      <source url="https://eclecticlight.co/">Eclectic Light</source>
-      <pubDate>Thu, 03 Dec 2026 07:30:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Googlebook December 2026 Update Rolls Out, Improving Virtual Desktops</title>
-      <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxONGY4WFp2clVUanRnVjJFX0lPalJDaC00dXJ0UEdnMmJwZWxIWVN3a010UkppdGJPenkzSWxUaEQwU0pJQkt3MkNWMXpteVlGR0g4U1ZjR3U3R0tLZjctTkcwN1J1ZUp0b0o0WEg4LVBQRmxodi1FVmF2d21tdkFFd0ZTYV8ydDZ6Q2c?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiigFBVV95cUxONGY4WFp2clVUanRnVjJFX0lPalJDaC00dXJ0UEdnMmJwZWxIWVN3a010UkppdGJPenkzSWxUaEQwU0pJQkt3MkNWMXpteVlGR0g4U1ZjR3U3R0tLZjctTkcwN1J1ZUp0b0o0WEg4LVBQRmxodi1FVmF2d21tdkFFd0ZTYV8ydDZ6Q2c?oc=5</guid>
-      <category>android</category>
-      <source url="https://news.google.com/">gbookhub.io</source>
-      <pubDate>Thu, 03 Dec 2026 05:53:50 GMT</pubDate>
     </item>
   </channel>
 </rss>

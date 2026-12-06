@@ -1,6 +1,54 @@
 {
-  "generated": "2026-12-06T02:24:27.450Z",
+  "generated": "2026-12-06T12:06:47.490Z",
   "items": [
+    {
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+      "source": "Lobsters · linux",
+      "tag": "linux",
+      "site": "https://lobste.rs/t/linux",
+      "date": "2026-12-06T11:46:49.000Z"
+    },
+    {
+      "title": "Android NDK Finally Supporting ARM64 Linux Hosts",
+      "url": "https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-06T11:44:41.000Z"
+    },
+    {
+      "title": "Linux 7.4-rc6 Bringing Workaround For Micron 2100 and UMIS AM6B0 SSDs",
+      "url": "https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-06T11:28:10.000Z"
+    },
+    {
+      "title": "GNOME-Focused Moose Local AI App Reaches v1.0",
+      "url": "https://www.phoronix.com/news/GNOME-Moose-1.0",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-06T11:05:53.000Z"
+    },
+    {
+      "title": "Last Week on My Mac: Help help!",
+      "url": "https://eclecticlight.co/2026/12/06/last-week-on-my-mac-help-help/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-06T08:00:00.000Z"
+    },
+    {
+      "title": "Googlebook Weekly News Recap: November 30 – December 6, 2026",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RLVNkMHRVSkNRMXlCNC1IMlZYZVc5OGlvdC1yeDd5aW5RN2JEQlJ2RXNrQWdrOWNTRHkyU2lwOGo5MnhyZ25vMmJsbVoyWXRicWFrR2tSaXBRMEY0LTRIQjlvMERiOXpEM2kzb19MZnhhQkxJbGtv?oc=5",
+      "source": "gbookhub.io",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-06T03:42:11.000Z"
+    },
     {
       "title": "FreeBSD 15.2 Release Delayed Due To AI-Driven Security Advisories & Other Fixes",
       "url": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
@@ -250,38 +298,6 @@
       "date": "2026-12-04T15:19:21.000Z"
     },
     {
-      "title": "VKD3D-Proton 3.2 Released With DXIL-SPIRV Overhaul So More Of The New Games \"Just Work\"",
-      "url": "https://www.phoronix.com/news/VKD3D-Proton-3.2",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-04T15:18:07.000Z"
-    },
-    {
-      "title": "[$] A step toward scatterlist removal",
-      "url": "https://lwn.net/Articles/1111121/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-04T14:51:46.000Z"
-    },
-    {
-      "title": "AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver",
-      "url": "https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-04T14:49:01.000Z"
-    },
-    {
-      "title": "Ubuntu Working To Unify Its Desktop & Server OS Documentation",
-      "url": "https://www.phoronix.com/news/Ubuntu-Unifying-Documentation",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-04T14:20:22.000Z"
-    },
-    {
       "title": "Thomas Seddon’s brief travels",
       "url": "https://eclecticlight.co/2026/12/04/thomas-seddons-brief-travels/",
       "source": "Eclectic Light",
@@ -434,14 +450,6 @@
       "date": "2026-12-02T23:05:41.000Z"
     },
     {
-      "title": "Googlebook OS is due for a big December update, and it could land any day now",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcmtfMm9aNFA3TE4tWEZsNmczb3hwdWpnZ3EtaDFXVHFNVTFEbUxjUG1NUnJza2dqWTMxWGJZczMtMlQ1ZWUtSjhvMnpFSTJQYUlha0w5S2REcnoyMDhsZWxtWkpTN2ZnY2xMbTVTdjZYMi1BNllyNkZRLWhfa1FkbktDYTdvQ3NLZjRTOWZlOFgyanVRckg4OEtTV0NRTm5sR2xZZGdB?oc=5",
-      "source": "Chrome Unboxed",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-12-02T21:13:32.000Z"
-    },
-    {
       "title": "Christopher Nolan on Michael Caine",
       "url": "https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/",
       "source": "Daring Fireball",
@@ -488,14 +496,6 @@
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-12-01T20:44:46.000Z"
-    },
-    {
-      "title": "Tecolot - Native terminal for macOS",
-      "url": "https://tecolot.com/",
-      "source": "Lobsters · mac",
-      "tag": "macos",
-      "site": "https://lobste.rs/t/mac",
-      "date": "2026-12-01T20:14:09.000Z"
     },
     {
       "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
