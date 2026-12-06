@@ -5,15 +5,31 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:38:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:24:27 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Google Begins Rolling Out the December Update for Googlebook</title>
-      <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkFVLTJTbjRuMWprZllBbUdKY1lGb3BDbmg4Z3BfNmN4d3R3S3M5NGlVaFpaUmUwaWIyRVlGbm9EZmhJbExYZG9TRFFCbkxUek9NYmFacXhvbThKcnIySV9Jazd4UDRYTFVZQm05VVl5LVpkUXZCTEF2UXY0YmZBNlE4TzFrV1VQaFA2VV84b1BlZDNaVlVXU21lbmhtZ2o1MU5lUVE1RV9weW9rNTY2Slk3MWVydWFSdzA0Ug?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkFVLTJTbjRuMWprZllBbUdKY1lGb3BDbmg4Z3BfNmN4d3R3S3M5NGlVaFpaUmUwaWIyRVlGbm9EZmhJbExYZG9TRFFCbkxUek9NYmFacXhvbThKcnIySV9Jazd4UDRYTFVZQm05VVl5LVpkUXZCTEF2UXY0YmZBNlE4TzFrV1VQaFA2VV84b1BlZDNaVlVXU21lbmhtZ2o1MU5lUVE1RV9weW9rNTY2Slk3MWVydWFSdzA0Ug?oc=5</guid>
-      <category>android</category>
-      <source url="https://news.google.com/">Thurrott.com</source>
-      <pubDate>Sat, 05 Dec 2026 19:48:52 GMT</pubDate>
+      <title>FreeBSD 15.2 Release Delayed Due To AI-Driven Security Advisories &amp; Other Fixes</title>
+      <link>https://www.phoronix.com/news/FreeBSD-15.2-RC2</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/FreeBSD-15.2-RC2</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 06 Dec 2026 01:52:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>D7VK 2.5 Adds Glide Compatibility Mode To Fake A &quot;3dfx Voodoo 4 4500&quot; For Old Games</title>
+      <link>https://www.phoronix.com/news/D7VK-2.5-Released</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/D7VK-2.5-Released</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 06 Dec 2026 01:36:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver</title>
+      <link>https://www.phoronix.com/news/Vino-Driver-Redacted-Back</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Vino-Driver-Redacted-Back</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sat, 05 Dec 2026 20:36:28 GMT</pubDate>
     </item>
     <item>
       <title>Opinion: Why So Many Open-Source Projects Burn Out</title>
@@ -38,6 +54,14 @@
       <category>linux</category>
       <source url="https://www.phoronix.com/">Phoronix</source>
       <pubDate>Sat, 05 Dec 2026 17:57:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>Steam, WebKit and the Road to Mac OS 9</title>
+      <link>https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9</link>
+      <guid isPermaLink="true">https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9</guid>
+      <category>macos</category>
+      <source url="https://lobste.rs/t/mac">Lobsters · mac</source>
+      <pubDate>Sat, 05 Dec 2026 15:55:08 GMT</pubDate>
     </item>
     <item>
       <title>Wine-Staging 12.0-RC1 Released With Fix For DualSense Controllers</title>
@@ -264,30 +288,6 @@
       <pubDate>Fri, 04 Dec 2026 14:20:22 GMT</pubDate>
     </item>
     <item>
-      <title>Security updates for Friday</title>
-      <link>https://lwn.net/Articles/1111598/</link>
-      <guid isPermaLink="true">https://lwn.net/Articles/1111598/</guid>
-      <category>linux</category>
-      <source url="https://lwn.net/">LWN</source>
-      <pubDate>Fri, 04 Dec 2026 14:15:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>Intel Nova Lake P's Xe3P Graphics Enabled-By-Default For Linux 7.5</title>
-      <link>https://www.phoronix.com/news/Nova-Lake-P-Xe3P-Stable-7.5</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Nova-Lake-P-Xe3P-Stable-7.5</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 04 Dec 2026 13:26:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>Vulkan 1.4.370 Debuts With Some Useful New Extensions</title>
-      <link>https://www.phoronix.com/news/Vulkan-1.4.370</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Vulkan-1.4.370</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 04 Dec 2026 13:07:11 GMT</pubDate>
-    </item>
-    <item>
       <title>Thomas Seddon’s brief travels</title>
       <link>https://eclecticlight.co/2026/12/04/thomas-seddons-brief-travels/</link>
       <guid isPermaLink="true">https://eclecticlight.co/2026/12/04/thomas-seddons-brief-travels/</guid>
@@ -318,6 +318,14 @@
       <category>android</category>
       <source url="https://news.google.com/">gbookhub.io</source>
       <pubDate>Fri, 04 Dec 2026 02:12:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>Google Begins Rolling Out the December Update for Googlebook</title>
+      <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkFVLTJTbjRuMWprZllBbUdKY1lGb3BDbmg4Z3BfNmN4d3R3S3M5NGlVaFpaUmUwaWIyRVlGbm9EZmhJbExYZG9TRFFCbkxUek9NYmFacXhvbThKcnIySV9Jazd4UDRYTFVZQm05VVl5LVpkUXZCTEF2UXY0YmZBNlE4TzFrV1VQaFA2VV84b1BlZDNaVlVXU21lbmhtZ2o1MU5lUVE1RV9weW9rNTY2Slk3MWVydWFSdzA0Ug?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkFVLTJTbjRuMWprZllBbUdKY1lGb3BDbmg4Z3BfNmN4d3R3S3M5NGlVaFpaUmUwaWIyRVlGbm9EZmhJbExYZG9TRFFCbkxUek9NYmFacXhvbThKcnIySV9Jazd4UDRYTFVZQm05VVl5LVpkUXZCTEF2UXY0YmZBNlE4TzFrV1VQaFA2VV84b1BlZDNaVlVXU21lbmhtZ2o1MU5lUVE1RV9weW9rNTY2Slk3MWVydWFSdzA0Ug?oc=5</guid>
+      <category>android</category>
+      <source url="https://news.google.com/">Thurrott.com</source>
+      <pubDate>Fri, 04 Dec 2026 00:02:54 GMT</pubDate>
     </item>
     <item>
       <title>Googlebook December update keeps your Glowbar Disco going all night</title>
@@ -398,14 +406,6 @@
       <category>android</category>
       <source url="https://news.google.com/">gbookhub.io</source>
       <pubDate>Thu, 03 Dec 2026 05:53:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>Acer Googlebook 14 (2026): 79/100 media score</title>
-      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE5ocE83TXIxRl9CMzZrTHlxZEVZSEd4R2stWUFPUnduM3Y1ZUdkd0JQdm4wNExtOGVxcjRzNmREdElIQU9DTFF5b1BpTV83N0hSdkdrTUhtaVFNUkltT1ROdUtVRnZhSjZ3RHdtWQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMibEFVX3lxTE5ocE83TXIxRl9CMzZrTHlxZEVZSEd4R2stWUFPUnduM3Y1ZUdkd0JQdm4wNExtOGVxcjRzNmREdElIQU9DTFF5b1BpTV83N0hSdkdrTUhtaVFNUkltT1ROdUtVRnZhSjZ3RHdtWQ?oc=5</guid>
-      <category>android</category>
-      <source url="https://news.google.com/">theshortcut.com</source>
-      <pubDate>Thu, 03 Dec 2026 04:45:51 GMT</pubDate>
     </item>
   </channel>
 </rss>

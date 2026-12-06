@@ -1,13 +1,29 @@
 {
-  "generated": "2026-12-05T20:38:32.552Z",
+  "generated": "2026-12-06T02:24:27.450Z",
   "items": [
     {
-      "title": "Google Begins Rolling Out the December Update for Googlebook",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkFVLTJTbjRuMWprZllBbUdKY1lGb3BDbmg4Z3BfNmN4d3R3S3M5NGlVaFpaUmUwaWIyRVlGbm9EZmhJbExYZG9TRFFCbkxUek9NYmFacXhvbThKcnIySV9Jazd4UDRYTFVZQm05VVl5LVpkUXZCTEF2UXY0YmZBNlE4TzFrV1VQaFA2VV84b1BlZDNaVlVXU21lbmhtZ2o1MU5lUVE1RV9weW9rNTY2Slk3MWVydWFSdzA0Ug?oc=5",
-      "source": "Thurrott.com",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-12-05T19:48:52.000Z"
+      "title": "FreeBSD 15.2 Release Delayed Due To AI-Driven Security Advisories & Other Fixes",
+      "url": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-06T01:52:49.000Z"
+    },
+    {
+      "title": "D7VK 2.5 Adds Glide Compatibility Mode To Fake A \"3dfx Voodoo 4 4500\" For Old Games",
+      "url": "https://www.phoronix.com/news/D7VK-2.5-Released",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-06T01:36:18.000Z"
+    },
+    {
+      "title": "Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver",
+      "url": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-05T20:36:28.000Z"
     },
     {
       "title": "Opinion: Why So Many Open-Source Projects Burn Out",
@@ -32,6 +48,14 @@
       "tag": "linux",
       "site": "https://www.phoronix.com/",
       "date": "2026-12-05T17:57:21.000Z"
+    },
+    {
+      "title": "Steam, WebKit and the Road to Mac OS 9",
+      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9",
+      "source": "Lobsters · mac",
+      "tag": "macos",
+      "site": "https://lobste.rs/t/mac",
+      "date": "2026-12-05T15:55:08.000Z"
     },
     {
       "title": "Wine-Staging 12.0-RC1 Released With Fix For DualSense Controllers",
@@ -258,30 +282,6 @@
       "date": "2026-12-04T14:20:22.000Z"
     },
     {
-      "title": "Security updates for Friday",
-      "url": "https://lwn.net/Articles/1111598/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-04T14:15:12.000Z"
-    },
-    {
-      "title": "Intel Nova Lake P's Xe3P Graphics Enabled-By-Default For Linux 7.5",
-      "url": "https://www.phoronix.com/news/Nova-Lake-P-Xe3P-Stable-7.5",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-04T13:26:26.000Z"
-    },
-    {
-      "title": "Vulkan 1.4.370 Debuts With Some Useful New Extensions",
-      "url": "https://www.phoronix.com/news/Vulkan-1.4.370",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-04T13:07:11.000Z"
-    },
-    {
       "title": "Thomas Seddon’s brief travels",
       "url": "https://eclecticlight.co/2026/12/04/thomas-seddons-brief-travels/",
       "source": "Eclectic Light",
@@ -312,6 +312,14 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-04T02:12:51.000Z"
+    },
+    {
+      "title": "Google Begins Rolling Out the December Update for Googlebook",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkFVLTJTbjRuMWprZllBbUdKY1lGb3BDbmg4Z3BfNmN4d3R3S3M5NGlVaFpaUmUwaWIyRVlGbm9EZmhJbExYZG9TRFFCbkxUek9NYmFacXhvbThKcnIySV9Jazd4UDRYTFVZQm05VVl5LVpkUXZCTEF2UXY0YmZBNlE4TzFrV1VQaFA2VV84b1BlZDNaVlVXU21lbmhtZ2o1MU5lUVE1RV9weW9rNTY2Slk3MWVydWFSdzA0Ug?oc=5",
+      "source": "Thurrott.com",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-04T00:02:54.000Z"
     },
     {
       "title": "Googlebook December update keeps your Glowbar Disco going all night",
@@ -488,14 +496,6 @@
       "tag": "macos",
       "site": "https://lobste.rs/t/mac",
       "date": "2026-12-01T20:14:09.000Z"
-    },
-    {
-      "title": "Can Apple TV 4K + 4 HomePods Replace a Real Soundbar?",
-      "url": "https://www.youtube.com/watch?v=2TFjTjwoOdc",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-01T16:41:38.000Z"
     },
     {
       "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
