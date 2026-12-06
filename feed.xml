@@ -5,8 +5,64 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:06:47 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:39:42 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature</title>
+      <link>https://www.phoronix.com/news/USB4STREAM-Coupling</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/USB4STREAM-Coupling</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 06 Dec 2026 20:32:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>First Linux Patch Appears For Intel Wildcat Lake R</title>
+      <link>https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 06 Dec 2026 16:15:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>Five more stable kernel updates</title>
+      <link>https://lwn.net/Articles/1111654/</link>
+      <guid isPermaLink="true">https://lwn.net/Articles/1111654/</guid>
+      <category>linux</category>
+      <source url="https://lwn.net/">LWN</source>
+      <pubDate>Sun, 06 Dec 2026 15:09:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>OpenSSH gains support for ES384 FIDO keys</title>
+      <link>https://undeadly.org/cgi?action=article;sid=20261206140058</link>
+      <guid isPermaLink="true">https://undeadly.org/cgi?action=article;sid=20261206140058</guid>
+      <category>bsd</category>
+      <source url="https://undeadly.org/">undeadly</source>
+      <pubDate>Sun, 06 Dec 2026 14:00:58 GMT</pubDate>
+    </item>
+    <item>
+      <title>Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s</title>
+      <link>https://www.phoronix.com/news/Linux-7.5-Zlib-Update</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-7.5-Zlib-Update</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 06 Dec 2026 12:37:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>In memoriam Claude Monet, the last French Impressionist 2</title>
+      <link>https://eclecticlight.co/2026/12/06/in-memoriam-claude-monet-the-last-french-impressionist-2/</link>
+      <guid isPermaLink="true">https://eclecticlight.co/2026/12/06/in-memoriam-claude-monet-the-last-french-impressionist-2/</guid>
+      <category>macos</category>
+      <source url="https://eclecticlight.co/">Eclectic Light</source>
+      <pubDate>Sun, 06 Dec 2026 12:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The ASUS Googlebook 14 might just be the ultimate laptop for Android users</title>
+      <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KZGFnUXh4bkhmclJGRHJrSmdqUVRBVFo5TEZhRjVJRlpoZ1FoVk9tekJ1bWxrdG1TUXprajdLaFRsbVBRNXBnMnJxeGFZU093VE9vUnhFNHQtTWJjSDRnTXRab3Fldw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KZGFnUXh4bkhmclJGRHJrSmdqUVRBVFo5TEZhRjVJRlpoZ1FoVk9tekJ1bWxrdG1TUXprajdLaFRsbVBRNXBnMnJxeGFZU093VE9vUnhFNHQtTWJjSDRnTXRab3Fldw?oc=5</guid>
+      <category>android</category>
+      <source url="https://news.google.com/">CANOE</source>
+      <pubDate>Sun, 06 Dec 2026 12:09:40 GMT</pubDate>
+    </item>
     <item>
       <title>Intel Xe3 vs Apple M2 bfloat16 gap</title>
       <link>https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/</link>
@@ -136,14 +192,6 @@
       <pubDate>Sat, 05 Dec 2026 12:30:00 GMT</pubDate>
     </item>
     <item>
-      <title>Cryptography changes in OpenSSH (in OpenBSD -current)</title>
-      <link>https://undeadly.org/cgi?action=article;sid=20261205121940</link>
-      <guid isPermaLink="true">https://undeadly.org/cgi?action=article;sid=20261205121940</guid>
-      <category>bsd</category>
-      <source url="https://undeadly.org/">undeadly</source>
-      <pubDate>Sat, 05 Dec 2026 12:19:40 GMT</pubDate>
-    </item>
-    <item>
       <title>Mozilla Releases Updated Llamafile After Three Month Hiatus</title>
       <link>https://www.phoronix.com/news/Llamafile-0.10.7</link>
       <guid isPermaLink="true">https://www.phoronix.com/news/Llamafile-0.10.7</guid>
@@ -232,28 +280,12 @@
       <pubDate>Fri, 04 Dec 2026 21:43:55 GMT</pubDate>
     </item>
     <item>
-      <title>systemd 263-rc2 Comes With A Useful Change For Thunderbolt/USB4 Peripherals</title>
-      <link>https://www.phoronix.com/news/systemd-263-rc2</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/systemd-263-rc2</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 04 Dec 2026 19:55:22 GMT</pubDate>
-    </item>
-    <item>
       <title>Googlebooks Receive a Hefty OS Update</title>
       <link>https://news.google.com/rss/articles/CBMigAFBVV95cUxORWp0elJKeXhNYTFBRFVYcUoySkNrYmZRUy1jTjZHZVhKWHo5RmtReHBsaXo3WDJYUG1oc1pOcVhERTU4VjRpZFlTTjJYSUxBdFFUQURzQ3RfSzZGTlctNDFHUXlUOGU5c2oxczQ1c3Vra3FEcXk2cng4bU9hNkFuSQ?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMigAFBVV95cUxORWp0elJKeXhNYTFBRFVYcUoySkNrYmZRUy1jTjZHZVhKWHo5RmtReHBsaXo3WDJYUG1oc1pOcVhERTU4VjRpZFlTTjJYSUxBdFFUQURzQ3RfSzZGTlctNDFHUXlUOGU5c2oxczQ1c3Vra3FEcXk2cng4bU9hNkFuSQ?oc=5</guid>
       <category>android</category>
       <source url="https://news.google.com/">ExtremeTech</source>
-      <pubDate>Fri, 04 Dec 2026 19:31:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads, ThinkStations, ThinkCenters</title>
-      <link>https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 04 Dec 2026 19:03:06 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 19:30:15 GMT</pubDate>
     </item>
     <item>
       <title>The T480 Is Back: My FreeBSD 15.1 Laptop, From Boot to Browser</title>
@@ -264,28 +296,12 @@
       <pubDate>Fri, 04 Dec 2026 17:56:41 GMT</pubDate>
     </item>
     <item>
-      <title>Intel Linux Display Driver Maintainer Stepping Down After 12+ Years, Leaving The Company</title>
-      <link>https://www.phoronix.com/news/Jani-Nikula-Leaving-Intel</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Jani-Nikula-Leaving-Intel</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 04 Dec 2026 16:55:40 GMT</pubDate>
-    </item>
-    <item>
       <title>Googlebook OS December update: features for laptops</title>
       <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxPMTd0cDdhU0haby1vTW9jZkdUSGJaSm1hZjdlQTlnblpBd254bFgzeDJ5V0lPR0NlZUJEUl9IQlMzTXAwQVN6RXB4TldZNXRJdENYSWZURXRST1pzY1N4cUUyZmpXX2MzR3JBZW9mNGctNGZHaUdpa09OZzJKeWNtNWlQZ24tck1BT0RUSVptOWdGMVRyLXhEX284Y09fLUUtaE9oMkFHeS0zVXpjVzIzTnpSZmpCS1BsTlRkSg?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMivAFBVV95cUxPMTd0cDdhU0haby1vTW9jZkdUSGJaSm1hZjdlQTlnblpBd254bFgzeDJ5V0lPR0NlZUJEUl9IQlMzTXAwQVN6RXB4TldZNXRJdENYSWZURXRST1pzY1N4cUUyZmpXX2MzR3JBZW9mNGctNGZHaUdpa09OZzJKeWNtNWlQZ24tck1BT0RUSVptOWdGMVRyLXhEX284Y09fLUUtaE9oMkFHeS0zVXpjVzIzTnpSZmpCS1BsTlRkSg?oc=5</guid>
       <category>android</category>
       <source url="https://news.google.com/">KarloBag.eu</source>
       <pubDate>Fri, 04 Dec 2026 16:28:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>Bald: A New Linker With A New Claim To &quot;The World's Fastest Linker&quot;</title>
-      <link>https://www.phoronix.com/news/Bald-Linker</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Bald-Linker</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 04 Dec 2026 16:09:00 GMT</pubDate>
     </item>
     <item>
       <title>Googlebook’s December Update Adds Better File Tools and Gamepad Controls</title>
@@ -390,22 +406,6 @@
       <category>macos</category>
       <source url="https://daringfireball.net/">Daring Fireball</source>
       <pubDate>Thu, 03 Dec 2026 15:47:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>Painting with impaired vision: Edvard Munch</title>
-      <link>https://eclecticlight.co/2026/12/03/painting-with-impaired-vision-edvard-munch/</link>
-      <guid isPermaLink="true">https://eclecticlight.co/2026/12/03/painting-with-impaired-vision-edvard-munch/</guid>
-      <category>macos</category>
-      <source url="https://eclecticlight.co/">Eclectic Light</source>
-      <pubDate>Thu, 03 Dec 2026 12:30:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CapivaOS brings a Googlebook-style Android desktop to PCs you already own</title>
-      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxNVXdIeWw4eHhHbVFMTThUdm00d2VMRHFYQTkyblhxd2xocWZSd3hhTGlFa2x2S29wSUg2UGNCeTVhNzhsdG1KRW5sdUl5bFBOOTliSUhnd1ZEQ0hJdlMzcUNOeG9pdHVUM0FFNDZSd3paSkg0UC1nZFBMdWVmOWwwcWZINXE1QmZHempOVmZUNmJTQlZ1Sm13aXI1ZHI4dw?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMingFBVV95cUxNVXdIeWw4eHhHbVFMTThUdm00d2VMRHFYQTkyblhxd2xocWZSd3hhTGlFa2x2S29wSUg2UGNCeTVhNzhsdG1KRW5sdUl5bFBOOTliSUhnd1ZEQ0hJdlMzcUNOeG9pdHVUM0FFNDZSd3paSkg0UC1nZFBMdWVmOWwwcWZINXE1QmZHempOVmZUNmJTQlZ1Sm13aXI1ZHI4dw?oc=5</guid>
-      <category>android</category>
-      <source url="https://news.google.com/">Yahoo Tech</source>
-      <pubDate>Thu, 03 Dec 2026 11:22:37 GMT</pubDate>
     </item>
   </channel>
 </rss>

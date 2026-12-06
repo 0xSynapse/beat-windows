@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-06T12:06:47.490Z",
+  "generated": "2026-12-06T20:39:42.327Z",
   "items": [
+    {
+      "title": "Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature",
+      "url": "https://www.phoronix.com/news/USB4STREAM-Coupling",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-06T20:32:27.000Z"
+    },
+    {
+      "title": "First Linux Patch Appears For Intel Wildcat Lake R",
+      "url": "https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-06T16:15:16.000Z"
+    },
+    {
+      "title": "Five more stable kernel updates",
+      "url": "https://lwn.net/Articles/1111654/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-06T15:09:49.000Z"
+    },
+    {
+      "title": "OpenSSH gains support for ES384 FIDO keys",
+      "url": "https://undeadly.org/cgi?action=article;sid=20261206140058",
+      "source": "undeadly",
+      "tag": "bsd",
+      "site": "https://undeadly.org/",
+      "date": "2026-12-06T14:00:58.000Z"
+    },
+    {
+      "title": "Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Zlib-Update",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-06T12:37:16.000Z"
+    },
+    {
+      "title": "In memoriam Claude Monet, the last French Impressionist 2",
+      "url": "https://eclecticlight.co/2026/12/06/in-memoriam-claude-monet-the-last-french-impressionist-2/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-06T12:30:00.000Z"
+    },
+    {
+      "title": "The ASUS Googlebook 14 might just be the ultimate laptop for Android users",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KZGFnUXh4bkhmclJGRHJrSmdqUVRBVFo5TEZhRjVJRlpoZ1FoVk9tekJ1bWxrdG1TUXprajdLaFRsbVBRNXBnMnJxeGFZU093VE9vUnhFNHQtTWJjSDRnTXRab3Fldw?oc=5",
+      "source": "CANOE",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-06T12:09:40.000Z"
+    },
     {
       "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
       "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
@@ -130,14 +186,6 @@
       "date": "2026-12-05T12:30:00.000Z"
     },
     {
-      "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
-      "url": "https://undeadly.org/cgi?action=article;sid=20261205121940",
-      "source": "undeadly",
-      "tag": "bsd",
-      "site": "https://undeadly.org/",
-      "date": "2026-12-05T12:19:40.000Z"
-    },
-    {
       "title": "Mozilla Releases Updated Llamafile After Three Month Hiatus",
       "url": "https://www.phoronix.com/news/Llamafile-0.10.7",
       "source": "Phoronix",
@@ -226,28 +274,12 @@
       "date": "2026-12-04T21:43:55.000Z"
     },
     {
-      "title": "systemd 263-rc2 Comes With A Useful Change For Thunderbolt/USB4 Peripherals",
-      "url": "https://www.phoronix.com/news/systemd-263-rc2",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-04T19:55:22.000Z"
-    },
-    {
       "title": "Googlebooks Receive a Hefty OS Update",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORWp0elJKeXhNYTFBRFVYcUoySkNrYmZRUy1jTjZHZVhKWHo5RmtReHBsaXo3WDJYUG1oc1pOcVhERTU4VjRpZFlTTjJYSUxBdFFUQURzQ3RfSzZGTlctNDFHUXlUOGU5c2oxczQ1c3Vra3FEcXk2cng4bU9hNkFuSQ?oc=5",
       "source": "ExtremeTech",
       "tag": "android",
       "site": "https://news.google.com/",
-      "date": "2026-12-04T19:31:58.000Z"
-    },
-    {
-      "title": "TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads, ThinkStations, ThinkCenters",
-      "url": "https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-04T19:03:06.000Z"
+      "date": "2026-12-04T19:30:15.000Z"
     },
     {
       "title": "The T480 Is Back: My FreeBSD 15.1 Laptop, From Boot to Browser",
@@ -258,28 +290,12 @@
       "date": "2026-12-04T17:56:41.000Z"
     },
     {
-      "title": "Intel Linux Display Driver Maintainer Stepping Down After 12+ Years, Leaving The Company",
-      "url": "https://www.phoronix.com/news/Jani-Nikula-Leaving-Intel",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-04T16:55:40.000Z"
-    },
-    {
       "title": "Googlebook OS December update: features for laptops",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMTd0cDdhU0haby1vTW9jZkdUSGJaSm1hZjdlQTlnblpBd254bFgzeDJ5V0lPR0NlZUJEUl9IQlMzTXAwQVN6RXB4TldZNXRJdENYSWZURXRST1pzY1N4cUUyZmpXX2MzR3JBZW9mNGctNGZHaUdpa09OZzJKeWNtNWlQZ24tck1BT0RUSVptOWdGMVRyLXhEX284Y09fLUUtaE9oMkFHeS0zVXpjVzIzTnpSZmpCS1BsTlRkSg?oc=5",
       "source": "KarloBag.eu",
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-04T16:28:09.000Z"
-    },
-    {
-      "title": "Bald: A New Linker With A New Claim To \"The World's Fastest Linker\"",
-      "url": "https://www.phoronix.com/news/Bald-Linker",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-04T16:09:00.000Z"
     },
     {
       "title": "Googlebook’s December Update Adds Better File Tools and Gamepad Controls",
@@ -426,14 +442,6 @@
       "date": "2026-12-03T04:45:51.000Z"
     },
     {
-      "title": "The Googlebook OS December update is rolling out now with Virtual Desks upgrades",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUGhYdTRta2hpelZ5d2xlakRTZi1tbDUwU0d2Zi1ROE5IWHJ0VTZUUVJhOEg0RUp4NzI5VXJqSzhqNG8yV3dqSE5VcWV2eUVJcVU1cHk5OHczQzNQemRfd2praUZxWkhCNTBxZVlSNEx0dUVtdk45YS1TOHoxVHhFSUxTQzBiWjZYN3ZmR2dFLUJsX1NJWExoZDNpWDJxQXdWVjRkanp4T0R1cmM?oc=5",
-      "source": "Chrome Unboxed",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-12-03T00:52:34.000Z"
-    },
-    {
       "title": "Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers",
       "url": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers",
       "source": "Daring Fireball",
@@ -488,14 +496,6 @@
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-12-01T23:29:50.000Z"
-    },
-    {
-      "title": "Crooked FIFA May Scrap the Absurd Peace Prize It Gave to Crooked Trump",
-      "url": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html?unlocked_article_code=1.UlE.j7uV.aiwHvpLuHlgo",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-01T20:44:46.000Z"
     },
     {
       "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
