@@ -1,6 +1,46 @@
 {
-  "generated": "2026-12-06T20:39:42.327Z",
+  "generated": "2026-12-07T02:38:07.240Z",
   "items": [
+    {
+      "title": "NixOS is not just a distro — it's a manifesto",
+      "url": "https://r1w1s1.github.io/articles/nixos-manifesto/",
+      "source": "Lobsters · linux",
+      "tag": "linux",
+      "site": "https://lobste.rs/t/linux",
+      "date": "2026-12-07T01:26:01.000Z"
+    },
+    {
+      "title": "Kernel prepatch 7.4-rc6",
+      "url": "https://lwn.net/Articles/1111669/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-07T00:22:57.000Z"
+    },
+    {
+      "title": "Linux 7.4-rc6 Released With Plenty More AI Bug Fixes",
+      "url": "https://www.phoronix.com/news/Linux-7.4-rc6",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-06T23:19:44.000Z"
+    },
+    {
+      "title": "WorkOS: Internal Apps, Protected From Day One",
+      "url": "http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-06T21:20:13.000Z"
+    },
+    {
+      "title": "Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-06T21:17:20.000Z"
+    },
     {
       "title": "Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature",
       "url": "https://www.phoronix.com/news/USB4STREAM-Coupling",
@@ -202,14 +242,6 @@
       "date": "2026-12-05T11:09:11.000Z"
     },
     {
-      "title": "KDE Plasma 6.9 Will Finally Let You Re-Arrange System Tray Icons",
-      "url": "https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-05T11:00:29.000Z"
-    },
-    {
       "title": "Saturday Mac riddles 389",
       "url": "https://eclecticlight.co/2026/12/05/saturday-mac-riddles-389/",
       "source": "Eclectic Light",
@@ -242,14 +274,6 @@
       "date": "2026-12-05T06:11:36.000Z"
     },
     {
-      "title": "NVIDIA 621.73.03 Linux Driver Released For Testing Latest Vulkan Capabilities",
-      "url": "https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-05T01:38:50.000Z"
-    },
-    {
       "title": "Jensen Huang’s Week Before Congress Went Terribly",
       "url": "https://x.com/Acyn/status/2128521225047790006",
       "source": "Daring Fireball",
@@ -264,14 +288,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-04T23:00:17.000Z"
-    },
-    {
-      "title": "Wine 12.0-rc1 Released Following Last Minute Changes",
-      "url": "https://www.phoronix.com/news/Wine-12.0-rc1-Released",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-04T21:43:55.000Z"
     },
     {
       "title": "Googlebooks Receive a Hefty OS Update",
@@ -480,22 +496,6 @@
       "tag": "macos",
       "site": "https://eclecticlight.co/",
       "date": "2026-12-02T07:30:00.000Z"
-    },
-    {
-      "title": "Michael Caine Dies at 93",
-      "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1.UlE.m8Ww.5zzFQOu4zsMl",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-01T23:59:38.000Z"
-    },
-    {
-      "title": "Warren Buffett Dies at 96",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-01T23:29:50.000Z"
     },
     {
       "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",

@@ -5,8 +5,48 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:39:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:38:07 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NixOS is not just a distro — it's a manifesto</title>
+      <link>https://r1w1s1.github.io/articles/nixos-manifesto/</link>
+      <guid isPermaLink="true">https://r1w1s1.github.io/articles/nixos-manifesto/</guid>
+      <category>linux</category>
+      <source url="https://lobste.rs/t/linux">Lobsters · linux</source>
+      <pubDate>Mon, 07 Dec 2026 01:26:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kernel prepatch 7.4-rc6</title>
+      <link>https://lwn.net/Articles/1111669/</link>
+      <guid isPermaLink="true">https://lwn.net/Articles/1111669/</guid>
+      <category>linux</category>
+      <source url="https://lwn.net/">LWN</source>
+      <pubDate>Mon, 07 Dec 2026 00:22:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>Linux 7.4-rc6 Released With Plenty More AI Bug Fixes</title>
+      <link>https://www.phoronix.com/news/Linux-7.4-rc6</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-7.4-rc6</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Sun, 06 Dec 2026 23:19:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>WorkOS: Internal Apps, Protected From Day One</title>
+      <link>http://www.workos.com/atlas?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026</link>
+      <guid isPermaLink="true">http://www.workos.com/atlas?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026</guid>
+      <category>macos</category>
+      <source url="https://daringfireball.net/">Daring Fireball</source>
+      <pubDate>Sun, 06 Dec 2026 21:20:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year</title>
+      <link>https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/</link>
+      <guid isPermaLink="true">https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/</guid>
+      <category>macos</category>
+      <source url="https://daringfireball.net/">Daring Fireball</source>
+      <pubDate>Sun, 06 Dec 2026 21:17:20 GMT</pubDate>
+    </item>
     <item>
       <title>Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature</title>
       <link>https://www.phoronix.com/news/USB4STREAM-Coupling</link>
@@ -208,14 +248,6 @@
       <pubDate>Sat, 05 Dec 2026 11:09:11 GMT</pubDate>
     </item>
     <item>
-      <title>KDE Plasma 6.9 Will Finally Let You Re-Arrange System Tray Icons</title>
-      <link>https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Sat, 05 Dec 2026 11:00:29 GMT</pubDate>
-    </item>
-    <item>
       <title>Saturday Mac riddles 389</title>
       <link>https://eclecticlight.co/2026/12/05/saturday-mac-riddles-389/</link>
       <guid isPermaLink="true">https://eclecticlight.co/2026/12/05/saturday-mac-riddles-389/</guid>
@@ -248,14 +280,6 @@
       <pubDate>Sat, 05 Dec 2026 06:11:36 GMT</pubDate>
     </item>
     <item>
-      <title>NVIDIA 621.73.03 Linux Driver Released For Testing Latest Vulkan Capabilities</title>
-      <link>https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Sat, 05 Dec 2026 01:38:50 GMT</pubDate>
-    </item>
-    <item>
       <title>Jensen Huang’s Week Before Congress Went Terribly</title>
       <link>https://x.com/Acyn/status/2128521225047790006</link>
       <guid isPermaLink="true">https://x.com/Acyn/status/2128521225047790006</guid>
@@ -270,14 +294,6 @@
       <category>android</category>
       <source url="https://news.google.com/">MakeUseOf</source>
       <pubDate>Fri, 04 Dec 2026 23:00:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>Wine 12.0-rc1 Released Following Last Minute Changes</title>
-      <link>https://www.phoronix.com/news/Wine-12.0-rc1-Released</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Wine-12.0-rc1-Released</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Fri, 04 Dec 2026 21:43:55 GMT</pubDate>
     </item>
     <item>
       <title>Googlebooks Receive a Hefty OS Update</title>
@@ -390,22 +406,6 @@
       <category>android</category>
       <source url="https://9to5google.com/guides/googlebook/">9to5Google · Googlebook</source>
       <pubDate>Thu, 03 Dec 2026 19:04:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>Googlebook’s December update makes organizing, multitasking, and gaming easier.</title>
-      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeVBiNEtmX3BCYmprcE1INE1fNFZWa04yZmtvUlJRMDVVQ0l6cmlOckJzaEFCU2hleE1WRDhJSF9helg5cmJQUHhXNGQzZ0tFTUR2NWtSNTlPSU5Xc3RiT19kb21GVHBNWlY0UE56V3RlYlpLUGRxZE8tVHpKNUQtS1ljMUh2d002ZC1r?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeVBiNEtmX3BCYmprcE1INE1fNFZWa04yZmtvUlJRMDVVQ0l6cmlOckJzaEFCU2hleE1WRDhJSF9helg5cmJQUHhXNGQzZ0tFTUR2NWtSNTlPSU5Xc3RiT19kb21GVHBNWlY0UE56V3RlYlpLUGRxZE8tVHpKNUQtS1ljMUh2d002ZC1r?oc=5</guid>
-      <category>android</category>
-      <source url="https://news.google.com/">blog.google</source>
-      <pubDate>Thu, 03 Dec 2026 18:34:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Joint Statement on Transition to Post-Quantum Cryptography</title>
-      <link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</guid>
-      <category>macos</category>
-      <source url="https://daringfireball.net/">Daring Fireball</source>
-      <pubDate>Thu, 03 Dec 2026 15:47:14 GMT</pubDate>
     </item>
   </channel>
 </rss>
