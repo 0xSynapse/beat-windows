@@ -5,8 +5,80 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:38:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:43:17 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Faster MD RAID6 Is On The Way For Linux x86_64 Systems</title>
+      <link>https://www.phoronix.com/news/Linux-MD-RAID6-Faster-x86_64</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-MD-RAID6-Faster-x86_64</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Mon, 07 Dec 2026 13:20:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>QEMU Now Allowing AI Contributions, Restricting Scope Of Security Disclosures</title>
+      <link>https://www.phoronix.com/news/QEMU-AI-Changes</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/QEMU-AI-Changes</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Mon, 07 Dec 2026 12:56:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hero or hooligan: Romulus founder of Rome</title>
+      <link>https://eclecticlight.co/2026/12/07/hero-or-hooligan-romulus-founder-of-rome/</link>
+      <guid isPermaLink="true">https://eclecticlight.co/2026/12/07/hero-or-hooligan-romulus-founder-of-rome/</guid>
+      <category>macos</category>
+      <source url="https://eclecticlight.co/">Eclectic Light</source>
+      <pubDate>Mon, 07 Dec 2026 12:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CachyOS Finding Great Success With Profile Guided Optimizations (PGO)</title>
+      <link>https://www.phoronix.com/news/CachyOS-More-PGO-EOY2026</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/CachyOS-More-PGO-EOY2026</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Mon, 07 Dec 2026 11:31:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>Linux 7.5 Ready With The Guest Support For AMD's Enhanced SMT Protection</title>
+      <link>https://www.phoronix.com/news/Linux-7.5-AMD-Guest-ESMT</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-7.5-AMD-Guest-ESMT</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Mon, 07 Dec 2026 11:23:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>Raspberry Pi 5 Finally Sees Suspend To RAM Support</title>
+      <link>https://www.phoronix.com/news/Raspberry-Pi-5-Suspend-To-RAM</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Raspberry-Pi-5-Suspend-To-RAM</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Mon, 07 Dec 2026 10:57:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>Solutions to Saturday Mac riddles 389</title>
+      <link>https://eclecticlight.co/2026/12/07/solutions-to-saturday-mac-riddles-389/</link>
+      <guid isPermaLink="true">https://eclecticlight.co/2026/12/07/solutions-to-saturday-mac-riddles-389/</guid>
+      <category>macos</category>
+      <source url="https://eclecticlight.co/">Eclectic Light</source>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>HFS+ and APFS handle case-insensitivity differently</title>
+      <link>https://eclecticlight.co/2026/12/07/hfs-and-apfs-handle-case-insensitivity-differentlly/</link>
+      <guid isPermaLink="true">https://eclecticlight.co/2026/12/07/hfs-and-apfs-handle-case-insensitivity-differentlly/</guid>
+      <category>macos</category>
+      <source url="https://eclecticlight.co/">Eclectic Light</source>
+      <pubDate>Mon, 07 Dec 2026 07:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>In -current, dbupdate(8) is now invoked weekly</title>
+      <link>https://undeadly.org/cgi?action=article;sid=20261207064011</link>
+      <guid isPermaLink="true">https://undeadly.org/cgi?action=article;sid=20261207064011</guid>
+      <category>bsd</category>
+      <source url="https://undeadly.org/">undeadly</source>
+      <pubDate>Mon, 07 Dec 2026 06:40:11 GMT</pubDate>
+    </item>
     <item>
       <title>NixOS is not just a distro — it's a manifesto</title>
       <link>https://r1w1s1.github.io/articles/nixos-manifesto/</link>
@@ -70,14 +142,6 @@
       <category>linux</category>
       <source url="https://lwn.net/">LWN</source>
       <pubDate>Sun, 06 Dec 2026 15:09:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>OpenSSH gains support for ES384 FIDO keys</title>
-      <link>https://undeadly.org/cgi?action=article;sid=20261206140058</link>
-      <guid isPermaLink="true">https://undeadly.org/cgi?action=article;sid=20261206140058</guid>
-      <category>bsd</category>
-      <source url="https://undeadly.org/">undeadly</source>
-      <pubDate>Sun, 06 Dec 2026 14:00:58 GMT</pubDate>
     </item>
     <item>
       <title>Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s</title>
@@ -192,14 +256,6 @@
       <pubDate>Sat, 05 Dec 2026 18:20:23 GMT</pubDate>
     </item>
     <item>
-      <title>Omarchy 4.6 Released WIth More AI Integration, New Apps &amp; Gaming Optimizations</title>
-      <link>https://www.phoronix.com/news/Omarchy-4.6</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Omarchy-4.6</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Sat, 05 Dec 2026 17:57:21 GMT</pubDate>
-    </item>
-    <item>
       <title>Steam, WebKit and the Road to Mac OS 9</title>
       <link>https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9</link>
       <guid isPermaLink="true">https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9</guid>
@@ -208,44 +264,12 @@
       <pubDate>Sat, 05 Dec 2026 15:55:08 GMT</pubDate>
     </item>
     <item>
-      <title>Wine-Staging 12.0-RC1 Released With Fix For DualSense Controllers</title>
-      <link>https://www.phoronix.com/news/Wine-Staging-12.0-RC1</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Wine-Staging-12.0-RC1</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Sat, 05 Dec 2026 15:45:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>AMD Readies More GFX13/RDNA5 Enablement For Linux 7.5, Other Display Updates</title>
-      <link>https://www.phoronix.com/news/Linux-7.5-Last-AMDGPU</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-7.5-Last-AMDGPU</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Sat, 05 Dec 2026 13:05:21 GMT</pubDate>
-    </item>
-    <item>
       <title>In memoriam Claude Monet, the last French Impressionist 1</title>
       <link>https://eclecticlight.co/2026/12/05/in-memoriam-claude-monet-the-last-french-impressionist-1/</link>
       <guid isPermaLink="true">https://eclecticlight.co/2026/12/05/in-memoriam-claude-monet-the-last-french-impressionist-1/</guid>
       <category>macos</category>
       <source url="https://eclecticlight.co/">Eclectic Light</source>
       <pubDate>Sat, 05 Dec 2026 12:30:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mozilla Releases Updated Llamafile After Three Month Hiatus</title>
-      <link>https://www.phoronix.com/news/Llamafile-0.10.7</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Llamafile-0.10.7</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Sat, 05 Dec 2026 11:29:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>FEX 2612 Brings More JIT Improvements For Running x86_64 Games/Apps On ARM64 Linux</title>
-      <link>https://www.phoronix.com/news/FEX-2612-Released</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/FEX-2612-Released</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Sat, 05 Dec 2026 11:09:11 GMT</pubDate>
     </item>
     <item>
       <title>Saturday Mac riddles 389</title>
@@ -382,30 +406,6 @@
       <category>android</category>
       <source url="https://news.google.com/">Android Authority</source>
       <pubDate>Thu, 03 Dec 2026 20:37:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Google says it just fixed Googlebooks' biggest complaints in its December update</title>
-      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxNdmN2RWxaVXRBOWVkczhRTkZuVlh5eXpfNHR2OTd4M28xeXV3TFFfYk1YTldWSDJpZVk3akRNM0RldXptQTNKendHZ1VDU21Qd0dnN2N4TXNZVEFmdzJibnFBOWJKOXJoSUJhbTAxSENsczBVeFluZlozSFRERUlNNzRjdHZ5QWdiOXotZlZ0bFNXMk9SakI0?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMilwFBVV95cUxNdmN2RWxaVXRBOWVkczhRTkZuVlh5eXpfNHR2OTd4M28xeXV3TFFfYk1YTldWSDJpZVk3akRNM0RldXptQTNKendHZ1VDU21Qd0dnN2N4TXNZVEFmdzJibnFBOWJKOXJoSUJhbTAxSENsczBVeFluZlozSFRERUlNNzRjdHZ5QWdiOXotZlZ0bFNXMk9SakI0?oc=5</guid>
-      <category>android</category>
-      <source url="https://news.google.com/">MakeUseOf</source>
-      <pubDate>Thu, 03 Dec 2026 20:36:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>Google gives Googlebook OS some much-needed attention in big December update</title>
-      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxQR2F0Y3RQajlhMlM3M3dwWGhTMk1LRGxrb2pQcEJDRU5aOUQtTm5PaHczUEJmTm82OVB6ckpQc0EzNUpJcmVkaVI2cUcxMFQyN1l4XzdJRXc2SEhIbi1wMk5ZdGNfNTliSGpWVTlqZi1pWVBWYmwwU2NJbmltTU5ud0tKVEFvRjNITE5OY2wwYzA5ZFg3OFE2cG1EekJkWVRNd21NU29BNjBrTkp3NnNzTWNMLXhDdWRIUUdxRm9B?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMivgFBVV95cUxQR2F0Y3RQajlhMlM3M3dwWGhTMk1LRGxrb2pQcEJDRU5aOUQtTm5PaHczUEJmTm82OVB6ckpQc0EzNUpJcmVkaVI2cUcxMFQyN1l4XzdJRXc2SEhIbi1wMk5ZdGNfNTliSGpWVTlqZi1pWVBWYmwwU2NJbmltTU5ud0tKVEFvRjNITE5OY2wwYzA5ZFg3OFE2cG1EekJkWVRNd21NU29BNjBrTkp3NnNzTWNMLXhDdWRIUUdxRm9B?oc=5</guid>
-      <category>android</category>
-      <source url="https://news.google.com/">Ars Technica</source>
-      <pubDate>Thu, 03 Dec 2026 20:01:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>Googlebook December update rolling out 48 new features &amp; fixes: Better fingerprint unlock</title>
-      <link>https://9to5google.com/2026/12/03/googlebook-december-update/</link>
-      <guid isPermaLink="true">https://9to5google.com/2026/12/03/googlebook-december-update/</guid>
-      <category>android</category>
-      <source url="https://9to5google.com/guides/googlebook/">9to5Google · Googlebook</source>
-      <pubDate>Thu, 03 Dec 2026 19:04:46 GMT</pubDate>
     </item>
   </channel>
 </rss>

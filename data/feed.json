@@ -1,6 +1,78 @@
 {
-  "generated": "2026-12-07T02:38:07.240Z",
+  "generated": "2026-12-07T13:43:17.000Z",
   "items": [
+    {
+      "title": "Faster MD RAID6 Is On The Way For Linux x86_64 Systems",
+      "url": "https://www.phoronix.com/news/Linux-MD-RAID6-Faster-x86_64",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-07T13:20:00.000Z"
+    },
+    {
+      "title": "QEMU Now Allowing AI Contributions, Restricting Scope Of Security Disclosures",
+      "url": "https://www.phoronix.com/news/QEMU-AI-Changes",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-07T12:56:49.000Z"
+    },
+    {
+      "title": "Hero or hooligan: Romulus founder of Rome",
+      "url": "https://eclecticlight.co/2026/12/07/hero-or-hooligan-romulus-founder-of-rome/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-07T12:30:00.000Z"
+    },
+    {
+      "title": "CachyOS Finding Great Success With Profile Guided Optimizations (PGO)",
+      "url": "https://www.phoronix.com/news/CachyOS-More-PGO-EOY2026",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-07T11:31:14.000Z"
+    },
+    {
+      "title": "Linux 7.5 Ready With The Guest Support For AMD's Enhanced SMT Protection",
+      "url": "https://www.phoronix.com/news/Linux-7.5-AMD-Guest-ESMT",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-07T11:23:23.000Z"
+    },
+    {
+      "title": "Raspberry Pi 5 Finally Sees Suspend To RAM Support",
+      "url": "https://www.phoronix.com/news/Raspberry-Pi-5-Suspend-To-RAM",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-07T10:57:35.000Z"
+    },
+    {
+      "title": "Solutions to Saturday Mac riddles 389",
+      "url": "https://eclecticlight.co/2026/12/07/solutions-to-saturday-mac-riddles-389/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-07T09:00:00.000Z"
+    },
+    {
+      "title": "HFS+ and APFS handle case-insensitivity differently",
+      "url": "https://eclecticlight.co/2026/12/07/hfs-and-apfs-handle-case-insensitivity-differentlly/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-07T07:30:00.000Z"
+    },
+    {
+      "title": "In -current, dbupdate(8) is now invoked weekly",
+      "url": "https://undeadly.org/cgi?action=article;sid=20261207064011",
+      "source": "undeadly",
+      "tag": "bsd",
+      "site": "https://undeadly.org/",
+      "date": "2026-12-07T06:40:11.000Z"
+    },
     {
       "title": "NixOS is not just a distro — it's a manifesto",
       "url": "https://r1w1s1.github.io/articles/nixos-manifesto/",
@@ -64,14 +136,6 @@
       "tag": "linux",
       "site": "https://lwn.net/",
       "date": "2026-12-06T15:09:49.000Z"
-    },
-    {
-      "title": "OpenSSH gains support for ES384 FIDO keys",
-      "url": "https://undeadly.org/cgi?action=article;sid=20261206140058",
-      "source": "undeadly",
-      "tag": "bsd",
-      "site": "https://undeadly.org/",
-      "date": "2026-12-06T14:00:58.000Z"
     },
     {
       "title": "Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s",
@@ -186,14 +250,6 @@
       "date": "2026-12-05T18:20:23.000Z"
     },
     {
-      "title": "Omarchy 4.6 Released WIth More AI Integration, New Apps & Gaming Optimizations",
-      "url": "https://www.phoronix.com/news/Omarchy-4.6",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-05T17:57:21.000Z"
-    },
-    {
       "title": "Steam, WebKit and the Road to Mac OS 9",
       "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9",
       "source": "Lobsters · mac",
@@ -202,44 +258,12 @@
       "date": "2026-12-05T15:55:08.000Z"
     },
     {
-      "title": "Wine-Staging 12.0-RC1 Released With Fix For DualSense Controllers",
-      "url": "https://www.phoronix.com/news/Wine-Staging-12.0-RC1",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-05T15:45:21.000Z"
-    },
-    {
-      "title": "AMD Readies More GFX13/RDNA5 Enablement For Linux 7.5, Other Display Updates",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Last-AMDGPU",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-05T13:05:21.000Z"
-    },
-    {
       "title": "In memoriam Claude Monet, the last French Impressionist 1",
       "url": "https://eclecticlight.co/2026/12/05/in-memoriam-claude-monet-the-last-french-impressionist-1/",
       "source": "Eclectic Light",
       "tag": "macos",
       "site": "https://eclecticlight.co/",
       "date": "2026-12-05T12:30:00.000Z"
-    },
-    {
-      "title": "Mozilla Releases Updated Llamafile After Three Month Hiatus",
-      "url": "https://www.phoronix.com/news/Llamafile-0.10.7",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-05T11:29:42.000Z"
-    },
-    {
-      "title": "FEX 2612 Brings More JIT Improvements For Running x86_64 Games/Apps On ARM64 Linux",
-      "url": "https://www.phoronix.com/news/FEX-2612-Released",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-05T11:09:11.000Z"
     },
     {
       "title": "Saturday Mac riddles 389",
@@ -472,30 +496,6 @@
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-12-02T23:05:41.000Z"
-    },
-    {
-      "title": "Christopher Nolan on Michael Caine",
-      "url": "https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-02T16:36:06.000Z"
-    },
-    {
-      "title": "Painting a good story: All the rage",
-      "url": "https://eclecticlight.co/2026/12/02/painting-a-good-story-all-the-rage/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-02T12:30:00.000Z"
-    },
-    {
-      "title": "A primer on bundles, packages and frameworks",
-      "url": "https://eclecticlight.co/2026/12/02/a-primer-on-bundles-packages-and-frameworks/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-02T07:30:00.000Z"
     },
     {
       "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
