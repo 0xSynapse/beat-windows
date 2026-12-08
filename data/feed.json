@@ -1,6 +1,134 @@
 {
-  "generated": "2026-12-08T03:36:28.556Z",
+  "generated": "2026-12-08T15:37:34.293Z",
   "items": [
+    {
+      "title": "Chrome for Android is finally getting proper multi-profile support on Googlebook",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTExcjlYdG16bFF6WC1iaXlzVWtWRmFaWnJPWjM3cmdJUzJBaWJ5aE9HNWozb2kxa0dMaE9WZWlhN1lzRFlYdGpXSF80YURYc3NXWmlXMVcwcWtzS2F2ODZmWXpmME53NUZtalMtVVBpNjZzZlI5bzJmV210M0pHdTdrcWViUlhXWXFlV2xTaDNDZlQ3M29XdVEydXJDaVdqRTI5dW5nS3kycU0?oc=5",
+      "source": "Chrome Unboxed",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-08T15:07:27.000Z"
+    },
+    {
+      "title": "[$] Debian APT may obsolete some repository configurations in 2027",
+      "url": "https://lwn.net/Articles/1108845/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-08T15:00:11.000Z"
+    },
+    {
+      "title": "Bluefin \"Dakotaraptor\" beta release",
+      "url": "https://lwn.net/Articles/1112290/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-08T14:59:35.000Z"
+    },
+    {
+      "title": "Security updates for Tuesday",
+      "url": "https://lwn.net/Articles/1112286/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-08T14:28:19.000Z"
+    },
+    {
+      "title": "LLVM Seeing New AMD Zen 4 Scheduling Model Fixes/Enhancements",
+      "url": "https://www.phoronix.com/news/LLVM-2026-Znver4-Sched-Fixes",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-08T14:24:48.000Z"
+    },
+    {
+      "title": "DXVK 3.2.1 Released To Workaround NVIDIA Driver Issue On Blackwell",
+      "url": "https://www.phoronix.com/news/DXVK-3.2.1",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-08T13:48:17.000Z"
+    },
+    {
+      "title": "Portraits of trees: Valenciennes and Michallon",
+      "url": "https://eclecticlight.co/2026/12/08/portraits-of-trees-valenciennes-and-michallon/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-08T12:30:00.000Z"
+    },
+    {
+      "title": "WPA3 support now enabled in -current",
+      "url": "https://undeadly.org/cgi?action=article;sid=20261208120403",
+      "source": "undeadly",
+      "tag": "bsd",
+      "site": "https://undeadly.org/",
+      "date": "2026-12-08T12:04:03.000Z"
+    },
+    {
+      "title": "Acer Googlebook 14 launched with 120Hz touchscreen OLED display and Googlebook OS in India",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSUtGTDhwRjkxSGlScktFaWUwT1otbUNQeWNwakFSOG1rSzJMYmNYQlhrVWgtWGJldUhKOEJFZi0yaGEtejJCTUk5NkpNbXN3TFJLNExNb1hOSFRrdkloNzBIYnYxLWZfd1N2QmFYTTVVLXVrWHdrX3poVHpaR2ZOcmVwdGFmd05zVkZoaHVB0gGTAUFVX3lxTE54V2dIVWRuTDhZUWw2TnJLSzhfRTh5ZndCRzlRVzNRSUpQNHd0Ql84bFZCTlNBUGtpSjdsczJnb2JiM1FiSDJ6SmFwRVl6WGM0aktqbnpsdEtldk9zaF9YNnZORlpqVFo2YTRITXJhb2lUUVZrRTFDUXBVcU1QU081el96M1lINUdPczl2V0xpbzN4OA?oc=5",
+      "source": "91Mobiles",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-08T11:39:55.000Z"
+    },
+    {
+      "title": "Linux Kernel Security Fixes Are Up 500% For The Year",
+      "url": "https://www.phoronix.com/news/Linux-500p-Security-Fixes",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-08T11:24:45.000Z"
+    },
+    {
+      "title": "HFS/HFS+ On Linux Being Fixed To Handle Timestamps After Year 2040",
+      "url": "https://www.phoronix.com/news/HFS-File-Systems-Year-2040",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-08T11:09:26.000Z"
+    },
+    {
+      "title": "Firefox 162 Released As A Useful Update For GNOME Users",
+      "url": "https://www.phoronix.com/news/Firefox-162-Released",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-08T10:52:55.000Z"
+    },
+    {
+      "title": "OpenShot 4.3 Video Editor Brings Full Vulkan Video Pipeline",
+      "url": "https://www.phoronix.com/news/OpenShot-4.3",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-08T10:41:07.000Z"
+    },
+    {
+      "title": "Playing Whack-a-Mole with Syslinux",
+      "url": "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/",
+      "source": "Lobsters · linux",
+      "tag": "linux",
+      "site": "https://lobste.rs/t/linux",
+      "date": "2026-12-08T08:17:16.000Z"
+    },
+    {
+      "title": "Check normalisation and case folding with Apfelstrudel 2",
+      "url": "https://eclecticlight.co/2026/12/08/check-normalisation-and-case-folding-with-apfelstrudel-2/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-08T07:30:00.000Z"
+    },
+    {
+      "title": "FreeBSD 16.0 Prepares For A Packaged Base System With pkgbase",
+      "url": "https://www.phoronix.com/news/FreeBSD-16-pkgbase",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-08T05:00:00.000Z"
+    },
     {
       "title": "AMD's FastFlowLM NPU Backend For Ryzen AI Now \"Fully Open-Source\"",
       "url": "https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source",
@@ -122,68 +250,12 @@
       "date": "2026-12-07T14:40:53.000Z"
     },
     {
-      "title": "Security updates for Monday",
-      "url": "https://lwn.net/Articles/1112004/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-07T14:27:24.000Z"
-    },
-    {
-      "title": "LLVM Changes Arrow Lake & Panther Lake To Using Lunar Lake Scheduling Model",
-      "url": "https://www.phoronix.com/news/LLVM-Model-Arrow-Panther-Lake",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-07T14:00:44.000Z"
-    },
-    {
-      "title": "Faster MD RAID6 Is On The Way For Linux x86_64 Systems",
-      "url": "https://www.phoronix.com/news/Linux-MD-RAID6-Faster-x86_64",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-07T13:20:00.000Z"
-    },
-    {
-      "title": "QEMU Now Allowing AI Contributions, Restricting Scope Of Security Disclosures",
-      "url": "https://www.phoronix.com/news/QEMU-AI-Changes",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-07T12:56:49.000Z"
-    },
-    {
       "title": "Hero or hooligan: Romulus founder of Rome",
       "url": "https://eclecticlight.co/2026/12/07/hero-or-hooligan-romulus-founder-of-rome/",
       "source": "Eclectic Light",
       "tag": "macos",
       "site": "https://eclecticlight.co/",
       "date": "2026-12-07T12:30:00.000Z"
-    },
-    {
-      "title": "CachyOS Finding Great Success With Profile Guided Optimizations (PGO)",
-      "url": "https://www.phoronix.com/news/CachyOS-More-PGO-EOY2026",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-07T11:31:14.000Z"
-    },
-    {
-      "title": "Linux 7.5 Ready With The Guest Support For AMD's Enhanced SMT Protection",
-      "url": "https://www.phoronix.com/news/Linux-7.5-AMD-Guest-ESMT",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-07T11:23:23.000Z"
-    },
-    {
-      "title": "Raspberry Pi 5 Finally Sees Suspend To RAM Support",
-      "url": "https://www.phoronix.com/news/Raspberry-Pi-5-Suspend-To-RAM",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-07T10:57:35.000Z"
     },
     {
       "title": "Solutions to Saturday Mac riddles 389",
@@ -202,38 +274,6 @@
       "date": "2026-12-07T07:30:00.000Z"
     },
     {
-      "title": "In -current, dbupdate(8) is now invoked weekly",
-      "url": "https://undeadly.org/cgi?action=article;sid=20261207064011",
-      "source": "undeadly",
-      "tag": "bsd",
-      "site": "https://undeadly.org/",
-      "date": "2026-12-07T06:40:11.000Z"
-    },
-    {
-      "title": "NixOS is not just a distro — it's a manifesto",
-      "url": "https://r1w1s1.github.io/articles/nixos-manifesto/",
-      "source": "Lobsters · linux",
-      "tag": "linux",
-      "site": "https://lobste.rs/t/linux",
-      "date": "2026-12-07T01:26:01.000Z"
-    },
-    {
-      "title": "Kernel prepatch 7.4-rc6",
-      "url": "https://lwn.net/Articles/1111669/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-07T00:22:57.000Z"
-    },
-    {
-      "title": "Linux 7.4-rc6 Released With Plenty More AI Bug Fixes",
-      "url": "https://www.phoronix.com/news/Linux-7.4-rc6",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-06T23:19:44.000Z"
-    },
-    {
       "title": "WorkOS: Internal Apps, Protected From Day One",
       "url": "http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
       "source": "Daring Fireball",
@@ -248,14 +288,6 @@
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-12-06T21:17:20.000Z"
-    },
-    {
-      "title": "Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature",
-      "url": "https://www.phoronix.com/news/USB4STREAM-Coupling",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-06T20:32:27.000Z"
     },
     {
       "title": "In memoriam Claude Monet, the last French Impressionist 2",
@@ -402,22 +434,6 @@
       "date": "2026-12-04T15:19:21.000Z"
     },
     {
-      "title": "Thomas Seddon’s brief travels",
-      "url": "https://eclecticlight.co/2026/12/04/thomas-seddons-brief-travels/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-04T12:30:00.000Z"
-    },
-    {
-      "title": "iCloud Drive, File Provider and FPCK",
-      "url": "https://eclecticlight.co/2026/12/04/icloud-drive-file-provider-and-fpck/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-04T07:30:00.000Z"
-    },
-    {
       "title": "Asus Googlebook 14 Review: Light, premium, and pricey",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTOHZqYjVxUkd5UVFSSXMwbGhXR05BNTV3bnZoZDUzaTNfVkh2SFR6SWl2eURHd2JUbDhkRkdSMUhZNDFBVzlzTEdjYnctQTNpazFkeHZCVXBiQkhZeE50LTAyNF9fQm5DeDRUeElB?oc=5",
       "source": "CyberShack",
@@ -480,22 +496,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-03T18:34:07.000Z"
-    },
-    {
-      "title": "CapivaOS brings a Googlebook-style Android desktop to PCs you already own",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXdIeWw4eHhHbVFMTThUdm00d2VMRHFYQTkyblhxd2xocWZSd3hhTGlFa2x2S29wSUg2UGNCeTVhNzhsdG1KRW5sdUl5bFBOOTliSUhnd1ZEQ0hJdlMzcUNOeG9pdHVUM0FFNDZSd3paSkg0UC1nZFBMdWVmOWwwcWZINXE1QmZHempOVmZUNmJTQlZ1Sm13aXI1ZHI4dw?oc=5",
-      "source": "Yahoo Tech",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-12-03T11:22:37.000Z"
-    },
-    {
-      "title": "Googlebook December 2026 Update Rolls Out, Improving Virtual Desktops",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONGY4WFp2clVUanRnVjJFX0lPalJDaC00dXJ0UEdnMmJwZWxIWVN3a010UkppdGJPenkzSWxUaEQwU0pJQkt3MkNWMXpteVlGR0g4U1ZjR3U3R0tLZjctTkcwN1J1ZUp0b0o0WEg4LVBQRmxodi1FVmF2d21tdkFFd0ZTYV8ydDZ6Q2c?oc=5",
-      "source": "gbookhub.io",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-12-03T05:53:50.000Z"
     },
     {
       "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
