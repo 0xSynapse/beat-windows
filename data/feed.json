@@ -1,6 +1,142 @@
 {
-  "generated": "2026-12-07T13:43:17.000Z",
+  "generated": "2026-12-08T03:36:28.556Z",
   "items": [
+    {
+      "title": "AMD's FastFlowLM NPU Backend For Ryzen AI Now \"Fully Open-Source\"",
+      "url": "https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-08T01:30:05.000Z"
+    },
+    {
+      "title": "Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change",
+      "url": "https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-08T00:29:27.000Z"
+    },
+    {
+      "title": "Chrome for Android Multi-Profile Now in Canary 161, Working on Googlebook",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVhUXzk0Q1JQOHZWQlhmblNLT1pFR05lM0poVjNtcHo1ZDk3aVQ1Q0tQWGdlTnJSS3hQbG9KTW44T3pMT2dCUUctckVadlNvRkpGUEdtSFJ1N19WbG5tRFRfTjdMZFZWR2ZhcTd2bzdKU0VXQTB5NjdoVEZDSjF0TjZhdU5sMEFVSzY0?oc=5",
+      "source": "gbookhub.io",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-07T23:36:33.000Z"
+    },
+    {
+      "title": "[Sponsor] Copilot Money",
+      "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-07T22:04:07.000Z"
+    },
+    {
+      "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+      "url": "https://agus.red/writeups/tcp-port-hijack/",
+      "source": "Lobsters · linux",
+      "tag": "linux",
+      "site": "https://lobste.rs/t/linux",
+      "date": "2026-12-07T22:03:33.000Z"
+    },
+    {
+      "title": "Linux Patches Posted Today For Dozens Of Critical & High Rated Kernel Bugs",
+      "url": "https://www.phoronix.com/news/Dozens-Critical-Linux-Patches",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-07T22:00:10.000Z"
+    },
+    {
+      "title": "LLVM Begins Merging Intel's GPU Portable ISA - PISA Is Their Answer To NVIDIA's PTX",
+      "url": "https://www.phoronix.com/news/LLVM-Begins-Landing-Intel-PISA",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-07T21:35:04.000Z"
+    },
+    {
+      "title": "Kwi 0.2 Released As KDE's New & Very Promising Terminal Emulator",
+      "url": "https://www.phoronix.com/news/Kwi-0.2-Released",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-07T21:09:21.000Z"
+    },
+    {
+      "title": "‘Down the Drain’",
+      "url": "https://leancrew.com/all-this/2026/12/down-the-drain/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-07T19:50:06.000Z"
+    },
+    {
+      "title": "The New York Times Acquires Letterboxd for $330 Million",
+      "url": "https://www.nytco.com/press/letterboxd/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-07T19:21:19.000Z"
+    },
+    {
+      "title": "Tesla and SpaceX End Merger Talks, for Now",
+      "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-07T19:00:27.000Z"
+    },
+    {
+      "title": "BIG TCP Packets Coming To IP Tunnels In Linux 7.5 For Higher Throughput",
+      "url": "https://www.phoronix.com/news/IP-Tunnels-BIG-TCP-Packets",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-07T18:52:00.000Z"
+    },
+    {
+      "title": "[$] A native API for Linux configuration: varlink + systemd",
+      "url": "https://lwn.net/Articles/1107815/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-07T17:36:05.000Z"
+    },
+    {
+      "title": "Linus Torvalds Uncovers One-Line Ath10k Linux Driver Fix After Years Of Unreliable WiFi",
+      "url": "https://www.phoronix.com/news/Ath10k-One-Line-Torvalds-Fix",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-07T16:27:25.000Z"
+    },
+    {
+      "title": "AMD AOCC 6.0 Compiler Performance On Ryzen AI Max vs. GCC & Clang",
+      "url": "https://www.phoronix.com/review/amd-aocc-6-halo",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-07T14:40:53.000Z"
+    },
+    {
+      "title": "Security updates for Monday",
+      "url": "https://lwn.net/Articles/1112004/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-07T14:27:24.000Z"
+    },
+    {
+      "title": "LLVM Changes Arrow Lake & Panther Lake To Using Lunar Lake Scheduling Model",
+      "url": "https://www.phoronix.com/news/LLVM-Model-Arrow-Panther-Lake",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-07T14:00:44.000Z"
+    },
     {
       "title": "Faster MD RAID6 Is On The Way For Linux x86_64 Systems",
       "url": "https://www.phoronix.com/news/Linux-MD-RAID6-Faster-x86_64",
@@ -122,30 +258,6 @@
       "date": "2026-12-06T20:32:27.000Z"
     },
     {
-      "title": "First Linux Patch Appears For Intel Wildcat Lake R",
-      "url": "https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-06T16:15:16.000Z"
-    },
-    {
-      "title": "Five more stable kernel updates",
-      "url": "https://lwn.net/Articles/1111654/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-06T15:09:49.000Z"
-    },
-    {
-      "title": "Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Zlib-Update",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-06T12:37:16.000Z"
-    },
-    {
       "title": "In memoriam Claude Monet, the last French Impressionist 2",
       "url": "https://eclecticlight.co/2026/12/06/in-memoriam-claude-monet-the-last-french-impressionist-2/",
       "source": "Eclectic Light",
@@ -162,38 +274,6 @@
       "date": "2026-12-06T12:09:40.000Z"
     },
     {
-      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
-      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
-      "source": "Lobsters · linux",
-      "tag": "linux",
-      "site": "https://lobste.rs/t/linux",
-      "date": "2026-12-06T11:46:49.000Z"
-    },
-    {
-      "title": "Android NDK Finally Supporting ARM64 Linux Hosts",
-      "url": "https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-06T11:44:41.000Z"
-    },
-    {
-      "title": "Linux 7.4-rc6 Bringing Workaround For Micron 2100 and UMIS AM6B0 SSDs",
-      "url": "https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-06T11:28:10.000Z"
-    },
-    {
-      "title": "GNOME-Focused Moose Local AI App Reaches v1.0",
-      "url": "https://www.phoronix.com/news/GNOME-Moose-1.0",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-06T11:05:53.000Z"
-    },
-    {
       "title": "Last Week on My Mac: Help help!",
       "url": "https://eclecticlight.co/2026/12/06/last-week-on-my-mac-help-help/",
       "source": "Eclectic Light",
@@ -208,38 +288,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-06T03:42:11.000Z"
-    },
-    {
-      "title": "FreeBSD 15.2 Release Delayed Due To AI-Driven Security Advisories & Other Fixes",
-      "url": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-06T01:52:49.000Z"
-    },
-    {
-      "title": "D7VK 2.5 Adds Glide Compatibility Mode To Fake A \"3dfx Voodoo 4 4500\" For Old Games",
-      "url": "https://www.phoronix.com/news/D7VK-2.5-Released",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-06T01:36:18.000Z"
-    },
-    {
-      "title": "Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver",
-      "url": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-05T20:36:28.000Z"
-    },
-    {
-      "title": "Opinion: Why So Many Open-Source Projects Burn Out",
-      "url": "https://www.phoronix.com/news/Open-Source-Burn-Out",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-05T19:10:00.000Z"
     },
     {
       "title": "OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement",
@@ -434,22 +482,6 @@
       "date": "2026-12-03T18:34:07.000Z"
     },
     {
-      "title": "Joint Statement on Transition to Post-Quantum Cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-03T15:47:14.000Z"
-    },
-    {
-      "title": "Painting with impaired vision: Edvard Munch",
-      "url": "https://eclecticlight.co/2026/12/03/painting-with-impaired-vision-edvard-munch/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-03T12:30:00.000Z"
-    },
-    {
       "title": "CapivaOS brings a Googlebook-style Android desktop to PCs you already own",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXdIeWw4eHhHbVFMTThUdm00d2VMRHFYQTkyblhxd2xocWZSd3hhTGlFa2x2S29wSUg2UGNCeTVhNzhsdG1KRW5sdUl5bFBOOTliSUhnd1ZEQ0hJdlMzcUNOeG9pdHVUM0FFNDZSd3paSkg0UC1nZFBMdWVmOWwwcWZINXE1QmZHempOVmZUNmJTQlZ1Sm13aXI1ZHI4dw?oc=5",
       "source": "Yahoo Tech",
@@ -458,44 +490,12 @@
       "date": "2026-12-03T11:22:37.000Z"
     },
     {
-      "title": "Check, repair and maintain your startup disk",
-      "url": "https://eclecticlight.co/2026/12/03/check-repair-and-maintain-your-startup-disk/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-03T07:30:00.000Z"
-    },
-    {
       "title": "Googlebook December 2026 Update Rolls Out, Improving Virtual Desktops",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONGY4WFp2clVUanRnVjJFX0lPalJDaC00dXJ0UEdnMmJwZWxIWVN3a010UkppdGJPenkzSWxUaEQwU0pJQkt3MkNWMXpteVlGR0g4U1ZjR3U3R0tLZjctTkcwN1J1ZUp0b0o0WEg4LVBQRmxodi1FVmF2d21tdkFFd0ZTYV8ydDZ6Q2c?oc=5",
       "source": "gbookhub.io",
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-03T05:53:50.000Z"
-    },
-    {
-      "title": "Acer Googlebook 14 (2026): 79/100 media score",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ocE83TXIxRl9CMzZrTHlxZEVZSEd4R2stWUFPUnduM3Y1ZUdkd0JQdm4wNExtOGVxcjRzNmREdElIQU9DTFF5b1BpTV83N0hSdkdrTUhtaVFNUkltT1ROdUtVRnZhSjZ3RHdtWQ?oc=5",
-      "source": "theshortcut.com",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-12-03T04:45:51.000Z"
-    },
-    {
-      "title": "Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers",
-      "url": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-03T00:31:16.000Z"
-    },
-    {
-      "title": "Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee",
-      "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-02T23:05:41.000Z"
     },
     {
       "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
