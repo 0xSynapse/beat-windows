@@ -1,6 +1,86 @@
 {
-  "generated": "2026-12-08T15:37:34.293Z",
+  "generated": "2026-12-09T01:54:46.172Z",
   "items": [
+    {
+      "title": "AMD Linux Graphics Driver Prepares An Easy Answer For \"Is This An APU?\"",
+      "url": "https://www.phoronix.com/news/AMDGPU-Linux-sysfs-APU",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-09T01:52:00.000Z"
+    },
+    {
+      "title": "Space Grade Linux Foundation Launched By The Linux Foundation",
+      "url": "https://www.phoronix.com/news/Space-Grade-Linux-Foundation",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-09T01:20:32.000Z"
+    },
+    {
+      "title": "Linus Torvalds Introduces New Linux Helpers To Avoid Control Speculation Issues",
+      "url": "https://www.phoronix.com/news/Linux-ternary-nospec",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-08T23:25:20.000Z"
+    },
+    {
+      "title": "More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’",
+      "url": "https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-08T22:48:49.000Z"
+    },
+    {
+      "title": "Solaris 11.4 SRU 97 Released - Working On Post-Quantum Cryptography, Adds Ripgrep",
+      "url": "https://www.phoronix.com/news/Oracle-Solaris-11.4-SRU-97",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-08T21:13:42.000Z"
+    },
+    {
+      "title": "Firefox 162.0 released",
+      "url": "https://lwn.net/Articles/1112323/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-08T19:13:12.000Z"
+    },
+    {
+      "title": "★ MacOS 27.3’s Live Activity Indicator for ‘System & App Protection Override’",
+      "url": "https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-08T19:02:12.000Z"
+    },
+    {
+      "title": "AMD Releases MLIR-AIE 1.5 To Prepare For Next-Gen NPUs",
+      "url": "https://www.phoronix.com/news/AMD-MLIR-AIE-1.5",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-08T19:00:00.000Z"
+    },
+    {
+      "title": "TrueNAS 27 Released For Linux 6.18 LTS + OpenZFS 2.4 Powered Network Storage Solution",
+      "url": "https://www.phoronix.com/news/TrueNAS-27-Released",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-08T18:43:55.000Z"
+    },
+    {
+      "title": "Ubuntu 26.10 vs. Windows 11 On HP ZBook Ultra G1a Shows Dominant Strix Halo Performance For Linux",
+      "url": "https://www.phoronix.com/review/windows-linux-zbook-g1a-2026",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-08T16:27:00.000Z"
+    },
     {
       "title": "Chrome for Android is finally getting proper multi-profile support on Googlebook",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTExcjlYdG16bFF6WC1iaXlzVWtWRmFaWnJPWjM3cmdJUzJBaWJ5aE9HNWozb2kxa0dMaE9WZWlhN1lzRFlYdGpXSF80YURYc3NXWmlXMVcwcWtzS2F2ODZmWXpmME53NUZtalMtVVBpNjZzZlI5bzJmV210M0pHdTdrcWViUlhXWXFlV2xTaDNDZlQ3M29XdVEydXJDaVdqRTI5dW5nS3kycU0?oc=5",
@@ -162,38 +242,6 @@
       "date": "2026-12-07T22:04:07.000Z"
     },
     {
-      "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
-      "url": "https://agus.red/writeups/tcp-port-hijack/",
-      "source": "Lobsters · linux",
-      "tag": "linux",
-      "site": "https://lobste.rs/t/linux",
-      "date": "2026-12-07T22:03:33.000Z"
-    },
-    {
-      "title": "Linux Patches Posted Today For Dozens Of Critical & High Rated Kernel Bugs",
-      "url": "https://www.phoronix.com/news/Dozens-Critical-Linux-Patches",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-07T22:00:10.000Z"
-    },
-    {
-      "title": "LLVM Begins Merging Intel's GPU Portable ISA - PISA Is Their Answer To NVIDIA's PTX",
-      "url": "https://www.phoronix.com/news/LLVM-Begins-Landing-Intel-PISA",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-07T21:35:04.000Z"
-    },
-    {
-      "title": "Kwi 0.2 Released As KDE's New & Very Promising Terminal Emulator",
-      "url": "https://www.phoronix.com/news/Kwi-0.2-Released",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-07T21:09:21.000Z"
-    },
-    {
       "title": "‘Down the Drain’",
       "url": "https://leancrew.com/all-this/2026/12/down-the-drain/",
       "source": "Daring Fireball",
@@ -216,38 +264,6 @@
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-12-07T19:00:27.000Z"
-    },
-    {
-      "title": "BIG TCP Packets Coming To IP Tunnels In Linux 7.5 For Higher Throughput",
-      "url": "https://www.phoronix.com/news/IP-Tunnels-BIG-TCP-Packets",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-07T18:52:00.000Z"
-    },
-    {
-      "title": "[$] A native API for Linux configuration: varlink + systemd",
-      "url": "https://lwn.net/Articles/1107815/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-07T17:36:05.000Z"
-    },
-    {
-      "title": "Linus Torvalds Uncovers One-Line Ath10k Linux Driver Fix After Years Of Unreliable WiFi",
-      "url": "https://www.phoronix.com/news/Ath10k-One-Line-Torvalds-Fix",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-07T16:27:25.000Z"
-    },
-    {
-      "title": "AMD AOCC 6.0 Compiler Performance On Ryzen AI Max vs. GCC & Clang",
-      "url": "https://www.phoronix.com/review/amd-aocc-6-halo",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-07T14:40:53.000Z"
     },
     {
       "title": "Hero or hooligan: Romulus founder of Rome",
@@ -354,14 +370,6 @@
       "date": "2026-12-05T09:00:00.000Z"
     },
     {
-      "title": "This week’s apocalypse: Encryption",
-      "url": "https://eclecticlight.co/2026/12/05/this-weeks-apocalypse-encryption/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-05T08:00:00.000Z"
-    },
-    {
       "title": "Acer Launches Googlebook 14 with 3K OLED Display",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSUlqelgxQ0VqaXh4RFVYa3RXSzQyYWpPdDlPejZudWZoMFBzaGZnaVY1OHZWdHNTVkdMN1N2U2pPNHFYTllBYlBBWE1fTzdCWDlZaWRXdklISDhRWTVBby1KRFJDZlRaanRwcEFPcmFhbGc2M1pvbmJuaTFJaHl1emNZVVNlRklLc3c?oc=5",
       "source": "Machine Maker",
@@ -376,14 +384,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-05T06:11:36.000Z"
-    },
-    {
-      "title": "Jensen Huang’s Week Before Congress Went Terribly",
-      "url": "https://x.com/Acyn/status/2128521225047790006",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-05T00:45:56.000Z"
     },
     {
       "title": "The Dell XPS Googlebook is an incredible compact laptop saddled with the worst desktop OS",
@@ -544,14 +544,6 @@
       "tag": "bsd",
       "site": "https://lobste.rs/t/freebsd",
       "date": "2026-11-12T20:45:02.000Z"
-    },
-    {
-      "title": "Unattended reboots with encrypted disks",
-      "url": "https://jmmv.dev/2026/11/zkeys-intro.html",
-      "source": "Lobsters · freebsd",
-      "tag": "bsd",
-      "site": "https://lobste.rs/t/freebsd",
-      "date": "2026-11-08T16:58:03.000Z"
     }
   ]
 }
