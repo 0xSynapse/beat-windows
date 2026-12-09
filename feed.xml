@@ -5,8 +5,104 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:54:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:00:20 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[$] More debate around the hierarchical bandwidth server</title>
+      <link>https://lwn.net/Articles/1110599/</link>
+      <guid isPermaLink="true">https://lwn.net/Articles/1110599/</guid>
+      <category>linux</category>
+      <source url="https://lwn.net/">LWN</source>
+      <pubDate>Wed, 09 Dec 2026 14:53:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>Open-IOV Enabling NVIDIA vGPU Support With Unmodified NVIDIA Linux Driver Stack</title>
+      <link>https://www.phoronix.com/news/Open-IOV-1.0-Pre-Release</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Open-IOV-1.0-Pre-Release</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Wed, 09 Dec 2026 14:37:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>Security updates for Wednesday</title>
+      <link>https://lwn.net/Articles/1112672/</link>
+      <guid isPermaLink="true">https://lwn.net/Articles/1112672/</guid>
+      <category>linux</category>
+      <source url="https://lwn.net/">LWN</source>
+      <pubDate>Wed, 09 Dec 2026 14:31:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hardware State Read-Out in Kernel Mode-Setting (KMS)</title>
+      <link>https://www.mripard.dev/2026/12/09/drm-state-readout.html</link>
+      <guid isPermaLink="true">https://www.mripard.dev/2026/12/09/drm-state-readout.html</guid>
+      <category>linux</category>
+      <source url="https://lobste.rs/t/linux">Lobsters · linux</source>
+      <pubDate>Wed, 09 Dec 2026 14:28:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>Linux 7.5 To Add Option For Easily Selecting Between Nouveau &amp; Nova For NVIDIA GPUs</title>
+      <link>https://www.phoronix.com/news/Linux-7.5-Nova-Rust-DRM</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-7.5-Nova-Rust-DRM</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Wed, 09 Dec 2026 13:20:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>Painting a good story: Peak and decline</title>
+      <link>https://eclecticlight.co/2026/12/09/painting-a-good-story-peak-and-decline/</link>
+      <guid isPermaLink="true">https://eclecticlight.co/2026/12/09/painting-a-good-story-peak-and-decline/</guid>
+      <category>macos</category>
+      <source url="https://eclecticlight.co/">Eclectic Light</source>
+      <pubDate>Wed, 09 Dec 2026 12:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>RAID5/RAID6 Software RAID Can See Better Performance With Linux 7.5</title>
+      <link>https://www.phoronix.com/news/Linux-7.5-RAID5-Improvement</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-7.5-RAID5-Improvement</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Wed, 09 Dec 2026 11:28:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>LVFS Serving More Than Three Million Linux Firmware Updates Per Month</title>
+      <link>https://www.phoronix.com/news/LVFS-EOY2026</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/LVFS-EOY2026</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Wed, 09 Dec 2026 11:12:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>Adreno 829 &amp; Adreno 753 Graphics To Be Supported By Linux 7.5</title>
+      <link>https://www.phoronix.com/news/Linux-7.5-MSM</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-7.5-MSM</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Wed, 09 Dec 2026 10:59:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>Googlebook Labs: Google May Be Preparing Apps Lab for More Desktop Apps</title>
+      <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkQyd0huUS1IdXNRQ0Z1TE5TeUdvQjBhRERNLUc1TjI1dFMxaVBMMmFGTGJOd3dOSEF5WkRDSjBmVW5ENnhHNThSTDlHc3dnVWJNamVnTWd3N1c4cDNOaU9Zakx2R0lEOGp3Vmc4VjBiUXdvQnBOUHVsQkVlSWQxRDFXYU93anZ5Rmc?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkQyd0huUS1IdXNRQ0Z1TE5TeUdvQjBhRERNLUc1TjI1dFMxaVBMMmFGTGJOd3dOSEF5WkRDSjBmVW5ENnhHNThSTDlHc3dnVWJNamVnTWd3N1c4cDNOaU9Zakx2R0lEOGp3Vmc4VjBiUXdvQnBOUHVsQkVlSWQxRDFXYU93anZ5Rmc?oc=5</guid>
+      <category>android</category>
+      <source url="https://news.google.com/">gbookhub.io</source>
+      <pubDate>Wed, 09 Dec 2026 09:12:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>What does &amp; doesn’t get synced in iCloud Drive?</title>
+      <link>https://eclecticlight.co/2026/12/09/what-does-doesnt-get-synced-in-icloud-drive/</link>
+      <guid isPermaLink="true">https://eclecticlight.co/2026/12/09/what-does-doesnt-get-synced-in-icloud-drive/</guid>
+      <category>macos</category>
+      <source url="https://eclecticlight.co/">Eclectic Light</source>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>★ Britches Resizing</title>
+      <link>https://daringfireball.net/2026/12/britches_resizing</link>
+      <guid isPermaLink="true">https://daringfireball.net/2026/12/britches_resizing</guid>
+      <category>macos</category>
+      <source url="https://daringfireball.net/">Daring Fireball</source>
+      <pubDate>Wed, 09 Dec 2026 02:31:09 GMT</pubDate>
+    </item>
     <item>
       <title>AMD Linux Graphics Driver Prepares An Easy Answer For &quot;Is This An APU?&quot;</title>
       <link>https://www.phoronix.com/news/AMDGPU-Linux-sysfs-APU</link>
@@ -128,14 +224,6 @@
       <pubDate>Tue, 08 Dec 2026 14:24:48 GMT</pubDate>
     </item>
     <item>
-      <title>DXVK 3.2.1 Released To Workaround NVIDIA Driver Issue On Blackwell</title>
-      <link>https://www.phoronix.com/news/DXVK-3.2.1</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/DXVK-3.2.1</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Tue, 08 Dec 2026 13:48:17 GMT</pubDate>
-    </item>
-    <item>
       <title>Portraits of trees: Valenciennes and Michallon</title>
       <link>https://eclecticlight.co/2026/12/08/portraits-of-trees-valenciennes-and-michallon/</link>
       <guid isPermaLink="true">https://eclecticlight.co/2026/12/08/portraits-of-trees-valenciennes-and-michallon/</guid>
@@ -160,68 +248,12 @@
       <pubDate>Tue, 08 Dec 2026 11:39:55 GMT</pubDate>
     </item>
     <item>
-      <title>Linux Kernel Security Fixes Are Up 500% For The Year</title>
-      <link>https://www.phoronix.com/news/Linux-500p-Security-Fixes</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-500p-Security-Fixes</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Tue, 08 Dec 2026 11:24:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>HFS/HFS+ On Linux Being Fixed To Handle Timestamps After Year 2040</title>
-      <link>https://www.phoronix.com/news/HFS-File-Systems-Year-2040</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/HFS-File-Systems-Year-2040</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Tue, 08 Dec 2026 11:09:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>Firefox 162 Released As A Useful Update For GNOME Users</title>
-      <link>https://www.phoronix.com/news/Firefox-162-Released</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Firefox-162-Released</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Tue, 08 Dec 2026 10:52:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>OpenShot 4.3 Video Editor Brings Full Vulkan Video Pipeline</title>
-      <link>https://www.phoronix.com/news/OpenShot-4.3</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/OpenShot-4.3</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Tue, 08 Dec 2026 10:41:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>Playing Whack-a-Mole with Syslinux</title>
-      <link>https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/</link>
-      <guid isPermaLink="true">https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/</guid>
-      <category>linux</category>
-      <source url="https://lobste.rs/t/linux">Lobsters · linux</source>
-      <pubDate>Tue, 08 Dec 2026 08:17:16 GMT</pubDate>
-    </item>
-    <item>
       <title>Check normalisation and case folding with Apfelstrudel 2</title>
       <link>https://eclecticlight.co/2026/12/08/check-normalisation-and-case-folding-with-apfelstrudel-2/</link>
       <guid isPermaLink="true">https://eclecticlight.co/2026/12/08/check-normalisation-and-case-folding-with-apfelstrudel-2/</guid>
       <category>macos</category>
       <source url="https://eclecticlight.co/">Eclectic Light</source>
       <pubDate>Tue, 08 Dec 2026 07:30:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD 16.0 Prepares For A Packaged Base System With pkgbase</title>
-      <link>https://www.phoronix.com/news/FreeBSD-16-pkgbase</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/FreeBSD-16-pkgbase</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Tue, 08 Dec 2026 05:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>AMD's FastFlowLM NPU Backend For Ryzen AI Now &quot;Fully Open-Source&quot;</title>
-      <link>https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Tue, 08 Dec 2026 01:30:05 GMT</pubDate>
     </item>
     <item>
       <title>Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change</title>
@@ -352,30 +384,6 @@
       <pubDate>Sat, 05 Dec 2026 18:20:23 GMT</pubDate>
     </item>
     <item>
-      <title>Steam, WebKit and the Road to Mac OS 9</title>
-      <link>https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9</link>
-      <guid isPermaLink="true">https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9</guid>
-      <category>macos</category>
-      <source url="https://lobste.rs/t/mac">Lobsters · mac</source>
-      <pubDate>Sat, 05 Dec 2026 15:55:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>In memoriam Claude Monet, the last French Impressionist 1</title>
-      <link>https://eclecticlight.co/2026/12/05/in-memoriam-claude-monet-the-last-french-impressionist-1/</link>
-      <guid isPermaLink="true">https://eclecticlight.co/2026/12/05/in-memoriam-claude-monet-the-last-french-impressionist-1/</guid>
-      <category>macos</category>
-      <source url="https://eclecticlight.co/">Eclectic Light</source>
-      <pubDate>Sat, 05 Dec 2026 12:30:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Saturday Mac riddles 389</title>
-      <link>https://eclecticlight.co/2026/12/05/saturday-mac-riddles-389/</link>
-      <guid isPermaLink="true">https://eclecticlight.co/2026/12/05/saturday-mac-riddles-389/</guid>
-      <category>macos</category>
-      <source url="https://eclecticlight.co/">Eclectic Light</source>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Acer Launches Googlebook 14 with 3K OLED Display</title>
       <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxNSUlqelgxQ0VqaXh4RFVYa3RXSzQyYWpPdDlPejZudWZoMFBzaGZnaVY1OHZWdHNTVkdMN1N2U2pPNHFYTllBYlBBWE1fTzdCWDlZaWRXdklISDhRWTVBby1KRFJDZlRaanRwcEFPcmFhbGc2M1pvbmJuaTFJaHl1emNZVVNlRklLc3c?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiigFBVV95cUxNSUlqelgxQ0VqaXh4RFVYa3RXSzQyYWpPdDlPejZudWZoMFBzaGZnaVY1OHZWdHNTVkdMN1N2U2pPNHFYTllBYlBBWE1fTzdCWDlZaWRXdklISDhRWTVBby1KRFJDZlRaanRwcEFPcmFhbGc2M1pvbmJuaTFJaHl1emNZVVNlRklLc3c?oc=5</guid>
@@ -398,14 +406,6 @@
       <category>android</category>
       <source url="https://news.google.com/">MakeUseOf</source>
       <pubDate>Fri, 04 Dec 2026 23:00:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>Googlebooks Receive a Hefty OS Update</title>
-      <link>https://news.google.com/rss/articles/CBMigAFBVV95cUxORWp0elJKeXhNYTFBRFVYcUoySkNrYmZRUy1jTjZHZVhKWHo5RmtReHBsaXo3WDJYUG1oc1pOcVhERTU4VjRpZFlTTjJYSUxBdFFUQURzQ3RfSzZGTlctNDFHUXlUOGU5c2oxczQ1c3Vra3FEcXk2cng4bU9hNkFuSQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMigAFBVV95cUxORWp0elJKeXhNYTFBRFVYcUoySkNrYmZRUy1jTjZHZVhKWHo5RmtReHBsaXo3WDJYUG1oc1pOcVhERTU4VjRpZFlTTjJYSUxBdFFUQURzQ3RfSzZGTlctNDFHUXlUOGU5c2oxczQ1c3Vra3FEcXk2cng4bU9hNkFuSQ?oc=5</guid>
-      <category>android</category>
-      <source url="https://news.google.com/">ExtremeTech</source>
-      <pubDate>Fri, 04 Dec 2026 19:30:15 GMT</pubDate>
     </item>
   </channel>
 </rss>
