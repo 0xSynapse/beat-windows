@@ -5,8 +5,112 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:00:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:46:27 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Linux 7.5 Plans To Disable Driver Overriding By Default To Help Reduce Bug Report Noise</title>
+      <link>https://www.phoronix.com/news/Linux-Disable-Driver-Override</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-Disable-Driver-Override</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Thu, 10 Dec 2026 01:36:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>[$] LWN.net Weekly Edition for December 10, 2026</title>
+      <link>https://lwn.net/Articles/1111140/</link>
+      <guid isPermaLink="true">https://lwn.net/Articles/1111140/</guid>
+      <category>linux</category>
+      <source url="https://lwn.net/">LWN</source>
+      <pubDate>Thu, 10 Dec 2026 00:10:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>NASA Releases First Photos From Nancy Grace Roman Space Telescope</title>
+      <link>https://science.nasa.gov/mission/roman-space-telescope/first-images/</link>
+      <guid isPermaLink="true">https://science.nasa.gov/mission/roman-space-telescope/first-images/</guid>
+      <category>macos</category>
+      <source url="https://daringfireball.net/">Daring Fireball</source>
+      <pubDate>Wed, 09 Dec 2026 23:25:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially</title>
+      <link>https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/</link>
+      <guid isPermaLink="true">https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/</guid>
+      <category>macos</category>
+      <source url="https://daringfireball.net/">Daring Fireball</source>
+      <pubDate>Wed, 09 Dec 2026 21:50:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>Welcome to the all new Bluefin</title>
+      <link>https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/</link>
+      <guid isPermaLink="true">https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/</guid>
+      <category>linux</category>
+      <source url="https://lobste.rs/t/linux">Lobsters · linux</source>
+      <pubDate>Wed, 09 Dec 2026 20:44:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>I tried Android 17’s desktop mode and Googlebook OS, and Google has a clear winner</title>
+      <link>https://news.google.com/rss/articles/CBMifEFVX3lxTE0xUkhNOVZRN1N2Q1E4OVc3emx6TGN4a1lGRy00bHZUNGJndFBBSWpVcHZTaXlySjExV0NYdzJmRDQ0Um9hU3VpWnRBTXVYN1FyaGxMbkpybHRUY05SZGJNdGNpXy1OTmFBR2JtWFNzdWQyYUJUYzA2WFUxQVU?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMifEFVX3lxTE0xUkhNOVZRN1N2Q1E4OVc3emx6TGN4a1lGRy00bHZUNGJndFBBSWpVcHZTaXlySjExV0NYdzJmRDQ0Um9hU3VpWnRBTXVYN1FyaGxMbkpybHRUY05SZGJNdGNpXy1OTmFBR2JtWFNzdWQyYUJUYzA2WFUxQVU?oc=5</guid>
+      <category>android</category>
+      <source url="https://news.google.com/">MakeUseOf</source>
+      <pubDate>Wed, 09 Dec 2026 19:30:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>Zed Editor Splits Out Its GPUI Rust UI Framework</title>
+      <link>https://www.phoronix.com/news/Zed-Splits-Out-GPUI</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Zed-Splits-Out-GPUI</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Wed, 09 Dec 2026 19:04:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>AMD Enables More GFX13 Support In Mesa Linux Drivers, Revealing Few More RDNA5 Details</title>
+      <link>https://www.phoronix.com/news/AMD-More-GFX13-Mesa-27.0</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/AMD-More-GFX13-Mesa-27.0</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Wed, 09 Dec 2026 18:43:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>Redox OS Lands Wayland Support For Orbital Desktop, OOM Handling &amp; System Recovery</title>
+      <link>https://www.phoronix.com/news/Redox-OS-November-2026</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Redox-OS-November-2026</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Wed, 09 Dec 2026 16:51:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>Managing Ubuntu desktops</title>
+      <link>https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html</link>
+      <guid isPermaLink="true">https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html</guid>
+      <category>linux</category>
+      <source url="https://lobste.rs/t/linux">Lobsters · linux</source>
+      <pubDate>Wed, 09 Dec 2026 16:40:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>Mesa 26.3.2 Released With Dozens Of Graphics Driver Fixes</title>
+      <link>https://www.phoronix.com/news/Mesa-26.3.2-Released</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Mesa-26.3.2-Released</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Wed, 09 Dec 2026 16:03:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>Chrome 159 Stable rolls out to desktop and Android with 273 security fixes</title>
+      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxNenh3R19SSEh6bWZmQ041NjZiNTdaY0kySVNVQXVXbWktOWZVbklUSW0wZkxnZDFLZnlYQTZSUnNwMUNmUnZ6MU5RdXpaTTdmaUNTWXRxazdObHVjWjlRYmphOWd2NTZYREFsZG16MVBWaGxxeWI0WUROSmJMNElIVlNNdWJISEdZNVp3Y29yVDlYR040OUtUbFcwaUFFV3RONktv?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiowFBVV95cUxNenh3R19SSEh6bWZmQ041NjZiNTdaY0kySVNVQXVXbWktOWZVbklUSW0wZkxnZDFLZnlYQTZSUnNwMUNmUnZ6MU5RdXpaTTdmaUNTWXRxazdObHVjWjlRYmphOWd2NTZYREFsZG16MVBWaGxxeWI0WUROSmJMNElIVlNNdWJISEdZNVp3Y29yVDlYR040OUtUbFcwaUFFV3RONktv?oc=5</guid>
+      <category>android</category>
+      <source url="https://news.google.com/">Chrome Unboxed</source>
+      <pubDate>Wed, 09 Dec 2026 15:50:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>CachyOS vs. Fedora 45 vs. Ubuntu 26.10 On The GMKtec EVO-X2 Ryzen AI Max Mini PC</title>
+      <link>https://www.phoronix.com/review/gmktec-linux-distros</link>
+      <guid isPermaLink="true">https://www.phoronix.com/review/gmktec-linux-distros</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Wed, 09 Dec 2026 15:12:04 GMT</pubDate>
+    </item>
     <item>
       <title>[$] More debate around the hierarchical bandwidth server</title>
       <link>https://lwn.net/Articles/1110599/</link>
@@ -96,6 +200,14 @@
       <pubDate>Wed, 09 Dec 2026 07:30:00 GMT</pubDate>
     </item>
     <item>
+      <title>More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’</title>
+      <link>https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/</link>
+      <guid isPermaLink="true">https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/</guid>
+      <category>macos</category>
+      <source url="https://daringfireball.net/">Daring Fireball</source>
+      <pubDate>Wed, 09 Dec 2026 04:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>★ Britches Resizing</title>
       <link>https://daringfireball.net/2026/12/britches_resizing</link>
       <guid isPermaLink="true">https://daringfireball.net/2026/12/britches_resizing</guid>
@@ -128,30 +240,6 @@
       <pubDate>Tue, 08 Dec 2026 23:25:20 GMT</pubDate>
     </item>
     <item>
-      <title>More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’</title>
-      <link>https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/</link>
-      <guid isPermaLink="true">https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/</guid>
-      <category>macos</category>
-      <source url="https://daringfireball.net/">Daring Fireball</source>
-      <pubDate>Tue, 08 Dec 2026 22:48:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>Solaris 11.4 SRU 97 Released - Working On Post-Quantum Cryptography, Adds Ripgrep</title>
-      <link>https://www.phoronix.com/news/Oracle-Solaris-11.4-SRU-97</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Oracle-Solaris-11.4-SRU-97</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Tue, 08 Dec 2026 21:13:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>Firefox 162.0 released</title>
-      <link>https://lwn.net/Articles/1112323/</link>
-      <guid isPermaLink="true">https://lwn.net/Articles/1112323/</guid>
-      <category>linux</category>
-      <source url="https://lwn.net/">LWN</source>
-      <pubDate>Tue, 08 Dec 2026 19:13:12 GMT</pubDate>
-    </item>
-    <item>
       <title>★ MacOS 27.3’s Live Activity Indicator for ‘System &amp; App Protection Override’</title>
       <link>https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override</link>
       <guid isPermaLink="true">https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override</guid>
@@ -160,68 +248,12 @@
       <pubDate>Tue, 08 Dec 2026 19:02:12 GMT</pubDate>
     </item>
     <item>
-      <title>AMD Releases MLIR-AIE 1.5 To Prepare For Next-Gen NPUs</title>
-      <link>https://www.phoronix.com/news/AMD-MLIR-AIE-1.5</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/AMD-MLIR-AIE-1.5</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Tue, 08 Dec 2026 19:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>TrueNAS 27 Released For Linux 6.18 LTS + OpenZFS 2.4 Powered Network Storage Solution</title>
-      <link>https://www.phoronix.com/news/TrueNAS-27-Released</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/TrueNAS-27-Released</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Tue, 08 Dec 2026 18:43:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ubuntu 26.10 vs. Windows 11 On HP ZBook Ultra G1a Shows Dominant Strix Halo Performance For Linux</title>
-      <link>https://www.phoronix.com/review/windows-linux-zbook-g1a-2026</link>
-      <guid isPermaLink="true">https://www.phoronix.com/review/windows-linux-zbook-g1a-2026</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Tue, 08 Dec 2026 16:27:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Chrome for Android is finally getting proper multi-profile support on Googlebook</title>
       <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTExcjlYdG16bFF6WC1iaXlzVWtWRmFaWnJPWjM3cmdJUzJBaWJ5aE9HNWozb2kxa0dMaE9WZWlhN1lzRFlYdGpXSF80YURYc3NXWmlXMVcwcWtzS2F2ODZmWXpmME53NUZtalMtVVBpNjZzZlI5bzJmV210M0pHdTdrcWViUlhXWXFlV2xTaDNDZlQ3M29XdVEydXJDaVdqRTI5dW5nS3kycU0?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTExcjlYdG16bFF6WC1iaXlzVWtWRmFaWnJPWjM3cmdJUzJBaWJ5aE9HNWozb2kxa0dMaE9WZWlhN1lzRFlYdGpXSF80YURYc3NXWmlXMVcwcWtzS2F2ODZmWXpmME53NUZtalMtVVBpNjZzZlI5bzJmV210M0pHdTdrcWViUlhXWXFlV2xTaDNDZlQ3M29XdVEydXJDaVdqRTI5dW5nS3kycU0?oc=5</guid>
       <category>android</category>
       <source url="https://news.google.com/">Chrome Unboxed</source>
       <pubDate>Tue, 08 Dec 2026 15:07:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>[$] Debian APT may obsolete some repository configurations in 2027</title>
-      <link>https://lwn.net/Articles/1108845/</link>
-      <guid isPermaLink="true">https://lwn.net/Articles/1108845/</guid>
-      <category>linux</category>
-      <source url="https://lwn.net/">LWN</source>
-      <pubDate>Tue, 08 Dec 2026 15:00:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>Bluefin &quot;Dakotaraptor&quot; beta release</title>
-      <link>https://lwn.net/Articles/1112290/</link>
-      <guid isPermaLink="true">https://lwn.net/Articles/1112290/</guid>
-      <category>linux</category>
-      <source url="https://lwn.net/">LWN</source>
-      <pubDate>Tue, 08 Dec 2026 14:59:35 GMT</pubDate>
-    </item>
-    <item>
-      <title>Security updates for Tuesday</title>
-      <link>https://lwn.net/Articles/1112286/</link>
-      <guid isPermaLink="true">https://lwn.net/Articles/1112286/</guid>
-      <category>linux</category>
-      <source url="https://lwn.net/">LWN</source>
-      <pubDate>Tue, 08 Dec 2026 14:28:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>LLVM Seeing New AMD Zen 4 Scheduling Model Fixes/Enhancements</title>
-      <link>https://www.phoronix.com/news/LLVM-2026-Znver4-Sched-Fixes</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/LLVM-2026-Znver4-Sched-Fixes</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Tue, 08 Dec 2026 14:24:48 GMT</pubDate>
     </item>
     <item>
       <title>Portraits of trees: Valenciennes and Michallon</title>
@@ -360,14 +392,6 @@
       <pubDate>Sun, 06 Dec 2026 12:09:40 GMT</pubDate>
     </item>
     <item>
-      <title>Last Week on My Mac: Help help!</title>
-      <link>https://eclecticlight.co/2026/12/06/last-week-on-my-mac-help-help/</link>
-      <guid isPermaLink="true">https://eclecticlight.co/2026/12/06/last-week-on-my-mac-help-help/</guid>
-      <category>macos</category>
-      <source url="https://eclecticlight.co/">Eclectic Light</source>
-      <pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Googlebook Weekly News Recap: November 30 – December 6, 2026</title>
       <link>https://news.google.com/rss/articles/CBMid0FVX3lxTE9RLVNkMHRVSkNRMXlCNC1IMlZYZVc5OGlvdC1yeDd5aW5RN2JEQlJ2RXNrQWdrOWNTRHkyU2lwOGo5MnhyZ25vMmJsbVoyWXRicWFrR2tSaXBRMEY0LTRIQjlvMERiOXpEM2kzb19MZnhhQkxJbGtv?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMid0FVX3lxTE9RLVNkMHRVSkNRMXlCNC1IMlZYZVc5OGlvdC1yeDd5aW5RN2JEQlJ2RXNrQWdrOWNTRHkyU2lwOGo5MnhyZ25vMmJsbVoyWXRicWFrR2tSaXBRMEY0LTRIQjlvMERiOXpEM2kzb19MZnhhQkxJbGtv?oc=5</guid>
@@ -376,36 +400,12 @@
       <pubDate>Sun, 06 Dec 2026 03:42:11 GMT</pubDate>
     </item>
     <item>
-      <title>OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement</title>
-      <link>https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/</link>
-      <guid isPermaLink="true">https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/</guid>
-      <category>macos</category>
-      <source url="https://daringfireball.net/">Daring Fireball</source>
-      <pubDate>Sat, 05 Dec 2026 18:20:23 GMT</pubDate>
-    </item>
-    <item>
       <title>Acer Launches Googlebook 14 with 3K OLED Display</title>
       <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxNSUlqelgxQ0VqaXh4RFVYa3RXSzQyYWpPdDlPejZudWZoMFBzaGZnaVY1OHZWdHNTVkdMN1N2U2pPNHFYTllBYlBBWE1fTzdCWDlZaWRXdklISDhRWTVBby1KRFJDZlRaanRwcEFPcmFhbGc2M1pvbmJuaTFJaHl1emNZVVNlRklLc3c?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiigFBVV95cUxNSUlqelgxQ0VqaXh4RFVYa3RXSzQyYWpPdDlPejZudWZoMFBzaGZnaVY1OHZWdHNTVkdMN1N2U2pPNHFYTllBYlBBWE1fTzdCWDlZaWRXdklISDhRWTVBby1KRFJDZlRaanRwcEFPcmFhbGc2M1pvbmJuaTFJaHl1emNZVVNlRklLc3c?oc=5</guid>
       <category>android</category>
       <source url="https://news.google.com/">Machine Maker</source>
       <pubDate>Sat, 05 Dec 2026 07:27:35 GMT</pubDate>
-    </item>
-    <item>
-      <title>Acer Googlebook 14 Launches in India With OLED Touchscreen and Googlebook OS</title>
-      <link>https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZUlNYb3VuUnA1anBhUEdVVTg0d1ktQldtd3gwQzA4bldEOVRobS1HNjlUSjN3Yk40TW90bVFvLU91ZkZ2Y1VUb211REpwczkwakZ0TjVHbmJ1ZmcyeHFkTDRqQlBCeFhadVVnU21ITElaYzhvQmlhZQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZUlNYb3VuUnA1anBhUEdVVTg0d1ktQldtd3gwQzA4bldEOVRobS1HNjlUSjN3Yk40TW90bVFvLU91ZkZ2Y1VUb211REpwczkwakZ0TjVHbmJ1ZmcyeHFkTDRqQlBCeFhadVVnU21ITElaYzhvQmlhZQ?oc=5</guid>
-      <category>android</category>
-      <source url="https://news.google.com/">Gizmo Times</source>
-      <pubDate>Sat, 05 Dec 2026 06:11:36 GMT</pubDate>
-    </item>
-    <item>
-      <title>The Dell XPS Googlebook is an incredible compact laptop saddled with the worst desktop OS</title>
-      <link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UanlOOG05Vm1iQlVmcHhFRndzR0k0cThIX0Y0cGFnVHBHcnlEVkJRcENTeERXZnh0TXcyaTZKV0tOczE0UXFqbm1kUTIwTjVFZTVudkhIX0lpbU8zdjRlbkwtVQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UanlOOG05Vm1iQlVmcHhFRndzR0k0cThIX0Y0cGFnVHBHcnlEVkJRcENTeERXZnh0TXcyaTZKV0tOczE0UXFqbm1kUTIwTjVFZTVudkhIX0lpbU8zdjRlbkwtVQ?oc=5</guid>
-      <category>android</category>
-      <source url="https://news.google.com/">MakeUseOf</source>
-      <pubDate>Fri, 04 Dec 2026 23:00:17 GMT</pubDate>
     </item>
   </channel>
 </rss>

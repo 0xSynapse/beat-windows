@@ -1,6 +1,110 @@
 {
-  "generated": "2026-12-09T15:00:20.515Z",
+  "generated": "2026-12-10T05:46:27.503Z",
   "items": [
+    {
+      "title": "Linux 7.5 Plans To Disable Driver Overriding By Default To Help Reduce Bug Report Noise",
+      "url": "https://www.phoronix.com/news/Linux-Disable-Driver-Override",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-10T01:36:41.000Z"
+    },
+    {
+      "title": "[$] LWN.net Weekly Edition for December 10, 2026",
+      "url": "https://lwn.net/Articles/1111140/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-10T00:10:15.000Z"
+    },
+    {
+      "title": "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-09T23:25:00.000Z"
+    },
+    {
+      "title": "Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially",
+      "url": "https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-09T21:50:19.000Z"
+    },
+    {
+      "title": "Welcome to the all new Bluefin",
+      "url": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/",
+      "source": "Lobsters · linux",
+      "tag": "linux",
+      "site": "https://lobste.rs/t/linux",
+      "date": "2026-12-09T20:44:26.000Z"
+    },
+    {
+      "title": "I tried Android 17’s desktop mode and Googlebook OS, and Google has a clear winner",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xUkhNOVZRN1N2Q1E4OVc3emx6TGN4a1lGRy00bHZUNGJndFBBSWpVcHZTaXlySjExV0NYdzJmRDQ0Um9hU3VpWnRBTXVYN1FyaGxMbkpybHRUY05SZGJNdGNpXy1OTmFBR2JtWFNzdWQyYUJUYzA2WFUxQVU?oc=5",
+      "source": "MakeUseOf",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-09T19:30:17.000Z"
+    },
+    {
+      "title": "Zed Editor Splits Out Its GPUI Rust UI Framework",
+      "url": "https://www.phoronix.com/news/Zed-Splits-Out-GPUI",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-09T19:04:00.000Z"
+    },
+    {
+      "title": "AMD Enables More GFX13 Support In Mesa Linux Drivers, Revealing Few More RDNA5 Details",
+      "url": "https://www.phoronix.com/news/AMD-More-GFX13-Mesa-27.0",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-09T18:43:12.000Z"
+    },
+    {
+      "title": "Redox OS Lands Wayland Support For Orbital Desktop, OOM Handling & System Recovery",
+      "url": "https://www.phoronix.com/news/Redox-OS-November-2026",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-09T16:51:55.000Z"
+    },
+    {
+      "title": "Managing Ubuntu desktops",
+      "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+      "source": "Lobsters · linux",
+      "tag": "linux",
+      "site": "https://lobste.rs/t/linux",
+      "date": "2026-12-09T16:40:28.000Z"
+    },
+    {
+      "title": "Mesa 26.3.2 Released With Dozens Of Graphics Driver Fixes",
+      "url": "https://www.phoronix.com/news/Mesa-26.3.2-Released",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-09T16:03:55.000Z"
+    },
+    {
+      "title": "Chrome 159 Stable rolls out to desktop and Android with 273 security fixes",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenh3R19SSEh6bWZmQ041NjZiNTdaY0kySVNVQXVXbWktOWZVbklUSW0wZkxnZDFLZnlYQTZSUnNwMUNmUnZ6MU5RdXpaTTdmaUNTWXRxazdObHVjWjlRYmphOWd2NTZYREFsZG16MVBWaGxxeWI0WUROSmJMNElIVlNNdWJISEdZNVp3Y29yVDlYR040OUtUbFcwaUFFV3RONktv?oc=5",
+      "source": "Chrome Unboxed",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-09T15:50:42.000Z"
+    },
+    {
+      "title": "CachyOS vs. Fedora 45 vs. Ubuntu 26.10 On The GMKtec EVO-X2 Ryzen AI Max Mini PC",
+      "url": "https://www.phoronix.com/review/gmktec-linux-distros",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-09T15:12:04.000Z"
+    },
     {
       "title": "[$] More debate around the hierarchical bandwidth server",
       "url": "https://lwn.net/Articles/1110599/",
@@ -90,6 +194,14 @@
       "date": "2026-12-09T07:30:00.000Z"
     },
     {
+      "title": "More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’",
+      "url": "https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-09T04:00:00.000Z"
+    },
+    {
       "title": "★ Britches Resizing",
       "url": "https://daringfireball.net/2026/12/britches_resizing",
       "source": "Daring Fireball",
@@ -122,30 +234,6 @@
       "date": "2026-12-08T23:25:20.000Z"
     },
     {
-      "title": "More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’",
-      "url": "https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-08T22:48:49.000Z"
-    },
-    {
-      "title": "Solaris 11.4 SRU 97 Released - Working On Post-Quantum Cryptography, Adds Ripgrep",
-      "url": "https://www.phoronix.com/news/Oracle-Solaris-11.4-SRU-97",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-08T21:13:42.000Z"
-    },
-    {
-      "title": "Firefox 162.0 released",
-      "url": "https://lwn.net/Articles/1112323/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-08T19:13:12.000Z"
-    },
-    {
       "title": "★ MacOS 27.3’s Live Activity Indicator for ‘System & App Protection Override’",
       "url": "https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override",
       "source": "Daring Fireball",
@@ -154,68 +242,12 @@
       "date": "2026-12-08T19:02:12.000Z"
     },
     {
-      "title": "AMD Releases MLIR-AIE 1.5 To Prepare For Next-Gen NPUs",
-      "url": "https://www.phoronix.com/news/AMD-MLIR-AIE-1.5",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-08T19:00:00.000Z"
-    },
-    {
-      "title": "TrueNAS 27 Released For Linux 6.18 LTS + OpenZFS 2.4 Powered Network Storage Solution",
-      "url": "https://www.phoronix.com/news/TrueNAS-27-Released",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-08T18:43:55.000Z"
-    },
-    {
-      "title": "Ubuntu 26.10 vs. Windows 11 On HP ZBook Ultra G1a Shows Dominant Strix Halo Performance For Linux",
-      "url": "https://www.phoronix.com/review/windows-linux-zbook-g1a-2026",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-08T16:27:00.000Z"
-    },
-    {
       "title": "Chrome for Android is finally getting proper multi-profile support on Googlebook",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTExcjlYdG16bFF6WC1iaXlzVWtWRmFaWnJPWjM3cmdJUzJBaWJ5aE9HNWozb2kxa0dMaE9WZWlhN1lzRFlYdGpXSF80YURYc3NXWmlXMVcwcWtzS2F2ODZmWXpmME53NUZtalMtVVBpNjZzZlI5bzJmV210M0pHdTdrcWViUlhXWXFlV2xTaDNDZlQ3M29XdVEydXJDaVdqRTI5dW5nS3kycU0?oc=5",
       "source": "Chrome Unboxed",
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-08T15:07:27.000Z"
-    },
-    {
-      "title": "[$] Debian APT may obsolete some repository configurations in 2027",
-      "url": "https://lwn.net/Articles/1108845/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-08T15:00:11.000Z"
-    },
-    {
-      "title": "Bluefin \"Dakotaraptor\" beta release",
-      "url": "https://lwn.net/Articles/1112290/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-08T14:59:35.000Z"
-    },
-    {
-      "title": "Security updates for Tuesday",
-      "url": "https://lwn.net/Articles/1112286/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-08T14:28:19.000Z"
-    },
-    {
-      "title": "LLVM Seeing New AMD Zen 4 Scheduling Model Fixes/Enhancements",
-      "url": "https://www.phoronix.com/news/LLVM-2026-Znver4-Sched-Fixes",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-08T14:24:48.000Z"
     },
     {
       "title": "Portraits of trees: Valenciennes and Michallon",
@@ -354,28 +386,12 @@
       "date": "2026-12-06T12:09:40.000Z"
     },
     {
-      "title": "Last Week on My Mac: Help help!",
-      "url": "https://eclecticlight.co/2026/12/06/last-week-on-my-mac-help-help/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-06T08:00:00.000Z"
-    },
-    {
       "title": "Googlebook Weekly News Recap: November 30 – December 6, 2026",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RLVNkMHRVSkNRMXlCNC1IMlZYZVc5OGlvdC1yeDd5aW5RN2JEQlJ2RXNrQWdrOWNTRHkyU2lwOGo5MnhyZ25vMmJsbVoyWXRicWFrR2tSaXBRMEY0LTRIQjlvMERiOXpEM2kzb19MZnhhQkxJbGtv?oc=5",
       "source": "gbookhub.io",
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-06T03:42:11.000Z"
-    },
-    {
-      "title": "OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement",
-      "url": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-05T18:20:23.000Z"
     },
     {
       "title": "Acer Launches Googlebook 14 with 3K OLED Display",
@@ -480,22 +496,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-03T20:36:12.000Z"
-    },
-    {
-      "title": "Google gives Googlebook OS some much-needed attention in big December update",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR2F0Y3RQajlhMlM3M3dwWGhTMk1LRGxrb2pQcEJDRU5aOUQtTm5PaHczUEJmTm82OVB6ckpQc0EzNUpJcmVkaVI2cUcxMFQyN1l4XzdJRXc2SEhIbi1wMk5ZdGNfNTliSGpWVTlqZi1pWVBWYmwwU2NJbmltTU5ud0tKVEFvRjNITE5OY2wwYzA5ZFg3OFE2cG1EekJkWVRNd21NU29BNjBrTkp3NnNzTWNMLXhDdWRIUUdxRm9B?oc=5",
-      "source": "Ars Technica",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-12-03T20:01:42.000Z"
-    },
-    {
-      "title": "Googlebook December update rolling out 48 new features & fixes: Better fingerprint unlock",
-      "url": "https://9to5google.com/2026/12/03/googlebook-december-update/",
-      "source": "9to5Google · Googlebook",
-      "tag": "android",
-      "site": "https://9to5google.com/guides/googlebook/",
-      "date": "2026-12-03T19:04:46.000Z"
     },
     {
       "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
