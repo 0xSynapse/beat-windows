@@ -1,6 +1,198 @@
 {
-  "generated": "2026-12-10T05:46:27.503Z",
+  "generated": "2026-12-10T22:59:03.820Z",
   "items": [
+    {
+      "title": "iPhone Duo Is Widely Available",
+      "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-10T22:28:06.000Z"
+    },
+    {
+      "title": "Flyrail — New (Pre-Release) Font by Dan Cederholm",
+      "url": "https://simplebits.com/n/flyrail-pre-release/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-10T22:07:51.000Z"
+    },
+    {
+      "title": "AMD Begins Bringing Up New \"NVE\" Video Engine Under Linux For RDNA5 GPUs",
+      "url": "https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-10T21:17:54.000Z"
+    },
+    {
+      "title": "Linux 7.5 To Introduce Initial Support For Apple M4 Pro/Max, M5 MacBook Air/Pro",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Apple-DT-M4-M5",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-10T20:43:19.000Z"
+    },
+    {
+      "title": "Linux DRM Kernel Boot Logger Client Being Improved In Linux 7.5",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Better-DRM-Log",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-10T20:10:29.000Z"
+    },
+    {
+      "title": "The Talk Show: ‘Make Oscar Sing’",
+      "url": "https://daringfireball.net/thetalkshow/2026/12/04/ep-459",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-10T19:18:22.000Z"
+    },
+    {
+      "title": "NASA’s Climate Spiral Visualization",
+      "url": "https://svs.gsfc.nasa.gov/5190/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-10T18:54:09.000Z"
+    },
+    {
+      "title": "Linux 7.5 To Treat Intel GPU D Series \"Crescent Island\" Driver Support As Stable",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Intel-CRI-Stable",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-10T18:42:04.000Z"
+    },
+    {
+      "title": "AMD EPYC 9996 & EPYC 9686F 1P Performance Benchmarks",
+      "url": "https://www.phoronix.com/review/amd-epyc-venice-1p",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-10T16:44:00.000Z"
+    },
+    {
+      "title": "You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover",
+      "url": "https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-10T16:14:33.000Z"
+    },
+    {
+      "title": "Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-10T15:54:47.000Z"
+    },
+    {
+      "title": "ASUS Googlebook 14 (2026) Review",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BMmZQSnB2SWhxeUN4d09TNDhjSW5oUWd2b0NJODlqVW9XQmU5MVRWTHJmRl9CdGRiY0NDUGtOdzMwUlRaZnU0ZkhIdGVDZW1FdVlyWHNtSHpiYlpkWEJhaWE2RUx1ZWoyUEdZSjFn?oc=5",
+      "source": "RTINGS.com",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-10T15:24:07.000Z"
+    },
+    {
+      "title": "[$] Progress in the slow removal of high memory",
+      "url": "https://lwn.net/Articles/1111617/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-10T15:17:05.000Z"
+    },
+    {
+      "title": "Security updates for Thursday",
+      "url": "https://lwn.net/Articles/1112853/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-10T14:17:13.000Z"
+    },
+    {
+      "title": "Red Hat & IBM Report Finding More Than 1,000 Novel Vulnerabilities With AI",
+      "url": "https://www.phoronix.com/news/Red-Hat-1K-Plus-Vulnerabilities",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-10T14:14:15.000Z"
+    },
+    {
+      "title": "Linux 7.5 To Land More Patches For Speeding Up The Kernel Build Process",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Faster-Builds",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-10T12:59:22.000Z"
+    },
+    {
+      "title": "Painting with impaired vision: El Greco",
+      "url": "https://eclecticlight.co/2026/12/10/painting-with-impaired-vision-el-greco/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-10T12:30:00.000Z"
+    },
+    {
+      "title": "Rebuild What, Exactly?",
+      "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+      "source": "Lobsters · mac",
+      "tag": "macos",
+      "site": "https://lobste.rs/t/mac",
+      "date": "2026-12-10T11:42:37.000Z"
+    },
+    {
+      "title": "RADV Driver Now In Good Shape For Compute Queues On GCN 1.0 GPUs",
+      "url": "https://www.phoronix.com/news/RADV-GFX6-Compute-Queues",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-10T11:22:00.000Z"
+    },
+    {
+      "title": "Linux 7.5 TPM Code Preps For Post-Quantum Cryptography",
+      "url": "https://www.phoronix.com/news/Linux-7.5-TPM-Preps-PQC",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-10T11:12:02.000Z"
+    },
+    {
+      "title": "Azure Linux 4.0 Reaches GA, Azure Linux 3.0.20261207 Brings Fixes For 247 CVEs",
+      "url": "https://www.phoronix.com/news/Azure-Linux-3.0.20261207",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-10T10:59:29.000Z"
+    },
+    {
+      "title": "KDE Gear 26.12 Released For Shipping The Latest KDE Apps",
+      "url": "https://www.phoronix.com/news/KDE-Gear-26.12",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-10T10:39:34.000Z"
+    },
+    {
+      "title": "How to get XProtect Remediator to scan your Mac",
+      "url": "https://eclecticlight.co/2026/12/10/how-to-get-xprotect-remediator-to-scan-your-mac/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-10T07:30:00.000Z"
+    },
+    {
+      "title": "Snapdragon Googlebook Sleep Reboot Bug Reported; Wi-Fi Off Workaround",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeTRudWFPdWR5WmwwSkJxUE90UW1rTnpXRU1lU1pmQkczVUVOS0dsN0g5WF9PVk91c21JTm5oN015LU05LVR1MGhaQ29hcnZsMnNvd2t6Q0pJNmN2SW0yUlRxU2MtUXU5RGp4QnVGTkM2bmtjbnBKNXR6QllDVlJKY2lRTlYwNHA2V3VN?oc=5",
+      "source": "gbookhub.io",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-10T06:43:28.000Z"
+    },
     {
       "title": "Linux 7.5 Plans To Disable Driver Overriding By Default To Help Reduce Bug Report Noise",
       "url": "https://www.phoronix.com/news/Linux-Disable-Driver-Override",
@@ -82,14 +274,6 @@
       "date": "2026-12-09T16:40:28.000Z"
     },
     {
-      "title": "Mesa 26.3.2 Released With Dozens Of Graphics Driver Fixes",
-      "url": "https://www.phoronix.com/news/Mesa-26.3.2-Released",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-09T16:03:55.000Z"
-    },
-    {
       "title": "Chrome 159 Stable rolls out to desktop and Android with 273 security fixes",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenh3R19SSEh6bWZmQ041NjZiNTdaY0kySVNVQXVXbWktOWZVbklUSW0wZkxnZDFLZnlYQTZSUnNwMUNmUnZ6MU5RdXpaTTdmaUNTWXRxazdObHVjWjlRYmphOWd2NTZYREFsZG16MVBWaGxxeWI0WUROSmJMNElIVlNNdWJISEdZNVp3Y29yVDlYR040OUtUbFcwaUFFV3RONktv?oc=5",
       "source": "Chrome Unboxed",
@@ -98,84 +282,12 @@
       "date": "2026-12-09T15:50:42.000Z"
     },
     {
-      "title": "CachyOS vs. Fedora 45 vs. Ubuntu 26.10 On The GMKtec EVO-X2 Ryzen AI Max Mini PC",
-      "url": "https://www.phoronix.com/review/gmktec-linux-distros",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-09T15:12:04.000Z"
-    },
-    {
-      "title": "[$] More debate around the hierarchical bandwidth server",
-      "url": "https://lwn.net/Articles/1110599/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-09T14:53:50.000Z"
-    },
-    {
-      "title": "Open-IOV Enabling NVIDIA vGPU Support With Unmodified NVIDIA Linux Driver Stack",
-      "url": "https://www.phoronix.com/news/Open-IOV-1.0-Pre-Release",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-09T14:37:44.000Z"
-    },
-    {
-      "title": "Security updates for Wednesday",
-      "url": "https://lwn.net/Articles/1112672/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-09T14:31:53.000Z"
-    },
-    {
-      "title": "Hardware State Read-Out in Kernel Mode-Setting (KMS)",
-      "url": "https://www.mripard.dev/2026/12/09/drm-state-readout.html",
-      "source": "Lobsters · linux",
-      "tag": "linux",
-      "site": "https://lobste.rs/t/linux",
-      "date": "2026-12-09T14:28:04.000Z"
-    },
-    {
-      "title": "Linux 7.5 To Add Option For Easily Selecting Between Nouveau & Nova For NVIDIA GPUs",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Nova-Rust-DRM",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-09T13:20:21.000Z"
-    },
-    {
       "title": "Painting a good story: Peak and decline",
       "url": "https://eclecticlight.co/2026/12/09/painting-a-good-story-peak-and-decline/",
       "source": "Eclectic Light",
       "tag": "macos",
       "site": "https://eclecticlight.co/",
       "date": "2026-12-09T12:30:00.000Z"
-    },
-    {
-      "title": "RAID5/RAID6 Software RAID Can See Better Performance With Linux 7.5",
-      "url": "https://www.phoronix.com/news/Linux-7.5-RAID5-Improvement",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-09T11:28:17.000Z"
-    },
-    {
-      "title": "LVFS Serving More Than Three Million Linux Firmware Updates Per Month",
-      "url": "https://www.phoronix.com/news/LVFS-EOY2026",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-09T11:12:22.000Z"
-    },
-    {
-      "title": "Adreno 829 & Adreno 753 Graphics To Be Supported By Linux 7.5",
-      "url": "https://www.phoronix.com/news/Linux-7.5-MSM",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-09T10:59:38.000Z"
     },
     {
       "title": "Googlebook Labs: Google May Be Preparing Apps Lab for More Desktop Apps",
@@ -208,30 +320,6 @@
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-12-09T02:31:09.000Z"
-    },
-    {
-      "title": "AMD Linux Graphics Driver Prepares An Easy Answer For \"Is This An APU?\"",
-      "url": "https://www.phoronix.com/news/AMDGPU-Linux-sysfs-APU",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-09T01:52:00.000Z"
-    },
-    {
-      "title": "Space Grade Linux Foundation Launched By The Linux Foundation",
-      "url": "https://www.phoronix.com/news/Space-Grade-Linux-Foundation",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-09T01:20:32.000Z"
-    },
-    {
-      "title": "Linus Torvalds Introduces New Linux Helpers To Avoid Control Speculation Issues",
-      "url": "https://www.phoronix.com/news/Linux-ternary-nospec",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-08T23:25:20.000Z"
     },
     {
       "title": "★ MacOS 27.3’s Live Activity Indicator for ‘System & App Protection Override’",
@@ -304,78 +392,6 @@
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-12-07T22:04:07.000Z"
-    },
-    {
-      "title": "‘Down the Drain’",
-      "url": "https://leancrew.com/all-this/2026/12/down-the-drain/",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-07T19:50:06.000Z"
-    },
-    {
-      "title": "The New York Times Acquires Letterboxd for $330 Million",
-      "url": "https://www.nytco.com/press/letterboxd/",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-07T19:21:19.000Z"
-    },
-    {
-      "title": "Tesla and SpaceX End Merger Talks, for Now",
-      "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-07T19:00:27.000Z"
-    },
-    {
-      "title": "Hero or hooligan: Romulus founder of Rome",
-      "url": "https://eclecticlight.co/2026/12/07/hero-or-hooligan-romulus-founder-of-rome/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-07T12:30:00.000Z"
-    },
-    {
-      "title": "Solutions to Saturday Mac riddles 389",
-      "url": "https://eclecticlight.co/2026/12/07/solutions-to-saturday-mac-riddles-389/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-07T09:00:00.000Z"
-    },
-    {
-      "title": "HFS+ and APFS handle case-insensitivity differently",
-      "url": "https://eclecticlight.co/2026/12/07/hfs-and-apfs-handle-case-insensitivity-differentlly/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-07T07:30:00.000Z"
-    },
-    {
-      "title": "WorkOS: Internal Apps, Protected From Day One",
-      "url": "http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-06T21:20:13.000Z"
-    },
-    {
-      "title": "Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-06T21:17:20.000Z"
-    },
-    {
-      "title": "In memoriam Claude Monet, the last French Impressionist 2",
-      "url": "https://eclecticlight.co/2026/12/06/in-memoriam-claude-monet-the-last-french-impressionist-2/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-06T12:30:00.000Z"
     },
     {
       "title": "The ASUS Googlebook 14 might just be the ultimate laptop for Android users",
@@ -480,22 +496,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-04T00:02:54.000Z"
-    },
-    {
-      "title": "Googlebook December update keeps your Glowbar Disco going all night",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YZnU1clFrWmo5Wkt3a0xWN1BxNXlDZmZhaC13Z0tQeUE0VkFmVDhPbW1KS1NtUVBBcjRBUTljMHYyTmhBX1dNcllDUDF2WDlXblRwU2ZTYUoyVXFodXJYUkhVRXhFNkNIbkk0Rkl0cDlmNGk1R0xj?oc=5",
-      "source": "Android Authority",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-12-03T20:37:00.000Z"
-    },
-    {
-      "title": "Google says it just fixed Googlebooks' biggest complaints in its December update",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdmN2RWxaVXRBOWVkczhRTkZuVlh5eXpfNHR2OTd4M28xeXV3TFFfYk1YTldWSDJpZVk3akRNM0RldXptQTNKendHZ1VDU21Qd0dnN2N4TXNZVEFmdzJibnFBOWJKOXJoSUJhbTAxSENsczBVeFluZlozSFRERUlNNzRjdHZ5QWdiOXotZlZ0bFNXMk9SakI0?oc=5",
-      "source": "MakeUseOf",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-12-03T20:36:12.000Z"
     },
     {
       "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
