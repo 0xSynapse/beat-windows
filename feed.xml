@@ -5,8 +5,56 @@
     <link>https://beatwindows.org/</link>
     <description>Latest from Linux, the BSDs and macOS — the OSes that never blue-screen.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:59:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:06:07 GMT</lastBuildDate>
     <atom:link href="https://beatwindows.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Agent Skills Submitted For Linux 7.5</title>
+      <link>https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Fri, 11 Dec 2026 11:23:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>Linux 7.5 Bringing Support For The UltraRISC DP1000 Milk-V Titan Board</title>
+      <link>https://www.phoronix.com/news/Linux-7.5-RISC-V-Device-Trees</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Linux-7.5-RISC-V-Device-Trees</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Fri, 11 Dec 2026 11:10:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>Servo 0.9 Brings Nearly 600 Commits, Now Able To Load Google Docs</title>
+      <link>https://www.phoronix.com/news/Servo-0.9-Released</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Servo-0.9-Released</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Fri, 11 Dec 2026 10:55:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>The active log is getting briefer</title>
+      <link>https://eclecticlight.co/2026/12/11/the-active-log-is-getting-briefer/</link>
+      <guid isPermaLink="true">https://eclecticlight.co/2026/12/11/the-active-log-is-getting-briefer/</guid>
+      <category>macos</category>
+      <source url="https://eclecticlight.co/">Eclectic Light</source>
+      <pubDate>Fri, 11 Dec 2026 07:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Godot 4.8 Continues Advancing This Leading Open-Source Game Engine</title>
+      <link>https://www.phoronix.com/news/Godot-4.8-Released</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/Godot-4.8-Released</guid>
+      <category>linux</category>
+      <source url="https://www.phoronix.com/">Phoronix</source>
+      <pubDate>Fri, 11 Dec 2026 00:11:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’</title>
+      <link>https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</guid>
+      <category>macos</category>
+      <source url="https://daringfireball.net/">Daring Fireball</source>
+      <pubDate>Thu, 10 Dec 2026 23:01:42 GMT</pubDate>
+    </item>
     <item>
       <title>iPhone Duo Is Widely Available</title>
       <link>https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/</link>
@@ -24,7 +72,7 @@
       <pubDate>Thu, 10 Dec 2026 22:07:51 GMT</pubDate>
     </item>
     <item>
-      <title>AMD Begins Bringing Up New &quot;NVE&quot; Video Engine Under Linux For RDNA5 GPUs</title>
+      <title>AMD Begins Bringing Up New &quot;NVE&quot; Neural Video Engine Under Linux For RDNA5 GPUs</title>
       <link>https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE</link>
       <guid isPermaLink="true">https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE</guid>
       <category>linux</category>
@@ -110,6 +158,14 @@
       <category>linux</category>
       <source url="https://lwn.net/">LWN</source>
       <pubDate>Thu, 10 Dec 2026 15:17:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>HP Googlebook 14 (2026) Review</title>
+      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTFBVWDlvZUl0LTRtS3o5dEwwQTZFUjR2QWxQQ3FWdkIxa25rT0NTMjI3dUFxdm1kZ2FKTDNtakJNWTVmSW5zWnhFbmJNSE1Pd21PWmg4TW9xblNHblRfNU5LODBZM1JzekpWSFlj?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMia0FVX3lxTFBVWDlvZUl0LTRtS3o5dEwwQTZFUjR2QWxQQ3FWdkIxa25rT0NTMjI3dUFxdm1kZ2FKTDNtakJNWTVmSW5zWnhFbmJNSE1Pd21PWmg4TW9xblNHblRfNU5LODBZM1JzekpWSFlj?oc=5</guid>
+      <category>android</category>
+      <source url="https://news.google.com/">RTINGS.com</source>
+      <pubDate>Thu, 10 Dec 2026 15:12:14 GMT</pubDate>
     </item>
     <item>
       <title>Security updates for Thursday</title>
@@ -248,38 +304,6 @@
       <pubDate>Wed, 09 Dec 2026 19:30:17 GMT</pubDate>
     </item>
     <item>
-      <title>Zed Editor Splits Out Its GPUI Rust UI Framework</title>
-      <link>https://www.phoronix.com/news/Zed-Splits-Out-GPUI</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Zed-Splits-Out-GPUI</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Wed, 09 Dec 2026 19:04:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>AMD Enables More GFX13 Support In Mesa Linux Drivers, Revealing Few More RDNA5 Details</title>
-      <link>https://www.phoronix.com/news/AMD-More-GFX13-Mesa-27.0</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/AMD-More-GFX13-Mesa-27.0</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Wed, 09 Dec 2026 18:43:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>Redox OS Lands Wayland Support For Orbital Desktop, OOM Handling &amp; System Recovery</title>
-      <link>https://www.phoronix.com/news/Redox-OS-November-2026</link>
-      <guid isPermaLink="true">https://www.phoronix.com/news/Redox-OS-November-2026</guid>
-      <category>linux</category>
-      <source url="https://www.phoronix.com/">Phoronix</source>
-      <pubDate>Wed, 09 Dec 2026 16:51:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>Managing Ubuntu desktops</title>
-      <link>https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html</link>
-      <guid isPermaLink="true">https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html</guid>
-      <category>linux</category>
-      <source url="https://lobste.rs/t/linux">Lobsters · linux</source>
-      <pubDate>Wed, 09 Dec 2026 16:40:28 GMT</pubDate>
-    </item>
-    <item>
       <title>Chrome 159 Stable rolls out to desktop and Android with 273 security fixes</title>
       <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxNenh3R19SSEh6bWZmQ041NjZiNTdaY0kySVNVQXVXbWktOWZVbklUSW0wZkxnZDFLZnlYQTZSUnNwMUNmUnZ6MU5RdXpaTTdmaUNTWXRxazdObHVjWjlRYmphOWd2NTZYREFsZG16MVBWaGxxeWI0WUROSmJMNElIVlNNdWJISEdZNVp3Y29yVDlYR040OUtUbFcwaUFFV3RONktv?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiowFBVV95cUxNenh3R19SSEh6bWZmQ041NjZiNTdaY0kySVNVQXVXbWktOWZVbklUSW0wZkxnZDFLZnlYQTZSUnNwMUNmUnZ6MU5RdXpaTTdmaUNTWXRxazdObHVjWjlRYmphOWd2NTZYREFsZG16MVBWaGxxeWI0WUROSmJMNElIVlNNdWJISEdZNVp3Y29yVDlYR040OUtUbFcwaUFFV3RONktv?oc=5</guid>
@@ -376,36 +400,12 @@
       <pubDate>Tue, 08 Dec 2026 07:30:00 GMT</pubDate>
     </item>
     <item>
-      <title>Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change</title>
-      <link>https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO</guid>
-      <category>macos</category>
-      <source url="https://daringfireball.net/">Daring Fireball</source>
-      <pubDate>Tue, 08 Dec 2026 00:29:27 GMT</pubDate>
-    </item>
-    <item>
       <title>Chrome for Android Multi-Profile Now in Canary 161, Working on Googlebook</title>
       <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVhUXzk0Q1JQOHZWQlhmblNLT1pFR05lM0poVjNtcHo1ZDk3aVQ1Q0tQWGdlTnJSS3hQbG9KTW44T3pMT2dCUUctckVadlNvRkpGUEdtSFJ1N19WbG5tRFRfTjdMZFZWR2ZhcTd2bzdKU0VXQTB5NjdoVEZDSjF0TjZhdU5sMEFVSzY0?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVhUXzk0Q1JQOHZWQlhmblNLT1pFR05lM0poVjNtcHo1ZDk3aVQ1Q0tQWGdlTnJSS3hQbG9KTW44T3pMT2dCUUctckVadlNvRkpGUEdtSFJ1N19WbG5tRFRfTjdMZFZWR2ZhcTd2bzdKU0VXQTB5NjdoVEZDSjF0TjZhdU5sMEFVSzY0?oc=5</guid>
       <category>android</category>
       <source url="https://news.google.com/">gbookhub.io</source>
       <pubDate>Mon, 07 Dec 2026 23:36:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Sponsor] Copilot Money</title>
-      <link>https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING</link>
-      <guid isPermaLink="true">https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING</guid>
-      <category>macos</category>
-      <source url="https://daringfireball.net/">Daring Fireball</source>
-      <pubDate>Mon, 07 Dec 2026 22:04:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>The ASUS Googlebook 14 might just be the ultimate laptop for Android users</title>
-      <link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KZGFnUXh4bkhmclJGRHJrSmdqUVRBVFo5TEZhRjVJRlpoZ1FoVk9tekJ1bWxrdG1TUXprajdLaFRsbVBRNXBnMnJxeGFZU093VE9vUnhFNHQtTWJjSDRnTXRab3Fldw?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KZGFnUXh4bkhmclJGRHJrSmdqUVRBVFo5TEZhRjVJRlpoZ1FoVk9tekJ1bWxrdG1TUXprajdLaFRsbVBRNXBnMnJxeGFZU093VE9vUnhFNHQtTWJjSDRnTXRab3Fldw?oc=5</guid>
-      <category>android</category>
-      <source url="https://news.google.com/">CANOE</source>
-      <pubDate>Sun, 06 Dec 2026 12:09:40 GMT</pubDate>
     </item>
   </channel>
 </rss>

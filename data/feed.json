@@ -1,6 +1,54 @@
 {
-  "generated": "2026-12-10T22:59:03.820Z",
+  "generated": "2026-12-11T12:06:07.700Z",
   "items": [
+    {
+      "title": "AI Agent Skills Submitted For Linux 7.5",
+      "url": "https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-11T11:23:15.000Z"
+    },
+    {
+      "title": "Linux 7.5 Bringing Support For The UltraRISC DP1000 Milk-V Titan Board",
+      "url": "https://www.phoronix.com/news/Linux-7.5-RISC-V-Device-Trees",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-11T11:10:26.000Z"
+    },
+    {
+      "title": "Servo 0.9 Brings Nearly 600 Commits, Now Able To Load Google Docs",
+      "url": "https://www.phoronix.com/news/Servo-0.9-Released",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-11T10:55:32.000Z"
+    },
+    {
+      "title": "The active log is getting briefer",
+      "url": "https://eclecticlight.co/2026/12/11/the-active-log-is-getting-briefer/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-11T07:30:00.000Z"
+    },
+    {
+      "title": "Godot 4.8 Continues Advancing This Leading Open-Source Game Engine",
+      "url": "https://www.phoronix.com/news/Godot-4.8-Released",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-11T00:11:35.000Z"
+    },
+    {
+      "title": "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-10T23:01:42.000Z"
+    },
     {
       "title": "iPhone Duo Is Widely Available",
       "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
@@ -18,7 +66,7 @@
       "date": "2026-12-10T22:07:51.000Z"
     },
     {
-      "title": "AMD Begins Bringing Up New \"NVE\" Video Engine Under Linux For RDNA5 GPUs",
+      "title": "AMD Begins Bringing Up New \"NVE\" Neural Video Engine Under Linux For RDNA5 GPUs",
       "url": "https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE",
       "source": "Phoronix",
       "tag": "linux",
@@ -104,6 +152,14 @@
       "tag": "linux",
       "site": "https://lwn.net/",
       "date": "2026-12-10T15:17:05.000Z"
+    },
+    {
+      "title": "HP Googlebook 14 (2026) Review",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVWDlvZUl0LTRtS3o5dEwwQTZFUjR2QWxQQ3FWdkIxa25rT0NTMjI3dUFxdm1kZ2FKTDNtakJNWTVmSW5zWnhFbmJNSE1Pd21PWmg4TW9xblNHblRfNU5LODBZM1JzekpWSFlj?oc=5",
+      "source": "RTINGS.com",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-10T15:12:14.000Z"
     },
     {
       "title": "Security updates for Thursday",
@@ -242,38 +298,6 @@
       "date": "2026-12-09T19:30:17.000Z"
     },
     {
-      "title": "Zed Editor Splits Out Its GPUI Rust UI Framework",
-      "url": "https://www.phoronix.com/news/Zed-Splits-Out-GPUI",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-09T19:04:00.000Z"
-    },
-    {
-      "title": "AMD Enables More GFX13 Support In Mesa Linux Drivers, Revealing Few More RDNA5 Details",
-      "url": "https://www.phoronix.com/news/AMD-More-GFX13-Mesa-27.0",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-09T18:43:12.000Z"
-    },
-    {
-      "title": "Redox OS Lands Wayland Support For Orbital Desktop, OOM Handling & System Recovery",
-      "url": "https://www.phoronix.com/news/Redox-OS-November-2026",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-09T16:51:55.000Z"
-    },
-    {
-      "title": "Managing Ubuntu desktops",
-      "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
-      "source": "Lobsters · linux",
-      "tag": "linux",
-      "site": "https://lobste.rs/t/linux",
-      "date": "2026-12-09T16:40:28.000Z"
-    },
-    {
       "title": "Chrome 159 Stable rolls out to desktop and Android with 273 security fixes",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenh3R19SSEh6bWZmQ041NjZiNTdaY0kySVNVQXVXbWktOWZVbklUSW0wZkxnZDFLZnlYQTZSUnNwMUNmUnZ6MU5RdXpaTTdmaUNTWXRxazdObHVjWjlRYmphOWd2NTZYREFsZG16MVBWaGxxeWI0WUROSmJMNElIVlNNdWJISEdZNVp3Y29yVDlYR040OUtUbFcwaUFFV3RONktv?oc=5",
       "source": "Chrome Unboxed",
@@ -370,28 +394,12 @@
       "date": "2026-12-08T07:30:00.000Z"
     },
     {
-      "title": "Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change",
-      "url": "https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-08T00:29:27.000Z"
-    },
-    {
       "title": "Chrome for Android Multi-Profile Now in Canary 161, Working on Googlebook",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVhUXzk0Q1JQOHZWQlhmblNLT1pFR05lM0poVjNtcHo1ZDk3aVQ1Q0tQWGdlTnJSS3hQbG9KTW44T3pMT2dCUUctckVadlNvRkpGUEdtSFJ1N19WbG5tRFRfTjdMZFZWR2ZhcTd2bzdKU0VXQTB5NjdoVEZDSjF0TjZhdU5sMEFVSzY0?oc=5",
       "source": "gbookhub.io",
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-07T23:36:33.000Z"
-    },
-    {
-      "title": "[Sponsor] Copilot Money",
-      "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING",
-      "source": "Daring Fireball",
-      "tag": "macos",
-      "site": "https://daringfireball.net/",
-      "date": "2026-12-07T22:04:07.000Z"
     },
     {
       "title": "The ASUS Googlebook 14 might just be the ultimate laptop for Android users",
@@ -488,14 +496,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-04T02:12:51.000Z"
-    },
-    {
-      "title": "Google Begins Rolling Out the December Update for Googlebook",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkFVLTJTbjRuMWprZllBbUdKY1lGb3BDbmg4Z3BfNmN4d3R3S3M5NGlVaFpaUmUwaWIyRVlGbm9EZmhJbExYZG9TRFFCbkxUek9NYmFacXhvbThKcnIySV9Jazd4UDRYTFVZQm05VVl5LVpkUXZCTEF2UXY0YmZBNlE4TzFrV1VQaFA2VV84b1BlZDNaVlVXU21lbmhtZ2o1MU5lUVE1RV9weW9rNTY2Slk3MWVydWFSdzA0Ug?oc=5",
-      "source": "Thurrott.com",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-12-04T00:02:54.000Z"
     },
     {
       "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
