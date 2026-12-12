@@ -1,6 +1,158 @@
 {
-  "generated": "2026-12-11T12:06:07.700Z",
+  "generated": "2026-12-12T05:56:10.568Z",
   "items": [
+    {
+      "title": "Googlebook.studio Debuts 7 Utilities, 3 by Google VPs",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1J0Uk9oV3FVdUxjWFFrNGVOSnZSQW05NFlubEJKYXdxVEJNLWZRZnA0RWNBWlhyazJXWU94SDdrNjBwbFlnRE0zRnZsWjU5MmtsTGJ2YUpjUFZFNnRGdVNXSHo3cHM0ek1YSmNCdFdIb2kyQnE2N2o1NlBaMXN1d3F4aHg4OG1JdE1qMg?oc=5",
+      "source": "shattered.io",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-12T04:00:49.000Z"
+    },
+    {
+      "title": "googlebook.studio Launches With Googlebook Apps Built by Google Execs",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nNFp3ak9lY3U5eVZ1Z2tVV2dpMVhmcDZ5bG5tMFNHczFVLTcyQWZTd280Y1BZMUViWDhpTUxaTjVJOUo2ZDk0RHEwd05qZjhHRWZQWG5RVXFtTW1qMjNYUVF6R25wNTcyd2VPQ29DaDgyZDhiVTE1ZG9FZw?oc=5",
+      "source": "gbookhub.io",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-12T03:24:48.000Z"
+    },
+    {
+      "title": "Vulkan 1.4.371 Released With Three New NVIDIA Extensions & New Mesa Doraji Driver ID",
+      "url": "https://www.phoronix.com/news/Vulkan-1.4.371",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-11T23:57:22.000Z"
+    },
+    {
+      "title": "Wine 12.0-rc2 Released With 29 Fixes For The Week",
+      "url": "https://www.phoronix.com/news/Wine-12.0-rc2",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-11T23:25:24.000Z"
+    },
+    {
+      "title": "Intel Announces Open-Source Texture Set Neural Compression \"TSNC\"",
+      "url": "https://www.phoronix.com/news/Intel-Texture-Set-Neural-TSNC",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-11T20:45:20.000Z"
+    },
+    {
+      "title": "‘Rebuild What, Exactly?’",
+      "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+      "source": "Daring Fireball",
+      "tag": "macos",
+      "site": "https://daringfireball.net/",
+      "date": "2026-12-11T20:29:45.000Z"
+    },
+    {
+      "title": "Linus Torvalds Calls For Size Limit On Insane, Silly & Garbage File/Directory Names",
+      "url": "https://www.phoronix.com/news/Torvalds-File-Length-Limit",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-11T17:52:08.000Z"
+    },
+    {
+      "title": "Fedora Elections open until January 7",
+      "url": "https://lwn.net/Articles/1113190/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-11T17:21:45.000Z"
+    },
+    {
+      "title": "Googlebook VP Alex Kuscher just launched a slick site full of must-have Googlebook apps",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYWo3b2dIcm9CSmI1Wk9nU2VVVWxXT1M3YUUtd1ZHTEV0ZDl6dlFGV0NHMGk5Q3BZUVhrUVhTQVBYVUJMR3dXTzluVG8xVVVEcjlUd2dWZzdmR3U1cy1rQ19reWRhMFNIRmZXUlIwTGtsNjI0MnI4Z1hjZGs2T1hKWGVacmJ2Y0FzbHhMQXViZTNFaUlHa1lLam5FNU9aYlBVMGJIajB5Q1BFY0JLNE1fbDk5OWg?oc=5",
+      "source": "Chrome Unboxed",
+      "tag": "android",
+      "site": "https://news.google.com/",
+      "date": "2026-12-11T17:05:46.000Z"
+    },
+    {
+      "title": "KDE Frameworks 6.33 Released With Numerous Additions",
+      "url": "https://www.phoronix.com/news/KDE-Frameworks-6.33",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-11T17:01:50.000Z"
+    },
+    {
+      "title": "AMD's MOAT Is Using AI Agents To Port NVIDIA CUDA Programs To ROCm/HIP",
+      "url": "https://www.phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-11T16:20:15.000Z"
+    },
+    {
+      "title": "Linux Kernel I/O Performance Improvements Stand Out For 2026",
+      "url": "https://www.phoronix.com/review/linux-io-2026",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-11T15:32:00.000Z"
+    },
+    {
+      "title": "[$] Better response time on heterogeneous systems",
+      "url": "https://lwn.net/Articles/1112689/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-11T15:04:35.000Z"
+    },
+    {
+      "title": "A critical Home Assistant bug",
+      "url": "https://lwn.net/Articles/1113166/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-11T14:45:49.000Z"
+    },
+    {
+      "title": "OpenWrt changes its security policy",
+      "url": "https://lwn.net/Articles/1112900/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-11T14:06:23.000Z"
+    },
+    {
+      "title": "Security updates for Friday",
+      "url": "https://lwn.net/Articles/1113163/",
+      "source": "LWN",
+      "tag": "linux",
+      "site": "https://lwn.net/",
+      "date": "2026-12-11T14:06:15.000Z"
+    },
+    {
+      "title": "Intel LPMD 0.1.1 Released With New Per-Process CPU Affinity Feature, Nova Lake",
+      "url": "https://www.phoronix.com/news/Intel-LPMD-0.1.1",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-11T13:55:09.000Z"
+    },
+    {
+      "title": "Systemd Tightens Rules So Machines Cannot Hijack Or Shadow Names In Global DNS Namespace",
+      "url": "https://www.phoronix.com/news/systemd-263-rc3",
+      "source": "Phoronix",
+      "tag": "linux",
+      "site": "https://www.phoronix.com/",
+      "date": "2026-12-11T13:00:36.000Z"
+    },
+    {
+      "title": "Gauguin’s friend and donor of paintings, Charles Laval",
+      "url": "https://eclecticlight.co/2026/12/11/gauguins-friend-and-donor-of-paintings-charles-laval/",
+      "source": "Eclectic Light",
+      "tag": "macos",
+      "site": "https://eclecticlight.co/",
+      "date": "2026-12-11T12:30:00.000Z"
+    },
     {
       "title": "AI Agent Skills Submitted For Linux 7.5",
       "url": "https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5",
@@ -82,14 +234,6 @@
       "date": "2026-12-10T20:43:19.000Z"
     },
     {
-      "title": "Linux DRM Kernel Boot Logger Client Being Improved In Linux 7.5",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Better-DRM-Log",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-10T20:10:29.000Z"
-    },
-    {
       "title": "The Talk Show: ‘Make Oscar Sing’",
       "url": "https://daringfireball.net/thetalkshow/2026/12/04/ep-459",
       "source": "Daring Fireball",
@@ -104,22 +248,6 @@
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-12-10T18:54:09.000Z"
-    },
-    {
-      "title": "Linux 7.5 To Treat Intel GPU D Series \"Crescent Island\" Driver Support As Stable",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Intel-CRI-Stable",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-10T18:42:04.000Z"
-    },
-    {
-      "title": "AMD EPYC 9996 & EPYC 9686F 1P Performance Benchmarks",
-      "url": "https://www.phoronix.com/review/amd-epyc-venice-1p",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-10T16:44:00.000Z"
     },
     {
       "title": "You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover",
@@ -146,14 +274,6 @@
       "date": "2026-12-10T15:24:07.000Z"
     },
     {
-      "title": "[$] Progress in the slow removal of high memory",
-      "url": "https://lwn.net/Articles/1111617/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-10T15:17:05.000Z"
-    },
-    {
       "title": "HP Googlebook 14 (2026) Review",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVWDlvZUl0LTRtS3o5dEwwQTZFUjR2QWxQQ3FWdkIxa25rT0NTMjI3dUFxdm1kZ2FKTDNtakJNWTVmSW5zWnhFbmJNSE1Pd21PWmg4TW9xblNHblRfNU5LODBZM1JzekpWSFlj?oc=5",
       "source": "RTINGS.com",
@@ -162,76 +282,12 @@
       "date": "2026-12-10T15:12:14.000Z"
     },
     {
-      "title": "Security updates for Thursday",
-      "url": "https://lwn.net/Articles/1112853/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-10T14:17:13.000Z"
-    },
-    {
-      "title": "Red Hat & IBM Report Finding More Than 1,000 Novel Vulnerabilities With AI",
-      "url": "https://www.phoronix.com/news/Red-Hat-1K-Plus-Vulnerabilities",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-10T14:14:15.000Z"
-    },
-    {
-      "title": "Linux 7.5 To Land More Patches For Speeding Up The Kernel Build Process",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Faster-Builds",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-10T12:59:22.000Z"
-    },
-    {
       "title": "Painting with impaired vision: El Greco",
       "url": "https://eclecticlight.co/2026/12/10/painting-with-impaired-vision-el-greco/",
       "source": "Eclectic Light",
       "tag": "macos",
       "site": "https://eclecticlight.co/",
       "date": "2026-12-10T12:30:00.000Z"
-    },
-    {
-      "title": "Rebuild What, Exactly?",
-      "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
-      "source": "Lobsters · mac",
-      "tag": "macos",
-      "site": "https://lobste.rs/t/mac",
-      "date": "2026-12-10T11:42:37.000Z"
-    },
-    {
-      "title": "RADV Driver Now In Good Shape For Compute Queues On GCN 1.0 GPUs",
-      "url": "https://www.phoronix.com/news/RADV-GFX6-Compute-Queues",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-10T11:22:00.000Z"
-    },
-    {
-      "title": "Linux 7.5 TPM Code Preps For Post-Quantum Cryptography",
-      "url": "https://www.phoronix.com/news/Linux-7.5-TPM-Preps-PQC",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-10T11:12:02.000Z"
-    },
-    {
-      "title": "Azure Linux 4.0 Reaches GA, Azure Linux 3.0.20261207 Brings Fixes For 247 CVEs",
-      "url": "https://www.phoronix.com/news/Azure-Linux-3.0.20261207",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-10T10:59:29.000Z"
-    },
-    {
-      "title": "KDE Gear 26.12 Released For Shipping The Latest KDE Apps",
-      "url": "https://www.phoronix.com/news/KDE-Gear-26.12",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-10T10:39:34.000Z"
     },
     {
       "title": "How to get XProtect Remediator to scan your Mac",
@@ -250,22 +306,6 @@
       "date": "2026-12-10T06:43:28.000Z"
     },
     {
-      "title": "Linux 7.5 Plans To Disable Driver Overriding By Default To Help Reduce Bug Report Noise",
-      "url": "https://www.phoronix.com/news/Linux-Disable-Driver-Override",
-      "source": "Phoronix",
-      "tag": "linux",
-      "site": "https://www.phoronix.com/",
-      "date": "2026-12-10T01:36:41.000Z"
-    },
-    {
-      "title": "[$] LWN.net Weekly Edition for December 10, 2026",
-      "url": "https://lwn.net/Articles/1111140/",
-      "source": "LWN",
-      "tag": "linux",
-      "site": "https://lwn.net/",
-      "date": "2026-12-10T00:10:15.000Z"
-    },
-    {
       "title": "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
       "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
       "source": "Daring Fireball",
@@ -280,14 +320,6 @@
       "tag": "macos",
       "site": "https://daringfireball.net/",
       "date": "2026-12-09T21:50:19.000Z"
-    },
-    {
-      "title": "Welcome to the all new Bluefin",
-      "url": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/",
-      "source": "Lobsters · linux",
-      "tag": "linux",
-      "site": "https://lobste.rs/t/linux",
-      "date": "2026-12-09T20:44:26.000Z"
     },
     {
       "title": "I tried Android 17’s desktop mode and Googlebook OS, and Google has a clear winner",
@@ -386,14 +418,6 @@
       "date": "2026-12-08T11:39:55.000Z"
     },
     {
-      "title": "Check normalisation and case folding with Apfelstrudel 2",
-      "url": "https://eclecticlight.co/2026/12/08/check-normalisation-and-case-folding-with-apfelstrudel-2/",
-      "source": "Eclectic Light",
-      "tag": "macos",
-      "site": "https://eclecticlight.co/",
-      "date": "2026-12-08T07:30:00.000Z"
-    },
-    {
       "title": "Chrome for Android Multi-Profile Now in Canary 161, Working on Googlebook",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVhUXzk0Q1JQOHZWQlhmblNLT1pFR05lM0poVjNtcHo1ZDk3aVQ1Q0tQWGdlTnJSS3hQbG9KTW44T3pMT2dCUUctckVadlNvRkpGUEdtSFJ1N19WbG5tRFRfTjdMZFZWR2ZhcTd2bzdKU0VXQTB5NjdoVEZDSjF0TjZhdU5sMEFVSzY0?oc=5",
       "source": "gbookhub.io",
@@ -472,30 +496,6 @@
       "tag": "android",
       "site": "https://news.google.com/",
       "date": "2026-12-04T16:02:05.000Z"
-    },
-    {
-      "title": "Googlebook Update Lets You Drag Windows Between Virtual Desktops",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUlISG95S0kzR1F3Q2dzRU1WcXZiUzM3V1VWWDE0b285SFA1LWtsV1Z6T3lmZkFQcDVKRmxWWWZwZkVtTTZiZHltcTBlVC1FaUlHWVVvZ1FJU3pSSnBKRkcyRVNqdWhDMi1QYzdMeWNkSHA4UTNhS1RTVkRZYndVdFRGN1VwbllrUkpFVlFOR0llOUNIOTBfUm1sTWpUY1hSb1kzNGJULW4?oc=5",
-      "source": "WinBuzzer",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-12-04T15:19:21.000Z"
-    },
-    {
-      "title": "Asus Googlebook 14 Review: Light, premium, and pricey",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTOHZqYjVxUkd5UVFSSXMwbGhXR05BNTV3bnZoZDUzaTNfVkh2SFR6SWl2eURHd2JUbDhkRkdSMUhZNDFBVzlzTEdjYnctQTNpazFkeHZCVXBiQkhZeE50LTAyNF9fQm5DeDRUeElB?oc=5",
-      "source": "CyberShack",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-12-04T04:02:22.000Z"
-    },
-    {
-      "title": "Googlebook December 2026 Update Release Notes: 16 New Features, 31 Fixes",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aV3E0Q0lNcjJtSTYtV3VTekJ1dlRpS0hhejBIejZSWUVqcHlsRDNnc0FaOE04cFpmUUprbm5HSkdMNVU5MlNZZkFCTUl5dVk0RWw3S2hObzI1Z2kyR3QzRDZXeUVJMTFtTmdjVHJXT19MOWszZUV0dlM5elVGelU?oc=5",
-      "source": "gbookhub.io",
-      "tag": "android",
-      "site": "https://news.google.com/",
-      "date": "2026-12-04T02:12:51.000Z"
     },
     {
       "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
